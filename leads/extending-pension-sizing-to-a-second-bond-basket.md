@@ -20,6 +20,14 @@ The 2015–2024 bond basket scored 0.768 Sharpe with pension sizing versus 0.618
 
 1 + 2 + 1 + 1 — Comparing the second bond basket with the full portfolio quantifies the dilution of a standalone timing gain.
 
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.7215 | 2.5103 | 2.2924 |
+| Two-level bond sizing | 2.7260 | 2.5137 | 2.2982 |
+| Inverted rule | 2.7214 | 2.5122 | 2.2927 |
+
 ## Sources
 
 - [Dash for Cash: Monthly Market Impact of Institutional Liquidity Needs](https://ideas.repec.org/a/oup/rfinst/v33y2020i1p75-111..html)

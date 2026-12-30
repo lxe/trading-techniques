@@ -19,3 +19,15 @@ The equal trend and carry blend scored 0.032 Sharpe, trailing both passive long 
 ## Research value
 
 1 + 2 + 1 + 1 — Passive and shifted controls both beat the commodity blend, which also weakens portfolio Sharpe.
+
+## Related techniques
+
+- [Keeping futures signals on identifiable contracts](../techniques/data/contract-identity.md)
+
+## Related leads
+
+- [Commodity carry and trend in deferred futures](commodity-carry-and-trend-in-deferred-futures.md)
+
+## Sources
+
+- [Commodity Strategies Based on Momentum, Term Structure, and Idiosyncratic Volatility](https://doi.org/10.1002/fut.21656)

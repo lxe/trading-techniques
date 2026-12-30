@@ -20,6 +20,13 @@ Development Sharpe rose by 0.008, 0.006 and 0.004. Drawdown narrowed from 7.94% 
 
 1 + 2 + 1 + 1 — The gradual cut reduces drawdown without extra orders, though the underlying stress score needs calibration.
 
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.7215 | 2.5103 | 2.2924 |
+| Gradual cuts | 2.7295 | 2.5166 | 2.2964 |
+
 ## Project evidence
 
 - [Trend whipsaw and inactive allocations](../cases/trend.md)

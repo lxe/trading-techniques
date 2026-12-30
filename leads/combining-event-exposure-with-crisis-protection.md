@@ -19,3 +19,17 @@ The initial combination raised estimated annualized growth by 1.65 percentage po
 ## Research value
 
 2 + 3 + 2 + 1 — Later component tests expose crisis dependence and shared funding behind a promising combination.
+
+## Related techniques
+
+- [Testing a new strategy in a shared account](../techniques/portfolio/marginal-contribution.md)
+
+## Related leads
+
+- [Long volatility during synchronized market stress](long-volatility-during-synchronized-market-stress.md)
+- [Equity drift before a Federal Reserve decision](equity-drift-before-a-federal-reserve-decision.md)
+- [Separate crisis exclusions before accepting an improvement](separate-crisis-exclusions-before-accepting-an-improvement.md)
+
+## Sources
+
+- [Federal Reserve historical meeting materials for the Federal Open Market Committee](https://www.federalreserve.gov/monetarypolicy/fomchistorical)

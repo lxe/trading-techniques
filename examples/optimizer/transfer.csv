@@ -1,0 +1,13 @@
+family,method,tested,qualified,delay,sizes,dip,impact
+Volume,adaptive,2304,7,....XXX,XXXXXXX,XXXXXXX,XXXXXXX
+Volume,uniform,2304,0,,,,
+Minimum size,adaptive,2304,10,XXXXXXXXX.,XXX.XXXXXX,..X.XXXX..,XXXXXXXXXX
+Minimum size,uniform,2304,0,,,,
+Maximum size,adaptive,2304,9,X....X...,XXXXXXXX.,XXXXXXXX.,XX..XXXX.
+Maximum size,uniform,2304,1,.,X,X,X
+Volatility floor,adaptive,2304,0,,,,
+Volatility floor,uniform,2304,0,,,,
+Exit,adaptive,2304,5,.....,XXXXX,.XXXX,.....
+Exit,uniform,2304,0,,,,
+Combined,adaptive,2304,5,..X.X,XXXXX,XX.XX,XXXXX
+Combined,uniform,2304,0,,,,

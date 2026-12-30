@@ -24,3 +24,4 @@ Rebuild the frozen choices from sorted development rows, checking arm, minimum d
 
 - [Freezing a hypothesis before validation](../design/frozen-tests.md)
 - [Detecting distinct settings that produce the same return path](../optimization/path-deduplication.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

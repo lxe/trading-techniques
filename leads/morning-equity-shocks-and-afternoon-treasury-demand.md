@@ -19,3 +19,12 @@ The 2020–2026 morning equity to afternoon Treasury test produced Sharpe ratios
 ## Research value
 
 1 + 1 + 0 + 1 — The delayed Treasury response is consistently weak across the tested morning shock variants.
+
+## Related techniques
+
+- [Using morning credit and rate moves to test afternoon equity direction](../techniques/signals/morning-credit-lead.md)
+
+## Related leads
+
+- [Morning equity shocks and afternoon euro futures](morning-equity-shocks-and-afternoon-euro-futures.md)
+- [Morning bond and credit moves as equity predictors](morning-bond-and-credit-moves-as-equity-predictors.md)

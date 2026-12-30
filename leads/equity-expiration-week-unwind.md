@@ -19,3 +19,13 @@ The three-session futures fade scored 0.416 Sharpe, close to the fourth-Friday p
 ## Research value
 
 2 + 2 + 1 + 1 — A neighboring Friday nearly reproduces the expiration fade, giving a useful calendar placebo.
+
+## Related leads
+
+- [Monthly options expiration and subsequent reversal](monthly-options-expiration-and-subsequent-reversal.md)
+- [Technology rebound after options expiration](technology-rebound-after-options-expiration.md)
+
+## Sources
+
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)
+- [Cboe three-month volatility index history (VIX3M, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv)

@@ -20,6 +20,8 @@ Persist the active cap until a defined release condition holds. Retry blocked re
 
 2 + 2 + 1 + 1 — A routine order threshold can suppress an urgent position reduction.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `emergency_cap`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Net positions and risk-reducing orders](../../cases/orders.md)

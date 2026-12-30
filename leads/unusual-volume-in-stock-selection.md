@@ -19,3 +19,11 @@ The 15% abnormal-volume blend added 0.006 to portfolio Sharpe while stock drawdo
 ## Research value
 
 1 + 1 + 0 + 1 — The apparent volume benefit disappears at a neighboring weight and comes with deeper stock losses.
+
+## Related leads
+
+- [Quiet-volume screen for new stock purchases](quiet-volume-screen-for-new-stock-purchases.md)
+
+## Sources
+
+- [Price Momentum and Trading Volume](https://ideas.repec.org/a/bla/jfinan/v55y2000i5p2017-2069.html)

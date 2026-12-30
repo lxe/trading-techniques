@@ -19,3 +19,8 @@ A larger intraday allocation improved portfolio Sharpe by 0.025–0.044 at basel
 ## Research value
 
 1 + 3 + 1 + 1 — Cost stress turns a larger intraday allocation from an apparent improvement into a portfolio loss.
+
+## Related leads
+
+- [Allocating risk between daily and intraday strategies](allocating-risk-between-daily-and-intraday-strategies.md)
+- [Relaxing the intraday gross exposure cap](relaxing-the-intraday-gross-exposure-cap.md)

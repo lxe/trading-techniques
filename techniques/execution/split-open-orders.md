@@ -25,6 +25,8 @@ Restart on both sides of the effective time and replay the action twice. Check t
 
 2 + 3 + 1 + 1 — Adjusting the position without the working order changes exposure at a split.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `split_rebase`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Rebasing open orders and cumulative fills across a split](../../cases/study-split-open-orders.md)

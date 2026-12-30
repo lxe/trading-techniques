@@ -19,3 +19,7 @@ The 50/25/25 blend produced Sharpe of 2.247 and 6.78% drawdown. Increasing crypt
 ## Research value
 
 0 + 1 + 0 + 1 — More aggressive fixed weights trade deeper drawdown for growth in a routine allocation comparison.
+
+## Related leads
+
+- [Monthly risk budgets across three strategies](monthly-risk-budgets-across-three-strategies.md)

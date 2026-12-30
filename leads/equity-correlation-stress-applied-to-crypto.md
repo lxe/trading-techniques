@@ -19,3 +19,12 @@ A 25% minimum allocation reduced portfolio drawdown from 6.47% to 6.14% and adde
 ## Research value
 
 1 + 2 + 1 + 1 — Removing 2020 nearly eliminates the apparent benefit of extending the equity brake to crypto.
+
+## Related techniques
+
+- [Scaling exposure as sector correlations rise](../techniques/signals/correlation-brake.md)
+- [Measuring dependence on a single crisis](../techniques/validation/event-concentration.md)
+
+## Related leads
+
+- [Rising correlations among equity sectors](rising-correlations-among-equity-sectors.md)

@@ -26,3 +26,4 @@ Print the number of eligible and admitted parents by family. Test the underfille
 
 - [Detecting distinct settings that produce the same return path](../optimization/path-deduplication.md)
 - [Testing a neighborhood around a cutoff](../validation/threshold-neighborhood.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

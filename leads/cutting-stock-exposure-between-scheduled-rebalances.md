@@ -19,3 +19,9 @@ Sharpe declined by 0.009–0.016 across the tested configurations.
 ## Research value
 
 0 + 1 + 0 + 1 — The midmonth stock cut consistently hurts Sharpe but its reduction fraction is unspecified.
+
+## Related leads
+
+- [Midmonth risk adjustments for monthly stock holdings](midmonth-risk-adjustments-for-monthly-stock-holdings.md)
+- [Adjusting stock exposure between monthly selections](adjusting-stock-exposure-between-monthly-selections.md)
+- [Weekly volatility limits on monthly stock positions](weekly-volatility-limits-on-monthly-stock-positions.md)

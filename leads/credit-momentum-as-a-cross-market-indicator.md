@@ -19,3 +19,8 @@ The credit-led currency and Treasury variants produced Sharpe ratios from −0.0
 ## Research value
 
 1 + 1 + 0 + 1 — The same credit cutoff gives two weak cross-market results with no clear follow-through horizon.
+
+## Related leads
+
+- [High-yield spread shocks and defensive flows](high-yield-spread-shocks-and-defensive-flows.md)
+- [Commodity terms of trade and currency spreads](commodity-terms-of-trade-and-currency-spreads.md)

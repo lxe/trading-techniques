@@ -19,3 +19,16 @@ All five return decompositions lowered portfolio Sharpe by 0.0400–0.1040 acros
 ## Research value
 
 1 + 2 + 1 + 1 — Fixing the ranking formula isolates return decomposition, which still loses outside 2020.
+
+## Related techniques
+
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)
+
+## Related leads
+
+- [Stock ranking by intraday residual trends](stock-ranking-by-intraday-residual-trends.md)
+- [Blending daily and intraday stock trend ranks](blending-daily-and-intraday-stock-trend-ranks.md)
+
+## Sources
+
+- [The cross-section of intraday and overnight returns](https://ideas.repec.org/a/eee/jfinec/v141y2021i1p172-194.html)

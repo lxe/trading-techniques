@@ -27,3 +27,4 @@ Diff resolved configurations to confirm exactly two toggles. Compute the same co
 - [Testing a new strategy in a shared account](../portfolio/marginal-contribution.md)
 - [Testing a boundary winner against removal and excess exposure](../design/endpoint-falsifiers.md)
 - [Executing a complete candidate and cost matrix](../optimization/sweep-matrix.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

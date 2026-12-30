@@ -28,3 +28,4 @@ Compare explicit circular draws with matrix multiplication for small cases, incl
 
 - [Testing a selected result against the best chance improvement](../optimization/selection-maxima.md)
 - [Paired block intervals for incremental performance](../validation/paired-bootstrap.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

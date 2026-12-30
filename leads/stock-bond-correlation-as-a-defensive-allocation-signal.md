@@ -19,3 +19,12 @@ Using stock–bond correlation to rotate defensive assets produced long–short 
 ## Research value
 
 1 + 2 + 1 + 1 — Comparing both implementations reveals substantial drawdown even for the positive long-only rotation.
+
+## Related techniques
+
+- [Defensive allocation by stock–bond correlation and yield changes](../techniques/portfolio/defensive-asset-routing.md)
+
+## Related leads
+
+- [Defensive assets under changing rate correlations](defensive-assets-under-changing-rate-correlations.md)
+- [Requiring negative correlation for defensive bonds](requiring-negative-correlation-for-defensive-bonds.md)

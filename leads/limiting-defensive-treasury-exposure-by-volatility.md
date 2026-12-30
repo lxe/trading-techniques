@@ -19,3 +19,8 @@ All four Treasury volatility targets reduced 2015–24 macro Sharpe from 1.371 t
 ## Research value
 
 0 + 1 + 0 + 1 — Four volatility caps fail on the same Treasury allocation.
+
+## Related leads
+
+- [Capping defensive gold by realized volatility](capping-defensive-gold-by-realized-volatility.md)
+- [Consistent risk targets across defensive funds](consistent-risk-targets-across-defensive-funds.md)

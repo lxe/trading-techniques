@@ -19,3 +19,19 @@ SPY regular-session returns averaged −4.3 bp on policy dates, +4.2 bp on infla
 ## Research value
 
 1 + 2 + 1 + 1 — Two announcements have positive daytime means but all three additions weaken the account.
+
+## Related techniques
+
+- [Separating a signal from passive exposure](../techniques/design/matched-controls.md)
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
+
+## Related leads
+
+- [Scheduled macro announcement risk premium](scheduled-macro-announcement-risk-premium.md)
+- [Equity drift before a Federal Reserve decision](equity-drift-before-a-federal-reserve-decision.md)
+
+## Sources
+
+- [Federal Reserve historical meeting materials for the Federal Open Market Committee](https://www.federalreserve.gov/monetarypolicy/fomchistorical)
+- [Bureau of Labor Statistics Consumer Price Index release schedule](https://www.bls.gov/schedule/news_release/cpi.htm)
+- [Bureau of Labor Statistics archive of Employment Situation releases](https://www.bls.gov/bls/news-release/empsit.htm)

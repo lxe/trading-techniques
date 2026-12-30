@@ -16,6 +16,8 @@ Save the last matching snapshot and first unmatched records. Reduce the input wh
 
 0 + 3 + 0 + 1 — Comparing the first divergent event is a standard debugging step. It narrows the search even when final returns agree.
 
+Reproducibility 2/2 — Run `python3 examples/shadow.py` to locate the first change after removing fees, delaying a bar or dropping the final balance.
+
 ## Project evidence
 
 - [Simulator causality and implementation equivalence](../../cases/runtime.md)

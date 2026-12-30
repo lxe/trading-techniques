@@ -19,3 +19,16 @@ At two basis points per side and 0.60% borrow, adding 40% corporate bonds barely
 ## Research value
 
 1 + 1 + 1 + 1 — The credit substitution reduced drawdown by a point with almost no change in Sharpe.
+
+## Related techniques
+
+- [Separating early-month Treasury supply from month-end demand](../techniques/signals/treasury-flow-cycle.md)
+
+## Related leads
+
+- [Two-sided Treasury calendar flow](two-sided-treasury-calendar-flow.md)
+- [Intermediate Treasuries and corporate bonds around month-end](intermediate-treasuries-and-corporate-bonds-around-month-end.md)
+
+## Sources
+
+- [Predictable End-of-Month Treasury Returns](https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2019/12/17-19.Schwarz.pdf)

@@ -19,3 +19,8 @@ Correlation-aware weights moved portfolio Sharpe by −0.0016 to +0.0035 despite
 ## Research value
 
 1 + 2 + 1 + 1 — Correlation adjustments barely move portfolio Sharpe despite a small stock drawdown benefit.
+
+## Related leads
+
+- [Diversification among momentum winners](diversification-among-momentum-winners.md)
+- [Alternative position weights for residual stock trends](alternative-position-weights-for-residual-stock-trends.md)

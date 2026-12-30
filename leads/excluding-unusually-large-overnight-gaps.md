@@ -19,3 +19,11 @@ The three overnight gap caps reduced intraday Sharpe from 2.138 to 2.042–2.129
 ## Research value
 
 0 + 1 + 0 + 1 — Three normalized gap cutoffs fail in most years, a routine exclusion test.
+
+## Related techniques
+
+- [Conditioning new entries on the overnight gap](../techniques/signals/gap-alignment.md)
+
+## Related leads
+
+- [Opening-gap direction and morning entry windows](opening-gap-direction-and-morning-entry-windows.md)

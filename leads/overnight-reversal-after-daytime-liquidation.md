@@ -19,3 +19,13 @@ Moving from daily prices to 15:55–09:31 execution left the standardized sellof
 ## Research value
 
 2 + 3 + 1 + 1 — Replaying attainable near-close and reopening prices leaves little overnight edge after cost stress.
+
+## Related techniques
+
+- [Filtering pullbacks by position within the daily range](../techniques/signals/range-position.md)
+- [Ranking and neutralizing each component’s best days](../techniques/validation/best-day-deletion.md)
+
+## Related leads
+
+- [Overnight reversal of closing pressure](overnight-reversal-of-closing-pressure.md)
+- [Checking a Treasury overnight short after reversing costs](checking-a-treasury-overnight-short-after-reversing-costs.md)

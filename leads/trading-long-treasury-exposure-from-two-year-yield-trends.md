@@ -19,3 +19,12 @@ Bidirectional yield signals produced Sharpe of −1.36 to −0.91 in the crisis 
 ## Research value
 
 2 + 2 + 1 + 1 — Excluding one tightening year reverses the apparent benefit of the inverse-only bond position.
+
+## Related leads
+
+- [Front-end monetary policy trends](front-end-monetary-policy-trends.md)
+- [Replicating short signals with inverse funds](replicating-short-signals-with-inverse-funds.md)
+
+## Sources
+
+- [FRED two-year US Treasury constant maturity yield (DGS2)](https://fred.stlouisfed.org/series/DGS2)

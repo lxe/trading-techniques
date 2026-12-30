@@ -19,3 +19,8 @@ Smoothing the stock exposure threshold added only 0.0005–0.0008 to portfolio S
 ## Research value
 
 0 + 1 + 0 + 1 — Smoothing a familiar trend threshold moves Sharpe by less than a thousandth.
+
+## Related leads
+
+- [Adjusting stock exposure between monthly selections](adjusting-stock-exposure-between-monthly-selections.md)
+- [Cutting stock exposure between scheduled rebalances](cutting-stock-exposure-between-scheduled-rebalances.md)

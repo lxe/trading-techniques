@@ -25,3 +25,4 @@ Compare expected and observed pairs as multisets, require the baseline at every 
 - [Measuring the interaction between two portfolio changes](../optimization/factorial-interaction.md)
 - [Benchmarking parallel sweeps with deterministic reductions](../optimization/worker-scaling.md)
 - [Generating reversible source variants for backtest sweeps](../simulation/variant-isolation.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

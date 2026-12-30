@@ -20,6 +20,16 @@ Blending 25% of the volatility-curve percentile into the macro score reduced 201
 
 0 + 1 + 1 + 1 — Nearby blend weights and higher costs expose the fragility of the smallest apparent gain.
 
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Four equal weights | 2.6642 | 2.4582 | 2.2441 |
+| 15% blend | 2.6850 | 2.4747 | 2.2623 |
+| 25% blend | 2.6775 | 2.4666 | 2.2512 |
+| 35% blend | 2.6781 | 2.4695 | 2.2518 |
+
 ## Sources
 
 - [Hedging demand and market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v142y2021i1p377-403.html)

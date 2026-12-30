@@ -19,3 +19,12 @@ The Treasury shock filter added 0.0059 to baseline Sharpe but lost seven basis p
 ## Research value
 
 1 + 1 + 0 + 1 — A small Sharpe gain costs growth without reducing drawdown.
+
+## Related techniques
+
+- [Defensive allocation by stock–bond correlation and yield changes](../techniques/portfolio/defensive-asset-routing.md)
+
+## Related leads
+
+- [Gold and Treasury price regimes](gold-and-treasury-price-regimes.md)
+- [Credit and yield-curve warnings after publication delays](credit-and-yield-curve-warnings-after-publication-delays.md)

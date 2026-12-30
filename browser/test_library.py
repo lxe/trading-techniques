@@ -1,8 +1,11 @@
 """Run after building the static site with python3 browser/build.py."""
 
+import csv
 import json
 import os
 import re
+import subprocess
+import sys
 import unicodedata
 import unittest
 from urllib.parse import unquote
@@ -67,6 +70,72 @@ class Library(unittest.TestCase):
                 build.score(
                     {**self.data["pages"]["differential-replay"], axis: limit + 1}
                 )
+
+    def test_result_context(self):
+        for key, page in self.data["leads"].items():
+            if page["evidence"]:
+                self.assertTrue(page.get("outcome"), key)
+                self.assertTrue(
+                    any(page[k] for k in ("cases", "sources", "techniques", "related")),
+                    f"Add relevant context for {key}",
+                )
+
+    def test_reproducibility(self):
+        for group in ("pages", "leads"):
+            for k, page in self.data[group].items():
+                rating = page["reproducibility"]
+                self.assertIn(rating, (0, 1, 2), k)
+                self.assertEqual(bool(rating), bool(page["check"]), k)
+        news = self.data["pages"]["news-adapter-clock"]
+        self.assertEqual((news["evidence"], news["reproducibility"]), (0, 2))
+        self.assertEqual(self.data["leads"]["L163"]["reproducibility"], 1)
+        for check in (
+            "3/2 — Test",
+            "2/2 — Missing script",
+            "2/2 — `python3 examples/missing.py`",
+        ):
+            with self.assertRaises(ValueError):
+                build.rate(
+                    {"id": "fixture", "path": "fixture"},
+                    "1+1+1+1 — Test\n\nReproducibility " + check,
+                )
+
+    def test_examples(self):
+        for script in (
+            "coverage.py",
+            "news_clock.py",
+            "shadow.py",
+            "optimizer/check.py",
+            "execution/benchmark.py",
+        ):
+            with self.subTest(script=script):
+                cmd = [sys.executable, "-B", str(build.ROOT / "examples" / script)]
+                if script.endswith("benchmark.py"):
+                    cmd.append("demo")
+                run = subprocess.run(
+                    cmd, capture_output=True, text=True, timeout=20, check=False
+                )
+                self.assertEqual(run.returncode, 0, run.stderr)
+
+    def test_chart_matches_proposals(self):
+        with (build.ROOT / "examples/optimizer/screen.csv").open() as f:
+            batches = {
+                (
+                    "run-" + r["search"],
+                    {"adaptive": "ga", "uniform": "random"}[r["method"]],
+                    r["generation"],
+                ): r
+                for r in csv.DictReader(f)
+            }
+        best = {}
+        for r in self.data["curves"]:
+            arm = (r["run"], r["arm"])
+            batch = batches.pop((*arm, r["generation"]))
+            self.assertEqual(len(batch["positive"]), int(r["tested"]))
+            self.assertEqual(batch["positive"].count("X"), int(r["positive"]))
+            best[arm] = max(best.get(arm, float("-inf")), float(batch["best"]))
+            self.assertAlmostEqual(best[arm], float(r["best_so_far"]), places=12)
+        self.assertFalse(batches)
 
     def test_chart(self):
         rows = self.data["curves"]

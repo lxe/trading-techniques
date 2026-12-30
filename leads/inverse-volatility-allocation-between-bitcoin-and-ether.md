@@ -19,3 +19,8 @@ Inverse-volatility weights increased drawdown from 6.47% to 7.02%. Even with the
 ## Research value
 
 1 + 2 + 0 + 1 — Holding two different gold settings fixed isolates the drawdown increase from crypto reweighting.
+
+## Related leads
+
+- [Inverse-volatility crypto weights and a shorter gold filter](inverse-volatility-crypto-weights-and-a-shorter-gold-filter.md)
+- [Gold risk target within a crypto and gold allocation](gold-risk-target-within-a-crypto-and-gold-allocation.md)

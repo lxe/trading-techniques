@@ -19,3 +19,12 @@ Before the US open, Nasdaq and S&P futures had Sharpe of −1.61 and −1.04 at 
 ## Research value
 
 1 + 1 + 1 + 1 — Both equity indexes lose in every reported year of the pre-open session.
+
+## Related techniques
+
+- [Breakout bands by time of day](../techniques/signals/checkpoint-breakout.md)
+
+## Related leads
+
+- [Transferring an opening-range breakout to other markets](transferring-an-opening-range-breakout-to-other-markets.md)
+- [International handoff and closing auction drift](international-handoff-and-closing-auction-drift.md)

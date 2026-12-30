@@ -19,3 +19,12 @@ The month-end rule applied to currency futures and gold produced Sharpe ratios b
 ## Research value
 
 0 + 1 + 0 + 1 — The currency and gold extension loses across variants, but the conditional trigger is incomplete.
+
+## Related techniques
+
+- [Estimating rebalancing pressure from portfolio drift](../techniques/signals/allocation-drift.md)
+
+## Related leads
+
+- [Conditional stock and bond rebalancing flow](conditional-stock-and-bond-rebalancing-flow.md)
+- [Quarter-boundary pressure outside equities](quarter-boundary-pressure-outside-equities.md)

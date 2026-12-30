@@ -19,3 +19,12 @@ Overnight TLT longs had Sharpe of −0.979 at normal costs and −1.682 at doubl
 ## Research value
 
 2 + 3 + 0 + 1 — Reversing only gross returns prevents treating the losing long strategy’s costs as short-side income.
+
+## Related techniques
+
+- [Separating spread, slippage and borrow](../techniques/execution/cost-ladder.md)
+- [Testing direction with inverted and delayed signals](../techniques/design/inverted-controls.md)
+
+## Related leads
+
+- [Overnight reversal after daytime liquidation](overnight-reversal-after-daytime-liquidation.md)

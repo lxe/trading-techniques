@@ -19,3 +19,7 @@ The recent drawdown filters lowered portfolio Sharpe by 0.023–0.055. Even the 
 ## Research value
 
 1 + 1 + 1 + 1 — Preferring deeper recent losses does less damage than any drawdown exclusion.
+
+## Related leads
+
+- [Absolute return and drawdown limits on stock purchases](absolute-return-and-drawdown-limits-on-stock-purchases.md)

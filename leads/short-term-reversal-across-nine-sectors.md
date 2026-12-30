@@ -19,3 +19,16 @@ All five reversal strategies lost money in 2015–2024. At base costs their Shar
 ## Research value
 
 1 + 2 + 1 + 1 — A strong earlier sector reversal result becomes negative across every later specification.
+
+## Related techniques
+
+- [Filtering pullbacks by position within the daily range](../techniques/signals/range-position.md)
+
+## Related leads
+
+- [Weekly reversal across nine market-adjusted sectors](weekly-reversal-across-nine-market-adjusted-sectors.md)
+- [Sector fund closing reversals](sector-fund-closing-reversals.md)
+
+## Sources
+
+- [Industries and Stock Return Reversals](https://ideas.repec.org/a/cup/jfinqa/v50y2015i1-2p89-117_00.html)

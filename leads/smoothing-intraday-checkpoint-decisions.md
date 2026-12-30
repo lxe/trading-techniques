@@ -19,3 +19,12 @@ All smoothing and denser-grid variants lowered portfolio Sharpe by 0.0215–0.18
 ## Research value
 
 2 + 3 + 1 + 1 — Denser sampling still leaves a large one-minute timing penalty, separating checkpoint frequency from execution sensitivity.
+
+## Related techniques
+
+- [Breakout bands by time of day](../techniques/signals/checkpoint-breakout.md)
+- [Separating signal sampling times from execution latency](../techniques/validation/decision-clock-shifts.md)
+
+## Related leads
+
+- [Early Nasdaq checkpoint and relative volume](early-nasdaq-checkpoint-and-relative-volume.md)

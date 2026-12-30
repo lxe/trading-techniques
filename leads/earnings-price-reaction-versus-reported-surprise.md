@@ -19,3 +19,16 @@ Across roughly 6,200 earnings events with entry delayed three sessions, the anno
 ## Research value
 
 2 + 2 + 2 + 1 — Matching delayed entries across thousands of events favors earnings surprise over reaction or blend.
+
+## Related techniques
+
+- [Auditing the first observable filing](../techniques/data/filing-time.md)
+
+## Related leads
+
+- [Filing-confirmed earnings drift](filing-confirmed-earnings-drift.md)
+- [Earnings surprises in a residual trend ranking](earnings-surprises-in-a-residual-trend-ranking.md)
+
+## Sources
+
+- [Post-Earnings-Announcement Drift: Delayed Price Response or Risk Premium?](https://doi.org/10.2307/2491062)

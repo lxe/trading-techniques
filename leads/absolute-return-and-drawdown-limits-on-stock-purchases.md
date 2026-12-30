@@ -19,3 +19,17 @@ The absolute trend filter cut 2015–2024 portfolio Sharpe from 2.681 to 2.670 a
 ## Research value
 
 0 + 1 + 1 + 1 — Independent and joint exclusions test whether the drawdown limit supplies information beyond absolute trend.
+
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Positive trend | 2.6698 | 2.4643 | 2.2529 |
+| Drawdown limit | 2.6565 | 2.4492 | 2.2363 |
+| Both filters | 2.6522 | 2.4473 | 2.2330 |
+
+## Related leads
+
+- [Recent drawdown as a stock quality measure](recent-drawdown-as-a-stock-quality-measure.md)
+- [Excluding recent extreme gainers from new stock purchases](excluding-recent-extreme-gainers-from-new-stock-purchases.md)

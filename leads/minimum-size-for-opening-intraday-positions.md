@@ -19,3 +19,11 @@ The order audit found that one sizing path filtered new exposures at 0.5% of equ
 ## Research value
 
 2 + 3 + 1 + 1 — Inconsistent minimums left one to five shares for the second order, pointing to a shared filter for openings that still permits exits.
+
+## Related techniques
+
+- [Modeling nonlinear commissions at the order level](../techniques/execution/commission-boundaries.md)
+
+## Related leads
+
+- [Suppressing small position adjustments](suppressing-small-position-adjustments.md)

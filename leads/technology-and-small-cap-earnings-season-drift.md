@@ -19,3 +19,8 @@ The earnings-season QQQ minus IWM spread scored 0.042 Sharpe over 21 years, vers
 ## Research value
 
 1 + 2 + 0 + 1 — The unhedged control reveals how little the reporting window contributes to the relative trade.
+
+## Related techniques
+
+- [Separating a signal from passive exposure](../techniques/design/matched-controls.md)
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)

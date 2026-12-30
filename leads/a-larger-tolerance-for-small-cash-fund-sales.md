@@ -19,3 +19,12 @@ Changes in Sharpe were between −0.001 and 0.004. The experiment found little b
 ## Research value
 
 0 + 1 + 0 + 1 — The cash-trim tolerance produces tiny changes and lacks an explicit percentage denominator.
+
+## Related techniques
+
+- [Computing funding trims on planned positions](../techniques/execution/projected-holdings.md)
+
+## Related leads
+
+- [Small residual cash allocations](small-residual-cash-allocations.md)
+- [Wider trading bands for risky holdings and cash sweeps](wider-trading-bands-for-risky-holdings-and-cash-sweeps.md)

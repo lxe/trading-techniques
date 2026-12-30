@@ -19,3 +19,12 @@ From 2018 to 2024 the tail-price filter produced intraday Sharpe of 2.016 versus
 ## Research value
 
 1 + 2 + 1 + 1 — Both option filters lose to their inverses, giving a useful direction check despite unspecified thresholds.
+
+## Related leads
+
+- [Testing lagged option skew against equity returns](testing-lagged-option-skew-against-equity-returns.md)
+- [Options-market conditions for intraday participation](options-market-conditions-for-intraday-participation.md)
+
+## Sources
+
+- [Cboe DataShop interval quotes for listed options](https://datashop.cboe.com/option-quote-intervals)

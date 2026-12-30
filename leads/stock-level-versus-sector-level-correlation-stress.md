@@ -19,3 +19,12 @@ The stock measure triggered on 752 days versus 563 for the sector measure. All f
 ## Research value
 
 2 + 2 + 1 + 1 — Counting 189 more warning days shows how stock-level detail changes the intervention rate while weakening returns.
+
+## Related techniques
+
+- [Scaling exposure as sector correlations rise](../techniques/signals/correlation-brake.md)
+
+## Related leads
+
+- [Rising correlations among equity sectors](rising-correlations-among-equity-sectors.md)
+- [Concentration in common sector factors](concentration-in-common-sector-factors.md)

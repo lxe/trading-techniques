@@ -19,3 +19,12 @@ At half a basis point of cost, the final-half-hour equity futures tests scored b
 ## Research value
 
 0 + 1 + 0 + 1 — Starting the Nasdaq trade half an hour earlier barely helps in the recent sample.
+
+## Related leads
+
+- [Last-hour continuation after a large move](last-hour-continuation-after-a-large-move.md)
+- [Late equity moves before leveraged fund rebalancing](late-equity-moves-before-leveraged-fund-rebalancing.md)
+
+## Sources
+
+- [Who trades at the close? Implications for price discovery and liquidity](https://ideas.repec.org/a/eee/finmar/v66y2023ics1386418123000502.html)

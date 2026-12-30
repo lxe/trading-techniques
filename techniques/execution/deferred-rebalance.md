@@ -21,6 +21,8 @@ Repeat with the sale delayed until after a market decline cancels new entries. E
 
 2 + 3 + 1 + 1 — Rechecking the decision and its allocation at release prevents a delayed sale from funding an obsolete or oversized purchase.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `cash_release`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Net positions and risk-reducing orders](../../cases/orders.md)

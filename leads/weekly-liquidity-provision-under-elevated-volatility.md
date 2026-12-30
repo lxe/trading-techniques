@@ -19,3 +19,15 @@ For large US stocks the unconditional reversal score was −0.02 Sharpe versus 0
 ## Research value
 
 1 + 2 + 1 + 1 — Comparing gated and unconditional reversal separates a high-volatility benefit from years of inactivity.
+
+## Related techniques
+
+- [Scaling within-industry reversal trades by market stress](../techniques/signals/industry-liquidity-reversal.md)
+
+## Related leads
+
+- [Stress-conditioned peer reversal](stress-conditioned-peer-reversal.md)
+
+## Sources
+
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)

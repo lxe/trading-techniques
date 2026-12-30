@@ -19,3 +19,8 @@ Ranking upside versus downside variation reduced portfolio Sharpe by 0.018–0.0
 ## Research value
 
 1 + 2 + 1 + 1 — The opposite semivolatility control challenges the downside rationale at fixed trend selection.
+
+## Related leads
+
+- [Weighting stock positions by downside volatility](weighting-stock-positions-by-downside-volatility.md)
+- [Dividing a market-adjusted trend by downside risk](dividing-a-market-adjusted-trend-by-downside-risk.md)

@@ -22,6 +22,8 @@ Match the ticket’s cumulative fill to the amendment sequence before replacing 
 
 3 + 3 + 2 + 1 — An amendment and a reverse split can leave the same order total with different quantities still working. Replay each change against fills in the units used at that time.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `amendment`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Distinguishing revised requests from converted quantities](../../cases/study-amended-order-remainder.md)

@@ -19,3 +19,8 @@ The two gold ladders increased component drawdown from 15.6% to 19.4% and 17.9%.
 ## Research value
 
 1 + 2 + 1 + 1 — A nearly unchanged portfolio score hides deeper drawdowns in both gold variants.
+
+## Related leads
+
+- [Graded gold trend exposure](graded-gold-trend-exposure.md)
+- [Shared gold trend rules across allocations](shared-gold-trend-rules-across-allocations.md)

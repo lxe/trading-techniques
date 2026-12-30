@@ -19,3 +19,8 @@ The defensive hedge reduced portfolio drawdown from 5.38% to 4.34%, but the incr
 ## Research value
 
 2 + 3 + 1 + 1 — An unconditional hedge matches the timed result and the incremental interval spans zero despite lower drawdown.
+
+## Related leads
+
+- [Adding the dollar to a defensive rotation](adding-the-dollar-to-a-defensive-rotation.md)
+- [Dollar exposure after allocating reserves to gold](dollar-exposure-after-allocating-reserves-to-gold.md)

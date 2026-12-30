@@ -19,3 +19,8 @@ The pullback signal added 0.008 to Sharpe at 15% weight but lost 0.009 at 20% an
 ## Research value
 
 1 + 1 + 0 + 1 — A five-point change in blend weight reverses the skipped-week benefit.
+
+## Related leads
+
+- [Skipping recent sessions in a stock ranking](skipping-recent-sessions-in-a-stock-ranking.md)
+- [Short-term stock reversals in uptrends](short-term-stock-reversals-in-uptrends.md)

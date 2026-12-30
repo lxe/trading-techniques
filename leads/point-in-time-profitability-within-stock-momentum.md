@@ -19,3 +19,16 @@ Using only earlier filings, gross profitability reduced stock Sharpe from 1.391 
 ## Research value
 
 2 + 2 + 2 + 1 — Earlier filings and inverted ranks show that several quality measures weaken a fixed stock trend signal.
+
+## Related techniques
+
+- [Auditing the first observable filing](../techniques/data/filing-time.md)
+
+## Related leads
+
+- [Annual highs and profitability with historical stock membership](annual-highs-and-profitability-with-historical-stock-membership.md)
+- [Accruals and reinvestment in large-company selection](accruals-and-reinvestment-in-large-company-selection.md)
+
+## Sources
+
+- [The other side of value: The gross profitability premium](https://ideas.repec.org/a/eee/jfinec/v108y2013i1p1-28.html)

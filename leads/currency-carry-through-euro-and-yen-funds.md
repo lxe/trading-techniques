@@ -19,3 +19,9 @@ The carry strategy had Sharpe of −0.037 in 2011–24. A 10% allocation helped 
 ## Research value
 
 2 + 2 + 1 + 1 — Static dollar exposure beats the lagged carry addition, which also sacrifices substantial growth.
+
+## Related leads
+
+- [Dollar carry from international short rates](dollar-carry-from-international-short-rates.md)
+- [Short-rate changes across currencies](short-rate-changes-across-currencies.md)
+- [Currency carry and price momentum](currency-carry-and-price-momentum.md)

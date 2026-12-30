@@ -19,3 +19,17 @@ Inverse-volatility weights reduced 2015–2024 portfolio Sharpe from 2.681 to 2.
 ## Research value
 
 0 + 1 + 0 + 1 — Independent tests separate volatility weighting from shortening the gold trend window.
+
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Inverse volatility | 2.6539 | 2.4483 | 2.2386 |
+| Gold, 50 and 100 days | 2.6797 | 2.4742 | 2.2640 |
+
+## Related leads
+
+- [Inverse-volatility allocation between Bitcoin and Ether](inverse-volatility-allocation-between-bitcoin-and-ether.md)
+- [Volatility-managed bitcoin and ether trends](volatility-managed-bitcoin-and-ether-trends.md)
+- [Requiring two gold trend signals](requiring-two-gold-trend-signals.md)

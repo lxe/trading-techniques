@@ -19,3 +19,8 @@ Two-way midmonth changes raised turnover from 7.7 to 10.2–11.0 times capital a
 ## Research value
 
 2 + 2 + 1 + 1 — Two-way adjustments raise turnover and deepen stock losses while one-way cuts fail at every tolerance.
+
+## Related leads
+
+- [Midmonth risk adjustments for monthly stock holdings](midmonth-risk-adjustments-for-monthly-stock-holdings.md)
+- [Cutting stock exposure between scheduled rebalances](cutting-stock-exposure-between-scheduled-rebalances.md)

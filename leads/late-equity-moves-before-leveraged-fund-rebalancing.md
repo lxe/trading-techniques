@@ -19,3 +19,13 @@ After QQQ moves of at least 1% by 15:00, following the direction from 15:01 to 1
 ## Research value
 
 2 + 3 + 1 + 1 — A large gross closing move disappears as a net opportunity after excluding two crisis years and stressing costs.
+
+## Related leads
+
+- [Last-hour continuation after a large move](last-hour-continuation-after-a-large-move.md)
+- [Leveraged sector flows and intraday breakouts](leveraged-sector-flows-and-intraday-breakouts.md)
+
+## Sources
+
+- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://doi.org/10.1093/rof/rfv061)
+- [The Role of Leveraged ETFs and Option Market Imbalances on End-of-Day Price Dynamics](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3925725)

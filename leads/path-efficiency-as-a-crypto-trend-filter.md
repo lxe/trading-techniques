@@ -19,3 +19,8 @@ The efficiency filters reduced portfolio Sharpe by 0.063–0.129 and annualized 
 ## Research value
 
 1 + 1 + 0 + 1 — The efficiency filter loses materially, but the path window remains unspecified.
+
+## Related leads
+
+- [Scaling intraday risk by price-path efficiency](scaling-intraday-risk-by-price-path-efficiency.md)
+- [Intraday exposure floors in quiet markets](intraday-exposure-floors-in-quiet-markets.md)

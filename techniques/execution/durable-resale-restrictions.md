@@ -20,6 +20,8 @@ Restart after the purchase, again on Monday and once at Tuesday’s release boun
 
 2 + 3 + 2 + 1 — A session reset or missed callback can release newly purchased units before the modeled settlement boundary.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `resale_limit`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Preserving dated purchase restrictions across trading sessions](../../cases/study-durable-resale-restrictions.md)

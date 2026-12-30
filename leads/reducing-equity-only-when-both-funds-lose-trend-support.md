@@ -19,3 +19,8 @@ When both funds were below their 200-day means, the extra cut reduced portfolio 
 ## Research value
 
 0 + 1 + 0 + 1 — All four cuts lose under the familiar joint moving-average trigger.
+
+## Related leads
+
+- [Smoothing stock exposure near a market trend boundary](smoothing-stock-exposure-near-a-market-trend-boundary.md)
+- [Cutting stock exposure between scheduled rebalances](cutting-stock-exposure-between-scheduled-rebalances.md)

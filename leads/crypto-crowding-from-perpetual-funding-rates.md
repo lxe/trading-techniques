@@ -19,3 +19,15 @@ All seven funding-based filters lowered crypto Sharpe from 0.837 to 0.754–0.79
 ## Research value
 
 1 + 2 + 1 + 1 — Excluding 2020 erases nearly all of the funding filter’s apparent portfolio improvement.
+
+## Related techniques
+
+- [Cross-sectional momentum with perpetual funding](../techniques/signals/funded-momentum.md)
+
+## Related leads
+
+- [Spot Bitcoin and ether with separate funding signals](spot-bitcoin-and-ether-with-separate-funding-signals.md)
+
+## Sources
+
+- [Binance futures funding rate history endpoint](https://fapi.binance.com/fapi/v1/fundingRate)

@@ -19,3 +19,16 @@ At half a basis point of cost the short before auction clearance produced a net 
 ## Research value
 
 2 + 2 + 1 + 1 — Separating the auction legs uncovers a large post-clearance loss masked by the concession story.
+
+## Related techniques
+
+- [Testing Treasury returns after an auction clears](../techniques/signals/post-auction-relief.md)
+
+## Related leads
+
+- [Post-auction Treasury inventory relief](post-auction-treasury-inventory-relief.md)
+
+## Sources
+
+- [Intraday Price Pressure and Order Flow Around U.S. Treasury Auctions](https://www.newyorkfed.org/research/staff_reports/sr1188)
+- [US Treasury auction results and security terms API](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query)

@@ -22,6 +22,8 @@ Repeat with an observation aged exactly 15 minutes, another one second older, a 
 
 2 + 2 + 1 + 1 — A current signal can mask a stale execution instrument and admit a purchase at an unusable sizing price.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `proxy_entry`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Changing only the timestamp of an inverse instrument](../../cases/study-execution-instrument-freshness.md)

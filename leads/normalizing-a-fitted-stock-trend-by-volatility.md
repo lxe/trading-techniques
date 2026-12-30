@@ -19,3 +19,12 @@ Dividing the fitted trend by residual volatility reduced portfolio Sharpe by 0.0
 ## Research value
 
 1 + 1 + 1 + 1 — Square-root scaling adds little to the account while weakening the stock component.
+
+## Related techniques
+
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)
+
+## Related leads
+
+- [Stock momentum ranked by residual information ratio](stock-momentum-ranked-by-residual-information-ratio.md)
+- [Dividing a market-adjusted trend by downside risk](dividing-a-market-adjusted-trend-by-downside-risk.md)

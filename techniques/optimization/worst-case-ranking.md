@@ -27,3 +27,4 @@ Verify the minimum against the saved row-level scores. Repeat with the control i
 - [Scoring insurance separately from growth](../validation/risk-objective.md)
 - [Auditing a surrogate by replaying rejected proposals](../optimization/screen-recall.md)
 - [Testing whether the same proposals survive every perturbation](../optimization/transfer-intersection.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

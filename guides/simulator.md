@@ -27,6 +27,8 @@ All times are exchange local. The bar labeled 09:30 covers 09:30 up to 09:31, cl
 
 The two buys cost $1,011.30 before fees. The sale returns $1,009.50 before fees. The $1.80 trading loss plus $0.20 in fees reconciles to the $2.00 fall in cash.
 
+Run `python3 examples/shadow.py` to compare the replay with the hand-calculated account above. The script then removes fees, delays delivery and truncates the balance history in three separate tests. The first changed observation identifies a timing error, while an incorrect fee first appears in the fill stream.
+
 ## Implement the transitions
 
 Store a queue of events ordered by time, priority and sequence. Keep observation time separate from [availability time](../techniques/data/history-boundary.md). Record order IDs and execution IDs separately because one order can produce several fills. In this fixture a buy has positive quantity and a sale has negative quantity.

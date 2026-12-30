@@ -31,3 +31,4 @@ Run the incumbent against itself and require zero. Construct a worse drawdown an
 - [Scoring insurance separately from growth](../validation/risk-objective.md)
 - [Paired block intervals for incremental performance](../validation/paired-bootstrap.md)
 - [Precomputing a cheap overlay for candidate generation](../optimization/overlay-screen.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

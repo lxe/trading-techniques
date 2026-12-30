@@ -19,3 +19,9 @@ With the 35-day publication lag applied, the 21-year short-rate divergence scree
 ## Research value
 
 1 + 2 + 1 + 1 — Lagging the rate data by 35 days makes the divergence screen reproducible despite its weak range.
+
+## Related leads
+
+- [Dollar carry from international short rates](dollar-carry-from-international-short-rates.md)
+- [Currency carry and price momentum](currency-carry-and-price-momentum.md)
+- [Currency carry through euro and yen funds](currency-carry-through-euro-and-yen-funds.md)

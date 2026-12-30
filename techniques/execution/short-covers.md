@@ -23,6 +23,8 @@ Test a target of −30 on the original −80 position as well. With 35 working, 
 
 1 + 2 + 0 + 1 — A sign or quantity error during a cover can open a position in the opposite direction.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `reversal`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Net positions and risk-reducing orders](../../cases/orders.md)

@@ -19,3 +19,12 @@ At triple costs, adding skew or tail pricing produced macro Sharpe of 1.300 or 1
 ## Research value
 
 1 + 1 + 0 + 1 — A variance-premium vote increases drawdown in a partially specified warning system.
+
+## Related leads
+
+- [Testing lagged option skew against equity returns](testing-lagged-option-skew-against-equity-returns.md)
+- [Options-market warnings for equity allocations](options-market-warnings-for-equity-allocations.md)
+
+## Sources
+
+- [Cboe DataShop interval quotes for listed options](https://datashop.cboe.com/option-quote-intervals)

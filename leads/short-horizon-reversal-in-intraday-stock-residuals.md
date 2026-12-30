@@ -19,3 +19,12 @@ The ten- and 21-day intraday residual reversal variants produced Sharpe ratios b
 ## Research value
 
 1 + 1 + 1 + 1 — Intraday residual reversal is weak across two horizons, leaving the overnight contribution open.
+
+## Related leads
+
+- [Stock ranking by intraday residual trends](stock-ranking-by-intraday-residual-trends.md)
+- [Separating overnight and daytime residual trends](separating-overnight-and-daytime-residual-trends.md)
+
+## Sources
+
+- [Intraday Residual Reversal in the U.S. Stock Market](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4731947)

@@ -19,3 +19,16 @@ Earnings and revenue signals produced stock Sharpe of 1.210–1.307 against 1.39
 ## Research value
 
 1 + 2 + 1 + 1 — Prior filings keep the surprise screen timely, but every reported addition weakens the stock ranking.
+
+## Related techniques
+
+- [Auditing the first observable filing](../techniques/data/filing-time.md)
+
+## Related leads
+
+- [Earnings price reaction versus reported surprise](earnings-price-reaction-versus-reported-surprise.md)
+- [Filing-confirmed earnings drift](filing-confirmed-earnings-drift.md)
+
+## Sources
+
+- [Revenue surprises and stock returns](https://ideas.repec.org/a/eee/jaecon/v41y2006i1-2p147-171.html)

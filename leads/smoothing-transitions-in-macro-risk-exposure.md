@@ -19,3 +19,8 @@ Smoothing and tolerance bands reduced 2015–24 macro Sharpe from 1.337 to 1.268
 ## Research value
 
 1 + 2 + 1 + 1 — Fast risk restoration narrowly beats the baseline while symmetric smoothing loses.
+
+## Related leads
+
+- [Gradual exposure cuts as stress rises](gradual-exposure-cuts-as-stress-rises.md)
+- [Volatility curve inversion as an additional warning](volatility-curve-inversion-as-an-additional-warning.md)

@@ -19,3 +19,12 @@ Across ten factor spreads, Sharpe ranged from −0.077 to 0.254 for 2008–2026 
 ## Research value
 
 1 + 1 + 1 + 1 — Ten factor spreads fail together in the recent period, though the formation horizon is unclear.
+
+## Related leads
+
+- [Momentum across paired fund spreads](momentum-across-paired-fund-spreads.md)
+- [Style momentum excluding recent months](style-momentum-excluding-recent-months.md)
+
+## Sources
+
+- Factor Momentum and the Momentum Factor · `src-ea8afb418eda`

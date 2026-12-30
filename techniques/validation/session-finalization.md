@@ -26,6 +26,8 @@ Use the exchange calendar for shortened sessions. Remove the closing observation
 
 2 + 2 + 1 + 1 — Separating the decision cutoff from the accounting close prevents late fills and final marks from disappearing at year-end.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `close_book`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Out-of-order fills and incomplete restoration](../../cases/callbacks.md)

@@ -19,3 +19,12 @@ The 200-day trend gate reduced portfolio Sharpe by 0.023. Broader baskets lost 0
 ## Research value
 
 1 + 1 + 1 + 1 — A wider sector basket loses both growth and risk-adjusted return.
+
+## Related techniques
+
+- [Filtering pullbacks by position within the daily range](../techniques/signals/range-position.md)
+
+## Related leads
+
+- [Equity pullback breadth and bond duration scaling](equity-pullback-breadth-and-bond-duration-scaling.md)
+- [Capping individual equity dip positions](capping-individual-equity-dip-positions.md)

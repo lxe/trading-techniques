@@ -19,3 +19,12 @@ Third-Friday reversal across non-equity contracts produced Sharpe ratios from âˆ
 ## Research value
 
 0 + 1 + 0 + 1 â€” Two Treasury maturities lose recently under a loosely specified Friday reversal.
+
+## Related techniques
+
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
+
+## Related leads
+
+- [Equity expiration-week unwind](equity-expiration-week-unwind.md)
+- [Monthly options expiration and subsequent reversal](monthly-options-expiration-and-subsequent-reversal.md)

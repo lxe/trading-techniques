@@ -19,3 +19,12 @@ The eleven-contract trend basket had Sharpe of 0.455 in 2006–14. In 2015–24 
 ## Research value
 
 1 + 1 + 1 + 1 — The eleven-market trend basket turns negative later even before doubling costs.
+
+## Related leads
+
+- [Risk-balanced non-equity futures trends](risk-balanced-non-equity-futures-trends.md)
+- [Non-equity trend across four asset classes](non-equity-trend-across-four-asset-classes.md)
+
+## Sources
+
+- [Time Series Momentum](https://ideas.repec.org/a/eee/jfinec/v104y2012i2p228-250.html)

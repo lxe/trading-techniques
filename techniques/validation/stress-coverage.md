@@ -25,6 +25,8 @@ Use a small fixture known to trigger each component. Restore missing history and
 
 2 + 3 + 1 + 1 — A crisis replay can appear safe because a missing input disabled the intended strategy.
 
+Reproducibility 2/2 — Run `python3 examples/coverage.py` to check participation in four recorded summaries. The counters alone cannot identify the cause of inactivity.
+
 ## Project evidence
 
 - [Missing intraday activity in historical stress](../../cases/activity.md)

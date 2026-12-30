@@ -161,7 +161,16 @@ def source_records():
 
 
 def rate(page, grade):
-    points, reason = grade.strip().split(" — ", 1)
+    value, _, check = grade.strip().partition("\n\n")
+    points, reason = value.split(" — ", 1)
+    page.update(reproducibility=0, check="")
+    if check:
+        match = re.fullmatch(r"Reproducibility ([12])/2 — (.+)", check, re.DOTALL)
+        require(match and match[2].strip(), f"Invalid check in {page['path']}")
+        page.update(reproducibility=int(match[1]), check=match[2])
+        if page["reproducibility"] == 2:
+            script = re.search(r"`python3 (examples/[a-z_/]+[.]py)(?: [^`]+)?`", check)
+            require(script and (ROOT / script[1]).is_file(), page["path"])
     page.update(zip(LIMITS, map(int, points.split("+")), strict=True))
     page["reason"] = reason
     score(page)
@@ -290,7 +299,15 @@ def validate_links():
 
 
 def library():
-    for folder in ("techniques", "guides", "cases", "sources", "leads", "browser"):
+    for folder in (
+        "examples",
+        "techniques",
+        "guides",
+        "cases",
+        "sources",
+        "leads",
+        "browser",
+    ):
         directory = ROOT / folder
         require(
             directory.is_dir() and not directory.is_symlink(),
@@ -354,10 +371,21 @@ def library():
         for source in r["sources"]:
             refs[source]["leads"].append(k)
     require(
-        {"optimizer", "scoring", "lead-scoring"} <= guides.keys(),
+        {"optimizer", "scoring", "lead-scoring", "reproducibility", "bugs", "pitfalls"}
+        <= guides.keys(),
         "Missing browser guide",
     )
-    ids = [*pages, *guides, *leads, *refs, "techniques", "sources", "leads", "guides"]
+    ids = [
+        *pages,
+        *guides,
+        *leads,
+        *refs,
+        "home",
+        "techniques",
+        "sources",
+        "leads",
+        "guides",
+    ]
     require(
         len(set(ids)) == len(ids)
         and all(re.fullmatch("[a-zA-Z0-9-]+", k) for k in ids),

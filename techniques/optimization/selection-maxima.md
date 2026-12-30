@@ -18,6 +18,8 @@ Include uniform controls, duplicate outcomes and zero-trade days. Fix the winner
 
 2 + 3 + 1 + 1 — A winning statistic selected from thousands of alternatives needs a different comparison distribution.
 
+Reproducibility 2/2 — Recalculate the highest lower bound using the recorded estimates and critical values. This does not rerun the bootstrap. Run `python3 examples/optimizer/check.py`.
+
 ## Project evidence
 
 - [Selection adjustment within the first population](../../cases/optimizer-audit.md)
@@ -27,3 +29,4 @@ Include uniform controls, duplicate outcomes and zero-trade days. Fix the winner
 - [Paired block intervals for incremental performance](../validation/paired-bootstrap.md)
 - [Counting selection opportunities and stress reruns](../validation/trial-counts.md)
 - [Accelerating block resampling with session multiplicities](../optimization/block-multiplicities.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

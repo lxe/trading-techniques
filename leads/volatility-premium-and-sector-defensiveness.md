@@ -19,3 +19,11 @@ The defensive versus cyclical spread scored 0.144 Sharpe in 2006–2026. The res
 ## Research value
 
 1 + 1 + 0 + 1 — The sector spread reverses in two periods, a familiar stability test for a volatility premium signal.
+
+## Related leads
+
+- [Variance premium rotation between stocks and bonds](variance-premium-rotation-between-stocks-and-bonds.md)
+
+## Sources
+
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)

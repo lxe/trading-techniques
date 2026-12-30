@@ -19,3 +19,15 @@ Shorting the ten weakest residual trends gave standalone Sharpe of −0.747 in 2
 ## Research value
 
 1 + 2 + 1 + 1 — Borrow-adjusted losses deepen with allocation, showing how poorly the long ranking transfers to shorts.
+
+## Related techniques
+
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)
+
+## Related leads
+
+- [Monthly selection by market-adjusted stock trends](monthly-selection-by-market-adjusted-stock-trends.md)
+
+## Sources
+
+- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)

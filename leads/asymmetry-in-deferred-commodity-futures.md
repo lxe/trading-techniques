@@ -19,3 +19,16 @@ Over 2015–2026 ranking deferred contracts by negative 252-day skewness scored 
 ## Research value
 
 2 + 2 + 1 + 1 — Removing roll jumps permits a useful horizon comparison, and the longer skew signal still fails early.
+
+## Related techniques
+
+- [Ranking futures by trailing return skewness](../techniques/signals/futures-tail-asymmetry.md)
+- [Keeping futures signals on identifiable contracts](../techniques/data/contract-identity.md)
+
+## Related leads
+
+- [Monthly ranking by futures return skewness](monthly-ranking-by-futures-return-skewness.md)
+
+## Sources
+
+- The Skewness of Commodity Futures Returns · `src-107ffe55b650`

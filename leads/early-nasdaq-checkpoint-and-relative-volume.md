@@ -19,3 +19,18 @@ The earlier checkpoint reduced intraday Sharpe from 2.138 to 1.965. Relative-vol
 ## Research value
 
 1 + 2 + 1 + 1 — The earlier checkpoint weakens entries and reversing the volume tilt improves the intended comparison.
+
+Reproducibility 1/2 — The 2018–2024 Nasdaq replay reports Sharpe for the same two schedules as trading costs rise. Subtract the original in each column. The early checkpoint costs 0.173 at baseline and 0.217 at triple costs.
+
+| Schedule | 1× costs | 2× costs | 3× costs |
+|---|---|---|---|
+| Original | 2.138 | 1.770 | 1.397 |
+| Add 09:45 | 1.965 | 1.575 | 1.180 |
+
+## Related techniques
+
+- [Measuring breakout participation against the same clock interval](../techniques/signals/clock-relative-volume.md)
+
+## Related leads
+
+- [Short-dated volatility and participation filters](short-dated-volatility-and-participation-filters.md)

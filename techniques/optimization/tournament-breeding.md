@@ -25,3 +25,4 @@ Store parent row IDs, mutated indices and the decoded settings. For each ordinar
 - [Encoding a search grid without replacement](../optimization/grid-encoding.md)
 - [Measuring optimizer performance against random search](../optimization/equal-budget-search.md)
 - [Increasing mutation after a stagnant search block](../optimization/adaptive-exploration.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

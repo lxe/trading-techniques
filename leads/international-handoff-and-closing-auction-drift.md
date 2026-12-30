@@ -19,3 +19,12 @@ The handoff and closing-window screens found less than 0.6 basis points of gross
 ## Research value
 
 0 + 2 + 0 + 1 — Comparing the gross handoff move with the spread cheaply screens out several markets.
+
+## Related techniques
+
+- [Measuring currency drift across regional trading hours](../techniques/signals/currency-session-segmentation.md)
+
+## Related leads
+
+- [Closing pressure in equity futures](closing-pressure-in-equity-futures.md)
+- [Euro futures across domestic and foreign hours](euro-futures-across-domestic-and-foreign-hours.md)

@@ -19,3 +19,8 @@ All six credit variants lowered Sharpe by 0.0182–0.0716. Even the inverted sig
 ## Research value
 
 1 + 1 + 0 + 1 — Even the losing inverse signal beats all six credit-warning variants.
+
+## Related leads
+
+- [Credit selection after outperformance versus Treasuries](credit-selection-after-outperformance-versus-treasuries.md)
+- [Credit and yield-curve warnings after publication delays](credit-and-yield-curve-warnings-after-publication-delays.md)

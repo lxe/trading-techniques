@@ -19,3 +19,12 @@ Using a two-session publication lag, the credit-spread shock and reversal screen
 ## Research value
 
 1 + 1 + 1 + 1 — A common release delay constrains three credit-shock trades, though the results pool both directions.
+
+## Related leads
+
+- [Credit and yield-curve warnings after publication delays](credit-and-yield-curve-warnings-after-publication-delays.md)
+- [Credit momentum as a cross-market indicator](credit-momentum-as-a-cross-market-indicator.md)
+
+## Sources
+
+- [FRED ICE BofA US High Yield Index option-adjusted spread](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)

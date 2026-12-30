@@ -19,3 +19,13 @@ Standalone Sharpe was 0.41–0.52. Portfolio Sharpe fell by 0.005–0.040.
 ## Research value
 
 0 + 1 + 1 + 1 — Standalone short-volatility profits reduce portfolio Sharpe, but contract tenors and the decision clock are missing.
+
+## Related leads
+
+- [Conditional short-volatility exposure](conditional-short-volatility-exposure.md)
+- [Short and medium volatility futures pairing](short-and-medium-volatility-futures-pairing.md)
+
+## Sources
+
+- [The VIX Futures Basis: Evidence and Trading Strategies](https://doi.org/10.3905/jod.2014.21.3.054)
+- [QuantConnect VIX Central contango dataset](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/vix-central/vix-central-contango)

@@ -19,3 +19,12 @@ The wider fund tolerance reduced Sharpe by 0.012–0.017. The cover and minimum-
 ## Research value
 
 0 + 1 + 1 + 1 — Both wider and tighter tolerances hurt, but several exact turnover thresholds are absent.
+
+## Related techniques
+
+- [Giving protective reductions priority over turnover rules](../techniques/execution/risk-cuts.md)
+
+## Related leads
+
+- [Minimum size for opening intraday positions](minimum-size-for-opening-intraday-positions.md)
+- [Wider trading bands for risky holdings and cash sweeps](wider-trading-bands-for-risky-holdings-and-cash-sweeps.md)

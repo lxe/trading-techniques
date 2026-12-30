@@ -19,3 +19,8 @@ The initial monthly screen reported 0.492 Sharpe in 2008–2026 at one basis poi
 ## Research value
 
 3 + 3 + 1 + 1 — Reassigning currencies nearly reproduces the local equity signal, and a two-day delay further weakens the mapping.
+
+## Related leads
+
+- [Commodity terms of trade and currency spreads](commodity-terms-of-trade-and-currency-spreads.md)
+- [Conditional month-end flows in currencies and gold](conditional-month-end-flows-in-currencies-and-gold.md)

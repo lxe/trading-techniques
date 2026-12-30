@@ -19,3 +19,9 @@ At two basis points the gold-only rule scored 0.520 Sharpe across 21 years versu
 ## Research value
 
 1 + 1 + 0 + 1 — Gold’s standalone advantage depends on a recent rally across unspecified trend windows.
+
+## Related leads
+
+- [Gold trend ladders in a mixed asset allocation](gold-trend-ladders-in-a-mixed-asset-allocation.md)
+- [Two moving averages for each defensive fund](two-moving-averages-for-each-defensive-fund.md)
+- [Volatility-scaled defensive assets](volatility-scaled-defensive-assets.md)

@@ -19,3 +19,8 @@ At doubled costs the individual dip caps reduced portfolio Sharpe by 0.0093–0.
 ## Research value
 
 1 + 1 + 1 + 1 — Individual dip caps slightly worsen both Sharpe and drawdown at doubled costs.
+
+## Related leads
+
+- [Volatility parity between dip trades](volatility-parity-between-dip-trades.md)
+- [Volatility sizing for closing-range reversals](volatility-sizing-for-closing-range-reversals.md)

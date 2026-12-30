@@ -4,6 +4,12 @@ A backtest can survive much higher fees and still buy the same position twice. I
 
 These failures came from adversarial reviews of a multi-strategy simulator. The examples use simplified accounts. Each regression can run against a fake broker with a clock the test controls. A useful broker fixture lets the test change the order ticket, deliver an execution report and update the holdings snapshot independently. Run the strategy’s regular decision and emergency checks between those changes. The event order often matters more than the price path.
 
+## Run the regression cases
+
+Run `python3 examples/execution/benchmark.py demo` from the repository root. Each of the fifteen exercises runs a defective routine and a repair against the same synthetic events. Check intermediate order quantities, holdings and cash before comparing final balances.
+
+For a blind repair exercise, use the [benchmark instructions](../examples/execution/README.md) in `examples/execution/README.md`. Give the agent only the exported task directory. Keep the grader, other traces and reference repair separate. Run untrusted submissions in an isolated environment. The grader itself executes Python with the operator’s permissions.
+
 ## Fix index by failure mechanism
 
 The audit history identifies three destruction audits and fifteen distinct execution reviews. The destruction audits changed assumptions such as delays, prices and costs. The execution reviews changed what the strategy could observe between broker events. All fifteen execution reviews found failures in the drafts examined. The index groups related failures so that a developer can reuse one fixture across versions.

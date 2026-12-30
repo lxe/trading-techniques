@@ -19,3 +19,14 @@ The original overlay comparison was invalidated. All 48 checks exceeded the 95.5
 ## Research value
 
 3 + 3 + 2 + 1 — Post-rounding checks invalidate all 48 allocations even before addressing mismatched controls.
+
+## Related techniques
+
+- [Separating replacement value from reducing incumbent exposure](../techniques/portfolio/scaled-incumbent.md)
+- [Computing funding trims on planned positions](../techniques/execution/projected-holdings.md)
+
+## Related leads
+
+- [Month-end reversal sizing and stock concentration](month-end-reversal-sizing-and-stock-concentration.md)
+- [Independent replay of a netted calendar allocation](independent-replay-of-a-netted-calendar-allocation.md)
+- [Two-sided Treasury calendar flow](two-sided-treasury-calendar-flow.md)

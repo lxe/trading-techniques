@@ -29,3 +29,4 @@ Recompute a sample using the same date order, floating type and rounding. Compar
 - [Increasing mutation after a stagnant search block](../optimization/adaptive-exploration.md)
 - [Limiting the number of parents from one parameter family](../optimization/family-quota.md)
 - [Locking a structurally different finalist before validation](../optimization/distant-finalist.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

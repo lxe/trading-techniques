@@ -18,6 +18,8 @@ On recovery, return an existing sale of 700 and check that the engine adopts it 
 
 2 + 3 + 1 + 1 — A failed open-order query can turn a protective liquidation into a duplicate sale through an unguarded retry route.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `invisible_exit`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [An open-order timeout during liquidation](../../cases/study-broker-query-failure.md)

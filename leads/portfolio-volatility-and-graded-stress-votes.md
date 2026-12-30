@@ -19,3 +19,9 @@ The continuous stress rule raised the 18-year Sharpe ratio from 1.198 to 1.222 a
 ## Research value
 
 2 + 2 + 1 + 1 — Replacing discrete stress votes with a continuous allocation reduced turnover by 22% and improved both sample scores.
+
+## Related leads
+
+- [Sizing two equity funds by their own volatility](sizing-two-equity-funds-by-their-own-volatility.md)
+- [Stress ramp and trend direction sensitivity](stress-ramp-and-trend-direction-sensitivity.md)
+- [Gradual exposure cuts as stress rises](gradual-exposure-cuts-as-stress-rises.md)

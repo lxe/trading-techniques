@@ -19,3 +19,12 @@ With the revised entry rules and a 15:55 Eastern exit, a 70/30 Nasdaq and semico
 ## Research value
 
 2 + 2 + 1 + 1 — At fixed gross, a five-minute delay nearly erases the apparent diversification benefit.
+
+## Related techniques
+
+- [Conditioning new entries on the overnight gap](../techniques/signals/gap-alignment.md)
+
+## Related leads
+
+- [Two gap-aligned breakout markets sharing capital](two-gap-aligned-breakout-markets-sharing-capital.md)
+- [Timing breakout exits relative to the close](timing-breakout-exits-relative-to-the-close.md)

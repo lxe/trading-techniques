@@ -19,3 +19,12 @@ Removing technology exposure reduced cross-strategy correlation from 0.428 to 0.
 ## Research value
 
 2 + 2 + 1 + 1 — Removing technology exposure barely cuts cross-strategy correlation while sacrificing stock performance.
+
+## Related techniques
+
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)
+
+## Related leads
+
+- [Stock trends after removing equity and rate exposure](stock-trends-after-removing-equity-and-rate-exposure.md)
+- [Separating sector effects from stock momentum](separating-sector-effects-from-stock-momentum.md)

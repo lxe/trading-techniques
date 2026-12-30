@@ -19,3 +19,12 @@ In a 2015–2024 projection with interest at the bill rate plus 1.5 percentage p
 ## Research value
 
 0 + 2 + 0 + 1 — Financing charges and stressed costs separate higher annual growth from the added volatility of proportional scaling.
+
+## Related techniques
+
+- [Tracing repeated use of a risk multiplier](../techniques/portfolio/risk-stacking.md)
+
+## Related leads
+
+- [Scaling leverage with the allocation to risky assets](scaling-leverage-with-the-allocation-to-risky-assets.md)
+- [Leveraged Nasdaq exposure during sustained low volatility](leveraged-nasdaq-exposure-during-sustained-low-volatility.md)

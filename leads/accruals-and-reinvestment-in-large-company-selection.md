@@ -19,3 +19,16 @@ Cash accruals reduced portfolio Sharpe by 0.001 and asset growth by 0.058. The c
 ## Research value
 
 1 + 2 + 1 + 1 — Testing quality alone and blended separates replacement value from incremental value.
+
+## Related techniques
+
+- [Auditing the first observable filing](../techniques/data/filing-time.md)
+
+## Related leads
+
+- [Point-in-time profitability within stock momentum](point-in-time-profitability-within-stock-momentum.md)
+- [Operating assets and external financing in quality ranks](operating-assets-and-external-financing-in-quality-ranks.md)
+
+## Sources
+
+- Do Investors Overvalue Firms with Bloated Balance Sheets? · `src-7907093bd92f`

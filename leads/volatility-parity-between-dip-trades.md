@@ -19,3 +19,8 @@ Inverse 20-day volatility weighting reduced portfolio Sharpe by 0.0005–0.0040.
 ## Research value
 
 0 + 1 + 0 + 1 — The opposite volatility tilt wins by a negligible margin on two funds.
+
+## Related leads
+
+- [Capping individual equity dip positions](capping-individual-equity-dip-positions.md)
+- [Volatility sizing for closing-range reversals](volatility-sizing-for-closing-range-reversals.md)

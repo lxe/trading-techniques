@@ -19,3 +19,9 @@ Four-sector selection alone raised Sharpe from 1.108 to 1.121 and annual growth 
 ## Research value
 
 0 + 1 + 0 + 1 — The fourth sector reduced turnover with a small Sharpe improvement, leaving the combined rotation untested here.
+
+## Related leads
+
+- [Diversification among momentum winners](diversification-among-momentum-winners.md)
+- [Portfolio-wide volatility inversion and safe havens](portfolio-wide-volatility-inversion-and-safe-havens.md)
+- [Changing the Nasdaq share of an intraday strategy](changing-the-nasdaq-share-of-an-intraday-strategy.md)

@@ -19,3 +19,21 @@ Both early-month increases scored about 2.680 portfolio Sharpe in 2015–2024 ve
 ## Research value
 
 1 + 2 + 1 + 1 — A midmonth placebo loses to early exposure, yet neither early allocation improves the unchanged portfolio.
+
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Early, +15 points | 2.6801 | 2.4707 | 2.2608 |
+| Early, +25 points | 2.6804 | 2.4772 | 2.2649 |
+| Midmonth control | 2.6623 | 2.4569 | 2.2437 |
+
+## Related techniques
+
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
+
+## Related leads
+
+- [Equity demand around the monthly boundary](equity-demand-around-the-monthly-boundary.md)
+- [Sector momentum at the start of a month](sector-momentum-at-the-start-of-a-month.md)

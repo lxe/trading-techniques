@@ -20,6 +20,14 @@ Scaling the long Treasury position continuously raised 2015–2024 portfolio Sha
 
 1 + 1 + 1 + 1 — The comparison with scaling both directions isolates whether the early-month short also benefits.
 
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Continuous, longs | 2.7006 | 2.4879 | 2.2778 |
+| Continuous, both directions | 2.7022 | 2.4946 | 2.2821 |
+
 ## Related leads
 
 - [Relative pension demand for long Treasuries](relative-pension-demand-for-long-treasuries.md)

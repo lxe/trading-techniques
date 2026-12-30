@@ -19,3 +19,13 @@ The initial 12-year estimate of 0.723 Sharpe fell to 0.480 for monthly rebalanci
 ## Research value
 
 2 + 3 + 2 + 1 — Whole contracts and roll costs weakened the curve trade, and less frequent rebalancing still required almost fifteen times equity in gross exposure.
+
+## Related techniques
+
+- [Following the trend of a Treasury maturity spread](../techniques/signals/curve-spread-trend.md)
+- [Keeping futures signals on identifiable contracts](../techniques/data/contract-identity.md)
+
+## Related leads
+
+- [Treasury carry and curve roll-down](treasury-carry-and-curve-roll-down.md)
+- [Treasury slope momentum](treasury-slope-momentum.md)

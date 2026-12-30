@@ -19,3 +19,20 @@ In 2015–2024 the intraday strategy had correlations of −0.033 to −0.010 wi
 ## Research value
 
 1 + 2 + 1 + 1 — Low component correlations motivate a sizing test but do not establish that the proposed volatility allocation is attainable.
+
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Daily allocation × 0.90 | 2.6688 | 2.4625 | 2.2552 |
+| Daily allocation × 0.95 | 2.6595 | 2.4573 | 2.2534 |
+
+## Related techniques
+
+- [Testing a new strategy in a shared account](../techniques/portfolio/marginal-contribution.md)
+
+## Related leads
+
+- [Increasing the intraday risk budget](increasing-the-intraday-risk-budget.md)
+- [Monthly risk budgets across three strategies](monthly-risk-budgets-across-three-strategies.md)

@@ -19,3 +19,12 @@ The five-day overbought control beat the reversal approach, 0.866 versus 0.686 S
 ## Research value
 
 2 + 2 + 1 + 1 — Overbought stocks beat the dip rule and the neutral spread fails at every cost level.
+
+## Related techniques
+
+- [Filtering pullbacks by position within the daily range](../techniques/signals/range-position.md)
+
+## Related leads
+
+- [High-volume reversal within a rising stock trend](high-volume-reversal-within-a-rising-stock-trend.md)
+- [Buying low closes inside long-term uptrends](buying-low-closes-inside-long-term-uptrends.md)

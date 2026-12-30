@@ -19,3 +19,12 @@ The 2009–2026 sweep favored a 4% trading band among six widths from 2% to 8%, 
 ## Research value
 
 1 + 2 + 1 + 1 — A one-minute delay reduced combined Sharpe even after the trading band had been tuned.
+
+## Related techniques
+
+- [Paired block intervals for incremental performance](../techniques/validation/paired-bootstrap.md)
+- [Separating signal sampling times from execution latency](../techniques/validation/decision-clock-shifts.md)
+
+## Related leads
+
+- [Small residual cash allocations](small-residual-cash-allocations.md)

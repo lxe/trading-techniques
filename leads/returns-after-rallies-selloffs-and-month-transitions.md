@@ -19,3 +19,8 @@ At doubled costs, overnight trades after regular-session losses had Sharpe of âˆ
 ## Research value
 
 1 + 1 + 1 + 1 â€” Both overnight reversal and the isolated closing window lose under doubled costs.
+
+## Related leads
+
+- [Unconditional return windows across stocks, bonds and gold](unconditional-return-windows-across-stocks-bonds-and-gold.md)
+- [Overnight reversal after daytime liquidation](overnight-reversal-after-daytime-liquidation.md)

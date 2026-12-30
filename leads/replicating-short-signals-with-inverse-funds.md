@@ -19,3 +19,12 @@ Combining both inverse funds raised portfolio Sharpe by 0.149, 0.115 and 0.081 a
 ## Research value
 
 2 + 2 + 2 + 1 — Matched inverse exposures retain their benefit under wider spreads and separate crisis exclusions.
+
+## Related leads
+
+- [Inverse Nasdaq exposure for an intraday strategy](inverse-nasdaq-exposure-for-an-intraday-strategy.md)
+- [Inverse funds for international equity signals](inverse-funds-for-international-equity-signals.md)
+
+## Sources
+
+- [The Dynamics of Leveraged and Inverse Exchange-Traded Funds](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1539120)

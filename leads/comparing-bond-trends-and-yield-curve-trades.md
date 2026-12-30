@@ -19,3 +19,12 @@ None of 13 candidates cleared the portfolio hurdle. In the unleveraged compariso
 ## Research value
 
 0 + 1 + 1 + 1 — Thirteen bond candidates fail the incremental hurdle, with several trading rules only sketched.
+
+## Related techniques
+
+- [Following the trend of a Treasury maturity spread](../techniques/signals/curve-spread-trend.md)
+
+## Related leads
+
+- [Rotating between credit and duration](rotating-between-credit-and-duration.md)
+- [Treasury slope momentum](treasury-slope-momentum.md)

@@ -19,3 +19,17 @@ The three-maturity futures screen reported a 2005–2026 Sharpe ratio of 1.032 a
 ## Research value
 
 0 + 2 + 1 + 1 — Increasing futures costs across three levels quantified the sensitivity of the Treasury calendar trade.
+
+## Related techniques
+
+- [Separating early-month Treasury supply from month-end demand](../techniques/signals/treasury-flow-cycle.md)
+- [Testing whether a futures substitution is executable](../techniques/tax/contract-feasibility.md)
+
+## Related leads
+
+- [Two-sided Treasury calendar flow](two-sided-treasury-calendar-flow.md)
+- [Spreading a Treasury timing rule across maturities](spreading-a-treasury-timing-rule-across-maturities.md)
+
+## Sources
+
+- [Predictable End-of-Month Treasury Returns](https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2019/12/17-19.Schwarz.pdf)

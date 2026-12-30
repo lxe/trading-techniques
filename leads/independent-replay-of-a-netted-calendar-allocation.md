@@ -19,3 +19,12 @@ On a unified ledger, the netted equity overlay increased twelve-year excess-retu
 ## Research value
 
 2 + 3 + 2 + 1 — A unified account exposes uncertain gains across capital scales and losses to passive exposure under doubled costs.
+
+## Related techniques
+
+- [Testing portfolio conservation independently of the execution engine](../techniques/simulation/ledger-conservation.md)
+- [Paired block intervals for incremental performance](../techniques/validation/paired-bootstrap.md)
+
+## Related leads
+
+- [Adding calendar strategies without displacing the core](adding-calendar-strategies-without-displacing-the-core.md)

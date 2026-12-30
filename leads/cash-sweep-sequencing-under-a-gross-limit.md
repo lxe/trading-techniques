@@ -19,3 +19,12 @@ The execution audit found that a projected exposure breach could erase every tra
 ## Research value
 
 3 + 3 + 2 + 1 — A small gross breach reset every trading band and a cash purchase displaced equities. Trimming bills first avoids a portfolio-wide reset.
+
+## Related techniques
+
+- [Computing funding trims on planned positions](../techniques/execution/projected-holdings.md)
+- [Isolating the value of liquid reserves](../techniques/portfolio/cash-funding.md)
+
+## Related leads
+
+- [Small residual cash allocations](small-residual-cash-allocations.md)

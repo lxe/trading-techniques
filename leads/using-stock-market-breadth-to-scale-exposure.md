@@ -19,3 +19,7 @@ Breadth scaling lowered portfolio Sharpe by 0.008–0.030. The inverted preferen
 ## Research value
 
 1 + 2 + 1 + 1 — Reversing breadth preference beats the protective tilt, though the exact breadth definition is missing.
+
+## Related techniques
+
+- [Testing direction with inverted and delayed signals](../techniques/design/inverted-controls.md)

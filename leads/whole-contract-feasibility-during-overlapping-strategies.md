@@ -19,3 +19,13 @@ At a 20% allocation standard equity futures rounded to zero on 42.1% of active d
 ## Research value
 
 2 + 3 + 2 + 1 — Rebuilding historical contract sizes shows how rounding suppresses over half the recent signals and which alternative restores them.
+
+## Related techniques
+
+- [Testing whether a futures substitution is executable](../techniques/tax/contract-feasibility.md)
+- [Testing account size with discrete positions](../techniques/portfolio/scale-ladder.md)
+
+## Related leads
+
+- [A cash reserve for simultaneous fund allocations](a-cash-reserve-for-simultaneous-fund-allocations.md)
+- [Replacing fund exposure with futures contracts](replacing-fund-exposure-with-futures-contracts.md)

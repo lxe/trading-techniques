@@ -19,3 +19,12 @@ Wider trading bands cut turnover by 11.4–13.1% and saved 3.5–11.4 basis poin
 ## Research value
 
 3 + 3 + 2 + 1 — Lost reserve income and tracking delays outweigh measured friction savings from wider bands in all eight comparisons.
+
+## Related techniques
+
+- [Giving protective reductions priority over turnover rules](../techniques/execution/risk-cuts.md)
+
+## Related leads
+
+- [Execution and selection checks before a strategy freeze](execution-and-selection-checks-before-a-strategy-freeze.md)
+- [A larger tolerance for small cash-fund sales](a-larger-tolerance-for-small-cash-fund-sales.md)

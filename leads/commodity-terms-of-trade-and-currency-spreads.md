@@ -19,3 +19,8 @@ The Australian dollar versus yen commodity screen produced Sharpe ratios from 0.
 ## Research value
 
 1 + 1 + 0 + 1 — Weak currency results give limited guidance without a defined commodity basket.
+
+## Related leads
+
+- [Credit momentum as a cross-market indicator](credit-momentum-as-a-cross-market-indicator.md)
+- [Local equity flows and currency direction](local-equity-flows-and-currency-direction.md)

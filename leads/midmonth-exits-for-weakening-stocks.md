@@ -19,3 +19,8 @@ Selling on a 100-day trend break or a 12% loss reduced full-account Sharpe by 0.
 ## Research value
 
 0 + 1 + 0 + 1 — Two ordinary midmonth stops lose ground, with the loss reference unspecified.
+
+## Related leads
+
+- [Individual trailing stops between monthly stock selections](individual-trailing-stops-between-monthly-stock-selections.md)
+- [Cutting stock exposure between scheduled rebalances](cutting-stock-exposure-between-scheduled-rebalances.md)

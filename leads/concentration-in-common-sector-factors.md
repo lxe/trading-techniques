@@ -19,3 +19,12 @@ Replacing average sector correlation with the absorption ratio reduced Sharpe by
 ## Research value
 
 2 + 2 + 1 + 1 — Replacement and combination tests isolate the limited value of principal components beyond sector correlation.
+
+## Related techniques
+
+- [Scaling exposure as sector correlations rise](../techniques/signals/correlation-brake.md)
+
+## Related leads
+
+- [Unusual joint sector returns](unusual-joint-sector-returns.md)
+- [Rising correlations among equity sectors](rising-correlations-among-equity-sectors.md)

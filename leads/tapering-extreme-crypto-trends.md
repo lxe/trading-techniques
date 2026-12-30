@@ -19,3 +19,8 @@ The Bitcoin and Ether tapers produced component Sharpe of 1.089–1.102 versus 1
 ## Research value
 
 1 + 1 + 0 + 1 — Tapering extreme trends barely changes the portfolio and leaves component drawdown unchanged.
+
+## Related leads
+
+- [Volatility-managed bitcoin and ether trends](volatility-managed-bitcoin-and-ether-trends.md)
+- [Volatility windows for crypto sizing](volatility-windows-for-crypto-sizing.md)

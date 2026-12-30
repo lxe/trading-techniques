@@ -19,3 +19,8 @@ First-session continuation averaged 14.7–24.7 bp gross, followed by a 1.9–14
 ## Research value
 
 2 + 2 + 1 + 1 — Sizable first-day moves and subsequent reversals fail to cover stressed spreads and borrowing.
+
+## Related leads
+
+- [Equity exposure during the first three monthly sessions](equity-exposure-during-the-first-three-monthly-sessions.md)
+- [Long and short sector momentum](long-and-short-sector-momentum.md)

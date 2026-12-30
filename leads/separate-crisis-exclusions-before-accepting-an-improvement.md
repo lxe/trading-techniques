@@ -19,3 +19,13 @@ The volatility-fund trade lost to the control in seven of nine years outside 202
 ## Research value
 
 1 + 3 + 1 + 1 — Separate crisis exclusions and a year-count hurdle address seven losing years outside the main shock.
+
+## Related techniques
+
+- [Measuring dependence on a single crisis](../techniques/validation/event-concentration.md)
+- [Testing a new strategy in a shared account](../techniques/portfolio/marginal-contribution.md)
+
+## Related leads
+
+- [Combining event exposure with crisis protection](combining-event-exposure-with-crisis-protection.md)
+- [Long volatility during synchronized market stress](long-volatility-during-synchronized-market-stress.md)

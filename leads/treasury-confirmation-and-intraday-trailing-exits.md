@@ -19,3 +19,9 @@ Treasury confirmation changed direction between 2008–14 and 2015–24. Trailin
 ## Research value
 
 1 + 2 + 1 + 1 — Treasury confirmation reverses between periods while isolating stop reentry yields no measurable effect.
+
+## Related leads
+
+- [Peer-index confirmation and checkpoint trailing stops](peer-index-confirmation-and-checkpoint-trailing-stops.md)
+- [Intraday allocation and reversal controls](intraday-allocation-and-reversal-controls.md)
+- [One intraday entry with no direction changes](one-intraday-entry-with-no-direction-changes.md)

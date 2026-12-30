@@ -26,3 +26,4 @@ Recompute every trigger from the previous block alone. Save the reason and the e
 
 - [Reconstructing a genetic search from its parents](../optimization/tournament-breeding.md)
 - [Detecting distinct settings that produce the same return path](../optimization/path-deduplication.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

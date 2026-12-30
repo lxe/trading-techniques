@@ -19,3 +19,11 @@ Wider retention bands and slower selection reduced pretax stock Sharpe from 1.47
 ## Research value
 
 2 + 3 + 2 + 1 — Replaying actual lots shows how little gain crosses the holding threshold despite deliberately slower trading.
+
+## Related techniques
+
+- [Separate entry and retention ranks](../techniques/signals/rank-retention.md)
+
+## Related leads
+
+- [Monthly selection by market-adjusted stock trends](monthly-selection-by-market-adjusted-stock-trends.md)

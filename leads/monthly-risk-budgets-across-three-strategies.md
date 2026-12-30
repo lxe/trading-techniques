@@ -19,3 +19,8 @@ Monthly inverse-volatility weights using 60 sessions reduced portfolio Sharpe by
 ## Research value
 
 1 + 2 + 1 + 1 — A fixed mix trades growth for a small Sharpe gain while monthly risk weighting loses more under stress.
+
+## Related leads
+
+- [Long-only allocation weights across three strategies](long-only-allocation-weights-across-three-strategies.md)
+- [Allocating risk between daily and intraday strategies](allocating-risk-between-daily-and-intraday-strategies.md)

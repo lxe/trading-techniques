@@ -19,3 +19,11 @@ Using powers of 2 and 1.5 reduced 2015–24 macro Sharpe from 1.337 to 1.309 and
 ## Research value
 
 0 + 1 + 0 + 1 — A routine sizing exponent sweep trades lower Sharpe against deeper drawdown.
+
+## Related leads
+
+- [Portfolio volatility and graded stress votes](portfolio-volatility-and-graded-stress-votes.md)
+
+## Sources
+
+- [Volatility Managed Portfolios](https://ideas.repec.org/p/nbr/nberwo/22208.html)

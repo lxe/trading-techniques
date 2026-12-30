@@ -19,3 +19,12 @@ After whole-contract sizing, $2.50 commissions and four rolls a year, the best t
 ## Research value
 
 1 + 2 + 1 + 1 — The best rate trend depends on the middle years even after modeling whole contracts and rolls.
+
+## Related leads
+
+- [Policy-rate momentum and Treasury curve slopes](policy-rate-momentum-and-treasury-curve-slopes.md)
+- [Trading long Treasury exposure from two-year yield trends](trading-long-treasury-exposure-from-two-year-yield-trends.md)
+
+## Sources
+
+- [FRED two-year US Treasury constant maturity yield (DGS2)](https://fred.stlouisfed.org/series/DGS2)

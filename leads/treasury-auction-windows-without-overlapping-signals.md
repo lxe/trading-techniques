@@ -19,3 +19,15 @@ The six Treasury auction schedules delivered standalone Sharpe of −0.39 to −
 ## Research value
 
 1 + 2 + 1 + 1 — Removing overlap makes the reversed auction trade informative, though the six exact windows remain open.
+
+## Related techniques
+
+- [Testing Treasury returns after an auction clears](../techniques/signals/post-auction-relief.md)
+
+## Related leads
+
+- [Post-auction Treasury inventory relief](post-auction-treasury-inventory-relief.md)
+
+## Sources
+
+- [US Treasury auction results and security terms API](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query)

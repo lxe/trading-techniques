@@ -19,3 +19,8 @@ Across ten years of minute data, all unconditional session windows turned negati
 ## Research value
 
 1 + 1 + 1 + 1 — Every session window loses at doubled costs, with afternoon boundaries left open.
+
+## Related leads
+
+- [Returns after rallies, selloffs and month transitions](returns-after-rallies-selloffs-and-month-transitions.md)
+- [Overnight reversal after daytime liquidation](overnight-reversal-after-daytime-liquidation.md)

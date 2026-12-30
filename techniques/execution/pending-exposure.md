@@ -25,6 +25,8 @@ Test the bound by replaying all partial executions in ten-share increments. Chec
 
 2 + 3 + 1 + 1 — Opposing orders can hide a short sale or a gross breach even when the net working quantity is zero.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `gross_bound`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Net positions and risk-reducing orders](../../cases/orders.md)

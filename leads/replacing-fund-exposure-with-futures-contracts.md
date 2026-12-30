@@ -19,3 +19,12 @@ In an illustrative tax model holding pretax growth fixed, the mixed fund and fut
 ## Research value
 
 2 + 2 + 1 + 1 — The vehicle mapping isolates a modeled accounting benefit, with roll costs and execution still unresolved.
+
+## Related techniques
+
+- [Testing whether a futures substitution is executable](../techniques/tax/contract-feasibility.md)
+- [Charging both sides of a futures roll and removing displaced borrow](../techniques/tax/futures-carry-bridge.md)
+
+## Related leads
+
+- [Whole-contract feasibility during overlapping strategies](whole-contract-feasibility-during-overlapping-strategies.md)

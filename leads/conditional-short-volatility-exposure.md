@@ -19,3 +19,16 @@ The stress filter avoided the 2018 volatility shock. Standalone Sharpe reached 0
 ## Research value
 
 2 + 2 + 1 + 1 — Avoiding the volatility shock still leaves a profitable standalone trade harmful at a modest portfolio weight.
+
+## Related techniques
+
+- [Scaling exposure as sector correlations rise](../techniques/signals/correlation-brake.md)
+
+## Related leads
+
+- [Selling volatility in an upward-sloping futures curve](selling-volatility-in-an-upward-sloping-futures-curve.md)
+
+## Sources
+
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)
+- [Cboe three-month volatility index history (VIX3M, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv)

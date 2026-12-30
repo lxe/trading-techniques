@@ -19,3 +19,8 @@ Only 52 events cleared the fixed 1% equity threshold, which scored 1.00 Sharpe a
 ## Research value
 
 2 + 3 + 1 + 1 — Normalizing the cutoff and doubling costs reverse an apparent edge supported by just 52 events.
+
+## Related leads
+
+- [Morning equity shocks and afternoon Treasury demand](morning-equity-shocks-and-afternoon-treasury-demand.md)
+- [Euro futures across domestic and foreign hours](euro-futures-across-domestic-and-foreign-hours.md)

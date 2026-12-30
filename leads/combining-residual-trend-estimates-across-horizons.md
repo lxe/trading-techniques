@@ -19,3 +19,11 @@ Across the 2015–24 comparison, averaging multiple trend windows reduced stock 
 ## Research value
 
 1 + 1 + 1 + 1 — Multiple trend windows weaken stock results and rarely improve the account outside 2020.
+
+## Related techniques
+
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)
+
+## Related leads
+
+- [Normalizing a fitted stock trend by volatility](normalizing-a-fitted-stock-trend-by-volatility.md)

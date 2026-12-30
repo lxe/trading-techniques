@@ -19,3 +19,13 @@ The larger-of-realized-and-implied volatility rule produced macro Sharpe of 1.29
 ## Research value
 
 2 + 2 + 1 + 1 — The smaller volatility estimate beats the supposedly safer maximum in an explicit opposite control.
+
+## Related leads
+
+- [Forecast volatility for intraday sizing](forecast-volatility-for-intraday-sizing.md)
+- [Implied-volatility inputs for defensive allocation](implied-volatility-inputs-for-defensive-allocation.md)
+
+## Sources
+
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)
+- [Cboe nine-day volatility index history (VIX9D, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv)

@@ -29,3 +29,4 @@ Include compiler state, sample counts, output type and cache conditions in the b
 - [Precomputing a cheap overlay for candidate generation](../optimization/overlay-screen.md)
 - [Checking accelerated simulation against a reference](../simulation/differential-replay.md)
 - [Benchmarking parallel sweeps with deterministic reductions](../optimization/worker-scaling.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

@@ -19,3 +19,12 @@ Removing the 5% cash-fund cutoff changed the 18-year Sharpe ratio from 1.2284 to
 ## Research value
 
 1 + 1 + 0 + 1 — Ten additional orders bought only a fourth-decimal improvement in Sharpe after removing the cash cutoff.
+
+## Related techniques
+
+- [Computing funding trims on planned positions](../techniques/execution/projected-holdings.md)
+
+## Related leads
+
+- [Cash sweep sequencing under a gross limit](cash-sweep-sequencing-under-a-gross-limit.md)
+- [A larger tolerance for small cash-fund sales](a-larger-tolerance-for-small-cash-fund-sales.md)

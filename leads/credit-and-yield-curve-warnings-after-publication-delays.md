@@ -19,3 +19,13 @@ The lagged warnings often triggered after the market bottom. Portfolio Sharpe de
 ## Research value
 
 2 + 3 + 1 + 1 — Publication delays place warnings after market bottoms and the proposed protection loses under both funding models.
+
+## Related leads
+
+- [High-yield spread shocks and defensive flows](high-yield-spread-shocks-and-defensive-flows.md)
+- [Bull steepening after a flat yield curve](bull-steepening-after-a-flat-yield-curve.md)
+
+## Sources
+
+- [FRED 10-year US Treasury constant maturity yield (DGS10)](https://fred.stlouisfed.org/series/DGS10)
+- [FRED three-month US Treasury constant maturity yield (DGS3MO)](https://fred.stlouisfed.org/series/DGS3MO)

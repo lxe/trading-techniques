@@ -16,6 +16,8 @@ Store the individual pass masks, verify that every transfer file covers the full
 
 2 + 2 + 1 + 1 — Strong marginal pass counts can hide an empty intersection of surviving settings.
 
+Reproducibility 2/2 — Count how many shortlisted settings passed all transfer conditions. Run `python3 examples/optimizer/check.py`.
+
 ## Project evidence
 
 - [Intersection of transfer tests](../../cases/optimizer-transfer.md)
@@ -24,3 +26,4 @@ Store the individual pass masks, verify that every transfer file covers the full
 
 - [Ranking a proposal by its weakest account scenario](../optimization/worst-case-ranking.md)
 - [Removing assets and shifting rebalance days](../validation/universe-ablations.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

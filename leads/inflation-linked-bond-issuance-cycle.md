@@ -19,3 +19,15 @@ With a half-basis-point cost per leg, the paired inflation-linked and nominal Tr
 ## Research value
 
 2 + 2 + 1 + 1 — Charging both legs of a high-turnover issuance trade cuts the apparent effect sharply.
+
+## Related techniques
+
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
+
+## Related leads
+
+- [Two-sided Treasury calendar flow](two-sided-treasury-calendar-flow.md)
+
+## Sources
+
+- [US Treasury auction results and security terms API](https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query)

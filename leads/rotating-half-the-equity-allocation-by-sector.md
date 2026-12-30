@@ -19,3 +19,8 @@ Rotating into two sector leaders lowered macro Sharpe from 1.339 to 1.105. Even 
 ## Research value
 
 1 + 1 + 0 + 1 — Even the two lagging sectors beat the leaders, a useful inversion of a narrow rotation.
+
+## Related leads
+
+- [Factor funds in the equity allocation](factor-funds-in-the-equity-allocation.md)
+- [Sector momentum with a retention band](sector-momentum-with-a-retention-band.md)

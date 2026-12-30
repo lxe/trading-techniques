@@ -19,3 +19,22 @@ At a 0.45 weight and 1.50 times normal band width, the fallback added 0.031 port
 ## Research value
 
 2 + 2 + 2 + 1 — The later semiconductor loss reverses an improvement that survived band and weight checks during development.
+
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Band × 1.50, weight 0.30 | 2.7044 | 2.4880 | 2.2689 |
+| Band × 1.50, weight 0.45 | 2.7119 | 2.4923 | 2.2697 |
+| Band × 1.50, weight 0.55 | 2.7111 | 2.4927 | 2.2681 |
+| Band × 1.50, weight 0.70 | 2.7096 | 2.4867 | 2.2623 |
+
+## Related techniques
+
+- [Conditioning new entries on the overnight gap](../techniques/signals/gap-alignment.md)
+
+## Related leads
+
+- [Sharing intraday capacity with a semiconductor fund](sharing-intraday-capacity-with-a-semiconductor-fund.md)
+- [Two gap-aligned breakout markets sharing capital](two-gap-aligned-breakout-markets-sharing-capital.md)

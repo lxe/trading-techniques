@@ -19,3 +19,19 @@ In 2015–2024 the three higher exposure limits scored 2.672 to 2.674 portfolio 
 ## Research value
 
 1 + 1 + 1 + 1 — The isolated gap multiplier helps diagnose which sizing limit changed performance at higher costs.
+
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Size cap 1.05 | 2.6732 | 2.4647 | 2.2491 |
+| Size cap 1.20 | 2.6722 | 2.4619 | 2.2457 |
+| 1.9% target | 2.6738 | 2.4649 | 2.2487 |
+| Gap multiplier 1.35 | 2.6753 | 2.4656 | 2.2530 |
+
+## Related leads
+
+- [Relaxing the intraday gross exposure cap](relaxing-the-intraday-gross-exposure-cap.md)
+- [Intraday exposure floors in quiet markets](intraday-exposure-floors-in-quiet-markets.md)
+- [Minimum widths for an intraday breakout band](minimum-widths-for-an-intraday-breakout-band.md)

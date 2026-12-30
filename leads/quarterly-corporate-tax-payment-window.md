@@ -19,3 +19,11 @@ The corporate tax calendar screen scored 0.234 Sharpe over 22 years. It reversed
 ## Research value
 
 0 + 1 + 0 + 1 — The selected tax-payment months lose in adjacent periods, a straightforward seasonal check.
+
+## Related techniques
+
+- [Separating a signal from passive exposure](../techniques/design/matched-controls.md)
+
+## Related leads
+
+- [Midmonth payroll contribution window](midmonth-payroll-contribution-window.md)

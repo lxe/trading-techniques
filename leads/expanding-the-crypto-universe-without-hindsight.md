@@ -19,3 +19,11 @@ Adding Litecoin lost ground in five of eight years. The Solana experiment lacked
 ## Research value
 
 1 + 3 + 1 + 1 — Historical proxy availability rules out part of the expansion before a winner-selected universe can bias results.
+
+## Related techniques
+
+- [Checking data eligibility before a simulation starts](../techniques/data/data-eligibility-matrix.md)
+
+## Related leads
+
+- [Expanding crypto trends to eligible spot markets](expanding-crypto-trends-to-eligible-spot-markets.md)

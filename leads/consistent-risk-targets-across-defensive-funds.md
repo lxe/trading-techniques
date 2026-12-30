@@ -19,3 +19,9 @@ Bond volatility targets changed portfolio Sharpe by only 0.0001–0.0003. Requir
 ## Research value
 
 0 + 1 + 0 + 1 — Matching bond targets barely changes results and gold adds only a small gain.
+
+## Related leads
+
+- [Limiting defensive Treasury exposure by volatility](limiting-defensive-treasury-exposure-by-volatility.md)
+- [Capping defensive gold by realized volatility](capping-defensive-gold-by-realized-volatility.md)
+- [Volatility-scaled defensive assets](volatility-scaled-defensive-assets.md)

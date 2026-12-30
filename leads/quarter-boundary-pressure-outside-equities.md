@@ -19,3 +19,11 @@ The strongest quarter-end Treasury version scored about 0.45 Sharpe but correlat
 ## Research value
 
 1 + 2 + 1 + 1 — Treasury overlap and early gold losses challenge two apparently distinct quarter-boundary trades.
+
+## Related techniques
+
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
+
+## Related leads
+
+- [Conditional month-end flows in currencies and gold](conditional-month-end-flows-in-currencies-and-gold.md)

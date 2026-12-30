@@ -19,3 +19,12 @@ In 2008–2026, the close-to-close sector trade returned 0.087–0.421 Sharpe at
 ## Research value
 
 1 + 1 + 1 + 1 — The sector version lost in 2015–2019 despite its positive full-period range.
+
+## Related techniques
+
+- [Filtering pullbacks by position within the daily range](../techniques/signals/range-position.md)
+
+## Related leads
+
+- [Overnight country fund dislocations](overnight-country-fund-dislocations.md)
+- [Short-term reversal across nine sectors](short-term-reversal-across-nine-sectors.md)

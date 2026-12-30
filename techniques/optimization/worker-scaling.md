@@ -25,3 +25,4 @@ Check the exact ID set and per-setting outputs, including failures and ties. Run
 - [Separating prepared replay speed from end-to-end latency](../optimization/prepared-replay.md)
 - [Isolating sibling imports between strategy variants](../simulation/strategy-import-isolation.md)
 - [Executing a complete candidate and cost matrix](../optimization/sweep-matrix.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

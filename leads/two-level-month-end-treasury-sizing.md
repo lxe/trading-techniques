@@ -20,6 +20,14 @@ The 1.5 or 0.5 multiplier on late-month Treasury longs raised 2015–2024 Sharpe
 
 2 + 2 + 1 + 1 — Inverted weights and tripled costs test the direction of the pension adjustment independently of the larger combined allocation.
 
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.6810 | 2.4729 | 2.2605 |
+| Two levels | 2.7072 | 2.4988 | 2.2842 |
+| Inverted rule | 2.6384 | 2.4320 | 2.2163 |
+
 ## Related leads
 
 - [Relative pension demand for long Treasuries](relative-pension-demand-for-long-treasuries.md)

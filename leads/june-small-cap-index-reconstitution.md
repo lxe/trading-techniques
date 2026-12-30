@@ -19,3 +19,8 @@ The June IWM minus SPY trade produced 0.154 Sharpe over 21 years. It scored −0
 ## Research value
 
 0 + 1 + 0 + 1 — The simple June reconstitution spread is weak in both early and recent samples.
+
+## Related techniques
+
+- [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
+- [Separating a signal from passive exposure](../techniques/design/matched-controls.md)

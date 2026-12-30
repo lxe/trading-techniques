@@ -19,3 +19,12 @@ The band changes cut development Sharpe by 0.038–0.248 and also hurt the earli
 ## Research value
 
 2 + 3 + 2 + 1 — Two volatility floors never bind and widening the actual breakout band hurts both historical periods.
+
+## Related techniques
+
+- [Breakout bands by time of day](../techniques/signals/checkpoint-breakout.md)
+- [Testing a neighborhood around a cutoff](../techniques/validation/threshold-neighborhood.md)
+
+## Related leads
+
+- [Intraday exposure floors in quiet markets](intraday-exposure-floors-in-quiet-markets.md)

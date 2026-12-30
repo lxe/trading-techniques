@@ -19,3 +19,8 @@ At doubled costs the residual variance multiplier lost 0.0445 of portfolio Sharp
 ## Research value
 
 1 + 2 + 1 + 1 — The inverse preference loses less than either persistence rule under matched cost stress.
+
+## Related techniques
+
+- [Testing direction with inverted and delayed signals](../techniques/design/inverted-controls.md)
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)

@@ -19,3 +19,8 @@ All nine turbulence variants reduced portfolio Sharpe, by 0.0011–0.0299 across
 ## Research value
 
 1 + 1 + 1 + 1 — Nine turbulence variants fail to add protection, with covariance estimation unspecified.
+
+## Related leads
+
+- [Concentration in common sector factors](concentration-in-common-sector-factors.md)
+- [Rising correlations among equity sectors](rising-correlations-among-equity-sectors.md)

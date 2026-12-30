@@ -19,3 +19,8 @@ Relative performance across the two gold regimes changed sign between 2005–14 
 ## Research value
 
 2 + 2 + 1 + 1 — A regime reversal across decades and two inactive years undermine the apparent defensive rotation.
+
+## Related leads
+
+- [Requiring negative correlation for defensive bonds](requiring-negative-correlation-for-defensive-bonds.md)
+- [Gold and Treasury fallback priority](gold-and-treasury-fallback-priority.md)

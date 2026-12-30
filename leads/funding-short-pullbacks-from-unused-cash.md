@@ -19,3 +19,12 @@ All eleven fund extensions and five large-cap reversal specifications reduced Sh
 ## Research value
 
 1 + 2 + 1 + 1 — Sixteen failed extensions show why spare cash alone cannot justify another pullback trade.
+
+## Related techniques
+
+- [Filtering pullbacks by position within the daily range](../techniques/signals/range-position.md)
+
+## Related leads
+
+- [Seven-fund pullbacks funded by idle Treasury bills](seven-fund-pullbacks-funded-by-idle-treasury-bills.md)
+- [Short-term stock reversals in uptrends](short-term-stock-reversals-in-uptrends.md)

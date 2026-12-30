@@ -20,6 +20,8 @@ Run the same sequence with callbacks before and after the submit response. Dupli
 
 2 + 3 + 2 + 1 — Counting each rejection once and preserving stronger exit instructions avoids both recursive submissions and permanently stranded risk.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `retry_budget`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Out-of-order fills and incomplete restoration](../../cases/callbacks.md)

@@ -19,3 +19,12 @@ Adding silver lowered component Sharpe from 1.058 to 0.966 or 0.982. Maximum dra
 ## Research value
 
 1 + 1 + 1 + 1 — Filling unused risk capacity with silver deepens drawdown at both targets.
+
+## Related techniques
+
+- [Preserving unused allocation when a signal turns off](../techniques/portfolio/inactive-budget.md)
+
+## Related leads
+
+- [Sharing unused crypto capital between gold and dollars](sharing-unused-crypto-capital-between-gold-and-dollars.md)
+- [Reallocating an inactive crypto position](reallocating-an-inactive-crypto-position.md)

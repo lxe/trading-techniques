@@ -19,3 +19,9 @@ The allocation audit found that crossing one moving average could change the ent
 ## Research value
 
 1 + 1 + 0 + 1 — One crossing could move a quarter of the portfolio, though graded weights still lack a return comparison.
+
+## Related leads
+
+- [Requiring two gold trend signals](requiring-two-gold-trend-signals.md)
+- [Gold trend ladders in a mixed asset allocation](gold-trend-ladders-in-a-mixed-asset-allocation.md)
+- [Two moving averages for defensive gold](two-moving-averages-for-defensive-gold.md)

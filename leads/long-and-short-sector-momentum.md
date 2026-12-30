@@ -19,3 +19,12 @@ The sector spread produced Sharpe of −0.21 to 0.24 over 2015–24. At a 25% al
 ## Research value
 
 0 + 1 + 0 + 1 — A familiar sector momentum spread weakens the portfolio across the tested horizons.
+
+## Related leads
+
+- [Sector momentum with a retention band](sector-momentum-with-a-retention-band.md)
+- [Risk-scaled sector momentum with beta control](risk-scaled-sector-momentum-with-beta-control.md)
+
+## Sources
+
+- [Do Industries Explain Momentum?](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html)

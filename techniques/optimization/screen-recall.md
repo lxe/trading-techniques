@@ -8,7 +8,7 @@ If the screen retains 40 of 100 candidates and the full replay accepts eight, si
 
 ## When nothing qualifies
 
-A whole-account replay of 73,728 settings found 1,808 that beat all four growth controls. Every one raised volatility in at least one comparison. Even if the cheap ranking missed a growth winner, there was no eligible setting under the joint rule. The reason for failure was observable only because the replay retained every risk delta.
+A whole-account replay of 73,728 settings found 1,808 that beat all four growth controls. Every one raised volatility in at least one comparison. Only 111 of those 1,808 had positive standalone scores. A positive-score cutoff would have discarded 1,697 (93.86%). Of the 125 proposals above the cutoff, 14 failed the growth comparison. The reason for failure was observable only because the replay retained every risk delta.
 
 If no proposal passes the full rule, recall has a zero denominator. Reporting perfect recall in this case turns an empty feasible set into evidence of good ranking.
 
@@ -17,6 +17,8 @@ Join on run and row ID and verify all parameters match. Compute a two-by-two tab
 ## Research value
 
 2 + 3 + 1 + 1 — Replaying discarded settings can expose whole classes of winners lost to a cheap approximation.
+
+Reproducibility 2/2 — Recompute growth recall, precision and joint failures across all 73,728 proposals. Run `python3 examples/optimizer/check.py`.
 
 ## Project evidence
 
@@ -27,3 +29,4 @@ Join on run and row ID and verify all parameters match. Compute a two-by-two tab
 - [Precomputing a cheap overlay for candidate generation](../optimization/overlay-screen.md)
 - [Testing account size with discrete positions](../portfolio/scale-ladder.md)
 - [Ranking a proposal by its weakest account scenario](../optimization/worst-case-ranking.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

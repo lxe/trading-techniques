@@ -25,6 +25,8 @@ Specify whether retry decisions may use newly available inputs. If they do, reco
 
 2 + 2 + 1 + 1 — A statistic computed from too few survivors can change the portfolio just as coverage fails.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `monthly_selection`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Market residual ranking and a second factor](../../cases/ranking.md)

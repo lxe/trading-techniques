@@ -19,3 +19,8 @@ Scaling the separate gold position raised its own Sharpe from 0.293 to 0.318 but
 ## Research value
 
 0 + 1 + 1 + 1 — A clear gain in one gold position barely changes the combined result.
+
+## Related leads
+
+- [Capping defensive gold by realized volatility](capping-defensive-gold-by-realized-volatility.md)
+- [Shared gold trend rules across allocations](shared-gold-trend-rules-across-allocations.md)

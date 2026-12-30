@@ -19,3 +19,12 @@ The asymmetric exposure rules lowered stock Sharpe from 1.622 to 1.261–1.597. 
 ## Research value
 
 1 + 1 + 1 + 1 — Downside regression variants lose in both the stock basket and account, with estimators unspecified.
+
+## Related techniques
+
+- [Ranking smooth market-adjusted trends](../techniques/signals/residual-trend.md)
+
+## Related leads
+
+- [Dividing a market-adjusted trend by downside risk](dividing-a-market-adjusted-trend-by-downside-risk.md)
+- [Separating upside and downside stock volatility](separating-upside-and-downside-stock-volatility.md)

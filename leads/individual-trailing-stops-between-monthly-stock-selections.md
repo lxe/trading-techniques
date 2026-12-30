@@ -19,3 +19,7 @@ All six trailing stops weakened the 2011–14 comparison. At doubled development
 ## Research value
 
 1 + 1 + 1 + 1 — All six stock stops lose in the earlier sample and few development years improve.
+
+## Related leads
+
+- [Midmonth exits for weakening stocks](midmonth-exits-for-weakening-stocks.md)

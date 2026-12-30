@@ -19,3 +19,11 @@ The credit funds’ overnight Sharpe fell to −2.42 through −1.23 in 2015–2
 ## Research value
 
 1 + 1 + 1 + 1 — Triple costs turn each weak-Monday variant negative, though the exact weakness threshold is unclear.
+
+## Related leads
+
+- [Short-horizon reversal in bond funds](short-horizon-reversal-in-bond-funds.md)
+
+## Sources
+
+- Overnight Reversal Effects in the High-Yield Market · `src-3a8497d3a69b`

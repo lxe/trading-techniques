@@ -19,3 +19,8 @@ A single daily entry added 0.003 to Sharpe but increased drawdown from 3.28% to 
 ## Research value
 
 0 + 1 + 0 + 1 — The daily entry cap barely changes Sharpe while increasing drawdown.
+
+## Related leads
+
+- [One intraday entry with no direction changes](one-intraday-entry-with-no-direction-changes.md)
+- [Opening-gap direction and morning entry windows](opening-gap-direction-and-morning-entry-windows.md)

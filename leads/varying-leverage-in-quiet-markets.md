@@ -19,3 +19,12 @@ The changing leverage rules delivered Sharpe of 2.738–2.774 versus 2.780–2.7
 ## Research value
 
 2 + 2 + 1 + 1 — Matching leverage ceilings and emergency resets exposes redundant scaling with no peak loss benefit.
+
+## Related techniques
+
+- [Tracing repeated use of a risk multiplier](../techniques/portfolio/risk-stacking.md)
+
+## Related leads
+
+- [Scaling leverage with the allocation to risky assets](scaling-leverage-with-the-allocation-to-risky-assets.md)
+- [Proportional risk expansion versus selective equity leverage](proportional-risk-expansion-versus-selective-equity-leverage.md)

@@ -19,3 +19,12 @@ Uncapped targets breached the 85% risky-long ceiling on 18 days at one sizing se
 ## Research value
 
 1 + 2 + 0 + 1 — Translating a sleeve cap into total equity removes observed reserve breaches with simple arithmetic.
+
+## Related techniques
+
+- [Computing funding trims on planned positions](../techniques/execution/projected-holdings.md)
+
+## Related leads
+
+- [Whole-contract feasibility during overlapping strategies](whole-contract-feasibility-during-overlapping-strategies.md)
+- [Adding calendar strategies without displacing the core](adding-calendar-strategies-without-displacing-the-core.md)

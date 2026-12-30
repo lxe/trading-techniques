@@ -20,6 +20,8 @@ Test a missing session and an actual exchange holiday separately. Remove the liv
 
 2 + 3 + 1 + 1 — A missing session can turn a saved crash limit into permission to buy before any confirming market observation arrives.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `risk_release`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Out-of-order fills and incomplete restoration](../../cases/callbacks.md)

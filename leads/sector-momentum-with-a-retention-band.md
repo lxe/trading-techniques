@@ -19,3 +19,12 @@ The scoring audit found two different ranking definitions. One included the 21-s
 ## Research value
 
 2 + 3 + 1 + 1 — One ranker multiplied the latest month by twelve while the other omitted it, invalidating attribution to the retention band.
+
+## Related techniques
+
+- [Separate entry and retention ranks](../techniques/signals/rank-retention.md)
+
+## Related leads
+
+- [Diversification among momentum winners](diversification-among-momentum-winners.md)
+- [Stock retention and realized holding periods](stock-retention-and-realized-holding-periods.md)

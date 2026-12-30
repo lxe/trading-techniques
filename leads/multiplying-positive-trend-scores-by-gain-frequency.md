@@ -20,6 +20,14 @@ Multiplying positive trend scores by positive-day frequency added 0.016 portfoli
 
 1 + 2 + 1 + 1 — The later decline appears in both the stock allocation and total portfolio despite earlier savings in fills.
 
+Reproducibility 1/2 — The project’s 2015–2024 development runs report these portfolio Sharpe ratios at ordinary, double and triple trading costs. Compare each row with the control in the same column. The daily returns are unavailable.
+
+| Variant | 1× | 2× | 3× |
+|---|---:|---:|---:|
+| Unchanged portfolio | 2.7215 | 2.5103 | 2.2924 |
+| Frequency multiplier | 2.7374 | 2.5260 | 2.3118 |
+| Inverted multiplier | 2.7036 | 2.4992 | 2.2831 |
+
 ## Related leads
 
 - [Frequency of positive market-adjusted days](frequency-of-positive-market-adjusted-days.md)

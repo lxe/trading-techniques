@@ -18,6 +18,8 @@ Restore the owner map before servicing pending exits. If instruments belong excl
 
 2 + 2 + 1 + 1 — Overlapping strategies can sell each other’s holdings even with a correct aggregate ledger.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `owner_exit`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Net positions and risk-reducing orders](../../cases/orders.md)

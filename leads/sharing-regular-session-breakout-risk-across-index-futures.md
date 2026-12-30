@@ -19,3 +19,12 @@ Nasdaq futures alone reached Sharpe of 1.54 at doubled costs versus 0.86 for S&P
 ## Research value
 
 1 + 2 + 1 + 1 — Matched contract rolls and execution delays leave every broad-index blend behind Nasdaq alone.
+
+## Related techniques
+
+- [Breakout bands by time of day](../techniques/signals/checkpoint-breakout.md)
+
+## Related leads
+
+- [Changing the Nasdaq share of an intraday strategy](changing-the-nasdaq-share-of-an-intraday-strategy.md)
+- [Intraday allocation and reversal controls](intraday-allocation-and-reversal-controls.md)

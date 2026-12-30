@@ -19,3 +19,11 @@ Dedicated inverse funds added 0.0132 to development Sharpe at doubled costs and 
 ## Research value
 
 1 + 2 + 1 + 1 — A small advantage for dedicated inverse funds erodes at higher costs and fails in the earlier sample.
+
+## Related leads
+
+- [Replicating short signals with inverse funds](replicating-short-signals-with-inverse-funds.md)
+
+## Sources
+
+- [The Dynamics of Leveraged and Inverse Exchange-Traded Funds](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1539120)

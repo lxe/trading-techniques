@@ -19,3 +19,12 @@ A follow-up comparison reported that smoothing the stress transition added 0.078
 ## Research value
 
 1 + 2 + 1 + 1 — A smoother stress transition removed 751 orders, though the result does not establish a stable range of ramp widths.
+
+## Related techniques
+
+- [Testing a neighborhood around a cutoff](../techniques/validation/threshold-neighborhood.md)
+
+## Related leads
+
+- [Portfolio volatility and graded stress votes](portfolio-volatility-and-graded-stress-votes.md)
+- [Gradual exposure cuts as stress rises](gradual-exposure-cuts-as-stress-rises.md)

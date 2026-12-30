@@ -19,3 +19,20 @@ A one-session skew lag produced an apparent correlation of −0.0898 with subseq
 ## Research value
 
 3 + 3 + 2 + 1 — A later options close compromises the apparent lead, and the clock-adjusted tests excluding 2020 all lose.
+
+Reproducibility 1/2 — The skew screen split the correlation with subsequent SPY returns by period for a delayed five-session holding window. The record gives a range for 2020. The correlations outside that year have the opposite sign. Recomputing them requires the daily option surface.
+
+| Period | Correlation |
+|---|---|
+| 2010–2019 | +0.0369 |
+| 2020 | −0.389 to −0.302 |
+| 2021–2024 | +0.0230 |
+
+## Related leads
+
+- [Option-surface filters for Nasdaq entries](option-surface-filters-for-nasdaq-entries.md)
+- [Option data as an additional macro warning](option-data-as-an-additional-macro-warning.md)
+
+## Sources
+
+- [Cboe DataShop interval quotes for listed options](https://datashop.cboe.com/option-quote-intervals)

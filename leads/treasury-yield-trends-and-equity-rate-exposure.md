@@ -19,3 +19,12 @@ The ten-year yield trend rules reached at most 0.304 Sharpe in 2007–2026. Resu
 ## Research value
 
 0 + 1 + 0 + 1 — A severe losing interval weakens the familiar yield-trend sector rotation.
+
+## Related leads
+
+- [Front-end monetary policy trends](front-end-monetary-policy-trends.md)
+- [Trading long Treasury exposure from two-year yield trends](trading-long-treasury-exposure-from-two-year-yield-trends.md)
+
+## Sources
+
+- [FRED 10-year US Treasury constant maturity yield (DGS10)](https://fred.stlouisfed.org/series/DGS10)

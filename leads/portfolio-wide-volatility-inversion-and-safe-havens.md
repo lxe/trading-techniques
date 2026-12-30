@@ -19,3 +19,13 @@ Neither the five-day volatility change nor selecting one defensive asset survive
 ## Research value
 
 1 + 2 + 1 + 1 — Splitting the defensive allocation quantified the annual growth sacrificed for lower drawdown.
+
+## Related leads
+
+- [Reducing equity when the volatility curve inverts](reducing-equity-when-the-volatility-curve-inverts.md)
+- [Three defensive funds selected by 64-session returns](three-defensive-funds-selected-by-64-session-returns.md)
+
+## Sources
+
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)
+- [Cboe three-month volatility index history (VIX3M, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv)

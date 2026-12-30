@@ -19,3 +19,24 @@ Requiring a nine-day to monthly volatility ratio of at least 0.85 or 0.90 yielde
 ## Research value
 
 1 + 1 + 1 + 1 — Volatility-curve thresholds weaken entries and the skew ceiling increases drawdown.
+
+Reproducibility 1/2 — The 2018–2024 screen reports intraday Sharpe at ordinary costs. Raising the volatility-ratio threshold from 0.85 to 0.90 cost another 0.102 Sharpe units.
+
+| Condition | Sharpe |
+|---|---|
+| Unchanged | 2.138 |
+| VIX9D / VIX ≥ 0.85 | 1.955 |
+| VIX9D / VIX ≥ 0.90 | 1.853 |
+| SKEW ≤ 145 | 1.878 |
+
+## Related leads
+
+- [Short-term volatility inversion and downside skew](short-term-volatility-inversion-and-downside-skew.md)
+- [Option-surface filters for Nasdaq entries](option-surface-filters-for-nasdaq-entries.md)
+
+## Sources
+
+- [Cboe nine-day volatility index history (VIX9D, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX9D_History.csv)
+- [Cboe Volatility Index history (VIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv)
+- [Cboe volatility of VIX history (VVIX, API download)](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/VVIX_History.csv)
+- [Cboe SKEW Index daily history](https://cdn-api.cboe.com/api/global/us_indices/daily_prices/SKEW_History.csv)

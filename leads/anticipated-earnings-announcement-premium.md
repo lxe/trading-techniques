@@ -19,3 +19,12 @@ Predicting the event from a 52-week offset produced Sharpe ratios from −0.015 
 ## Research value
 
 2 + 2 + 2 + 1 — Predicted dates create heavy turnover, and even the exact-calendar comparison decays recently.
+
+## Related leads
+
+- [Hedged price drift before earnings](hedged-price-drift-before-earnings.md)
+- [Earnings price reaction versus reported surprise](earnings-price-reaction-versus-reported-surprise.md)
+
+## Sources
+
+- The Earnings Announcement Premium and Trading Volume · `src-8e07c389d0db`

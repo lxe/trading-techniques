@@ -19,3 +19,12 @@ After equity and Treasury hedging, two basis points per leg and 0.60% borrowing,
 ## Research value
 
 1 + 2 + 1 + 1 — Charging both hedge legs leaves every income-fund calendar variant negative recently.
+
+## Related leads
+
+- [Month-end exposure to preferred shares and high-yield bonds](month-end-exposure-to-preferred-shares-and-high-yield-bonds.md)
+- [Predicting dividend months from quarterly schedules](predicting-dividend-months-from-quarterly-schedules.md)
+
+## Sources
+
+- [The dividend month premium](https://ideas.repec.org/a/eee/jfinec/v109y2013i3p640-660.html)

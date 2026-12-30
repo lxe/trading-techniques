@@ -18,6 +18,8 @@ Compare leader curves, first passage times and distinct profitable paths for equ
 
 0 + 3 + 0 + 1 — A uniform draw with the same trial budget is a standard control that shows how much the optimizer adds.
 
+Reproducibility 2/2 — Compare the final scores and positive counts for eight pairs of searches. Run `python3 examples/optimizer/check.py`.
+
 ## Project evidence
 
 - [Paired genetic and uniform search](../../cases/optimizer-grid.md)
@@ -27,3 +29,4 @@ Compare leader curves, first passage times and distinct profitable paths for equ
 - [Separating a signal from passive exposure](../design/matched-controls.md)
 - [Counting selection opportunities and stress reruns](../validation/trial-counts.md)
 - [Reconstructing a genetic search from its parents](../optimization/tournament-breeding.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

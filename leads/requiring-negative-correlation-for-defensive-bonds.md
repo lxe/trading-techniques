@@ -19,3 +19,12 @@ A 126-day negative-correlation requirement blocked 34 dates and raised macro Sha
 ## Research value
 
 1 + 2 + 1 + 1 — Counting the 34 blocked bond dates puts the small portfolio impact of the correlation filter in context.
+
+## Related techniques
+
+- [Defensive allocation by stock–bond correlation and yield changes](../techniques/portfolio/defensive-asset-routing.md)
+
+## Related leads
+
+- [Defensive assets under changing rate correlations](defensive-assets-under-changing-rate-correlations.md)
+- [Stock–bond correlation as a defensive allocation signal](stock-bond-correlation-as-a-defensive-allocation-signal.md)

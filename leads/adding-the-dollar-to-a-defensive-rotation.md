@@ -19,3 +19,9 @@ Adding the dollar fund increased defensive drawdown from 11.8% to 13.4% and redu
 ## Research value
 
 1 + 1 + 1 + 1 — Adding a dollar fallback increases drawdown and fails at adjacent lookbacks.
+
+## Related leads
+
+- [Removing the dollar fund from a defensive basket](removing-the-dollar-fund-from-a-defensive-basket.md)
+- [Three defensive funds selected by 64-session returns](three-defensive-funds-selected-by-64-session-returns.md)
+- [Dollar exposure after allocating reserves to gold](dollar-exposure-after-allocating-reserves-to-gold.md)

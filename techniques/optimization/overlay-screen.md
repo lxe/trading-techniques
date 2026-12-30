@@ -18,6 +18,8 @@ Compare a few proposals with a transparent scalar implementation, including half
 
 2 + 2 + 1 + 0 — Precomputation speeds up intraday searches but omits competition for portfolio cash.
 
+Reproducibility 2/2 — Count positive standalone scores and compare the same proposals against the growth controls. Run `python3 examples/optimizer/check.py`.
+
 ## Project evidence
 
 - [Compiled intraday development model](../../cases/optimizer-fast.md)
@@ -28,3 +30,4 @@ Compare a few proposals with a transparent scalar implementation, including half
 - [Ranking settings by paired growth and asymmetric risk penalties](../optimization/stress-fitness.md)
 - [Auditing a surrogate by replaying rejected proposals](../optimization/screen-recall.md)
 - [Separating prepared replay speed from end-to-end latency](../optimization/prepared-replay.md)
+- [Genetic search, uniform sampling and the cost of screening out candidates](../../guides/optimizer.md)

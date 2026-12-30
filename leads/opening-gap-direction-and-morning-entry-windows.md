@@ -19,3 +19,12 @@ The original 75% QQQ and 25% SPY mix beat all seven changes at one basis point w
 ## Research value
 
 1 + 1 + 1 + 1 — Seven opening-gap and timing adjustments failed to beat the original mix across execution settings.
+
+## Related techniques
+
+- [Conditioning new entries on the overnight gap](../techniques/signals/gap-alignment.md)
+
+## Related leads
+
+- [Nasdaq entry performance by direction and time](nasdaq-entry-performance-by-direction-and-time.md)
+- [Excluding unusually large overnight gaps](excluding-unusually-large-overnight-gaps.md)

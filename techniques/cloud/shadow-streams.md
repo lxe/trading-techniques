@@ -21,6 +21,8 @@ This arrangement controls the feed. Run a separate comparison of independently r
 
 4 + 3 + 2 + 1 — Running a second simulator inside the reference engine holds the feed fixed. Separate digests of decisions, targets, orders and balances narrow down disagreements without exporting the feed.
 
+Reproducibility 2/2 — Run `python3 examples/shadow.py` against the four hand-calculated streams. It models the comparison on synthetic events. The original hosted run is summarized separately.
+
 ## Project evidence
 
 - [One month of diagnostics followed by five years of shadow comparison](../../cases/shadow-streams.md)

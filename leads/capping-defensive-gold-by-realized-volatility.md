@@ -19,3 +19,9 @@ With a 14% gold target and 20-day volatility estimate, portfolio drawdown improv
 ## Research value
 
 1 + 2 + 1 + 1 — A gold cap traded a small growth reduction for a larger drop in portfolio drawdown and held up at triple costs.
+
+## Related leads
+
+- [Applying a common gold cap to a separate fixed allocation](applying-a-common-gold-cap-to-a-separate-fixed-allocation.md)
+- [Limiting defensive Treasury exposure by volatility](limiting-defensive-treasury-exposure-by-volatility.md)
+- [Gold risk target within a crypto and gold allocation](gold-risk-target-within-a-crypto-and-gold-allocation.md)

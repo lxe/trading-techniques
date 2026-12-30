@@ -19,6 +19,8 @@ If snapshot coverage is unknown, request a consistent history before sizing the 
 
 2 + 3 + 1 + 1 — Delayed tickets and stale positions can produce a second order for shares already sold.
 
+Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and inspect `fill_lag`. It compares a defect and its repair on synthetic events.
+
 ## Project evidence
 
 - [Out-of-order fills and incomplete restoration](../../cases/callbacks.md)
