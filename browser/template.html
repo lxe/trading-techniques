@@ -111,7 +111,7 @@ form.stack select{grid-column:1/-1}
 .suggestions a{display:block;margin-top:12px}
 @media(max-height:620px) and (min-width:761px){:root{--control:36px}.tabs{margin-block:4px}header{padding-block:8px}nav{min-height:190px}}
 </style>
-<header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5v22h24M9 21l5-6 5 2 8-12M9 12l6-4 8 11 5 1" fill="none" stroke="#a3d7b5" stroke-width="2"/></svg><a href="#home">Trading research techniques</a><small id="total"></small><a class="repo" href="https://github.com/lxe/trading-techniques" rel="noreferrer">GitHub</a></header>
+<header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5v22h24M9 21l5-6 5 2 8-12M9 12l6-4 8 11 5 1" fill="none" stroke="#a3d7b5" stroke-width="2"/></svg><a href="#techniques">Trading research techniques</a><small id="total"></small><a class="repo" href="https://github.com/lxe/trading-techniques" rel="noreferrer">GitHub</a></header>
 <main><aside>
 <div class="tabs" role="navigation" aria-label="Collection"><a href="#techniques">Techniques</a><a href="#sources">Sources</a><a href="#leads">Leads</a><a href="#guides">Guides</a></div><form><input id="q" type="search" aria-label="Search techniques and cases" placeholder="Search techniques and cases">
 <select id="category" aria-label="Research task"><option value="">All tasks</option></select>
@@ -243,23 +243,6 @@ function verification(p){
  if(p.check)return '<div class="comparison"><h2>What you can verify</h2>'+guide(p.check)+'</div>';
  return leads[p.id]&&p.evidence?'<p class="muted">This result comes from the project’s research notes. The linked material provides context. The underlying run is unavailable here.</p>':'';
 }
-function showHome(){
- document.title='Trading research techniques';
- article.scrollTop=0;
- section.innerHTML=`
- <h1>3,480 fills. The intraday strategy never traded.</h1>
- <p>Other strategies kept trading through a historical stress test. Missing minute data left the intraday strategy silent for the entire 2008–2014 window.</p>
- <p>After the data was restored, the revised implementation recorded 543 intraday entries and 543 exits. <a href="#stress-coverage">See how to catch a silent strategy</a> before trusting a portfolio total.</p>
- <h2><a href="#bugs">Reproducing execution bugs</a></h2>
- <p>A second order for 382 shares goes out while the first is still pending. Both fill. Walk through fifteen failures and test the repairs on synthetic broker events.</p>
- <h2><a href="#optimizer">Genetic search and the cost of screening</a></h2>
- <p>Genetic search won eight out of eight comparisons. A positive-score cutoff would have discarded 93.86% of the proposals that improved growth across four account configurations.</p>
- <h2><a href="#pitfalls">Diagnosing a suspicious backtest</a></h2>
- <p>Find the first decision you can’t explain. Check what the strategy knew, which orders the broker could fill and when proceeds became available.</p>
- <h2><a href="#strategy-families">Strategy families and research decisions</a></h2>
- <p>Follow six ideas through later revisions. See why a team kept a hedge correction and reversed the bond allocation released with it.</p>
- <p class="muted"><a href="#reproducibility">What readers can verify</a> · <a href="#guides">All guides</a></p>`;
-}
 function show(p){
  article.scrollTop=0;
  document.title=(p?.title?p.title+' · ':'')+'Trading research techniques';
@@ -348,9 +331,9 @@ function noResults(items,patterns){
 }
 function render(follow=false){
  const raw=location.hash.slice(1),hash=sourceAliases.get(raw)||raw,current=groupOf(hash),pick=follow&&current?all[hash]:null;
- const home=!hash||hash==='home';
- const target=home?'techniques':current||(Object.hasOwn(groups,hash)?hash:mode||'techniques');
- if(mode!==target||home&&(task.value||statusBox.value||q.value))setup(target);
+ const root=!hash||hash==='home';
+ const target=root?'techniques':current||(Object.hasOwn(groups,hash)?hash:mode||'techniques');
+ if(mode!==target||root&&(task.value||statusBox.value||q.value))setup(target);
  if(pick&&!nav.querySelector('a[href="#'+pick.id+'"]')&&(task.value||statusBox.value||q.value))setup(target);
  const words=q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
  const patterns=words.map(termPattern);
@@ -374,18 +357,17 @@ function render(follow=false){
  $('#reset').disabled=!q.value&&!task.value&&!statusBox.value&&order==='relevance';
  $('#count span').textContent=hits.length+' of '+items.length+' '+mode;
  limit=Math.max(limit,hits.findIndex(r=>r.p===pick)+1);
- const returning=follow&&!home&&!pick&&returnPosition?.mode===mode&&matchMedia('(max-width:760px)').matches;
- const selected=home?null:pick||(returning&&all[returnPosition.id])||hits[0]?.p,top=nav.scrollTop;
+ const returning=follow&&!root&&!pick&&returnPosition?.mode===mode&&matchMedia('(max-width:760px)').matches;
+ const selected=pick||(returning&&all[returnPosition.id])||hits[0]?.p,top=nav.scrollTop;
  nav.innerHTML=hits.slice(0,limit).map(({p})=>'<a href="#'+p.id+'" '+(p===selected?'aria-current="page"':'')+'>'+(p.score!==undefined?'<small class="rating">'+(order==='check'?'Check '+p.reproducibility+'/2':p.score+'/10')+'</small>':'')+'<small>'+esc(category(p))+'</small>'+esc(p.title)+'</a>').join('');
 
  if(hits.length>limit){
   const more=document.createElement('button');more.id='more';more.textContent='Show more';
   more.onclick=()=>{const y=nav.scrollTop,sy=window.scrollY;limit+=100;render(true);nav.scrollTop=y;window.scrollTo(0,sy)};nav.append(more);
  }
- document.body.classList.toggle('reading',home||!!pick);
- $('#back span').textContent=home?'Browse techniques':'Results';
+ document.body.classList.toggle('reading',!!pick);
  fitFilters();
- if(home)showHome();else if(selected)show(selected);else{article.scrollTop=0;noResults(items,patterns)}
+ if(selected)show(selected);else{article.scrollTop=0;noResults(items,patterns)}
  nav.scrollTop=pick?top:0;
  const active=nav.querySelector('[aria-current]');
  if(pick&&active&&nav.clientHeight){
