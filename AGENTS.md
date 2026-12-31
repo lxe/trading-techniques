@@ -10,4 +10,4 @@ Search first. Extend a page when only a parameter or result changes. Write for r
 
 For a checkable claim, add a paragraph under Research value following the [news example](techniques/corroboration/news-adapter-clock.md). Name the inputs, scope and [reproducibility rating](guides/reproducibility.md). Otherwise the rating defaults to zero. Keep contextual links separate from measured results.
 
-Run any changed examples, then `python3 browser/build.py` and `python3 -m unittest discover -s browser`. Inspect `browser/dist/index.html`. Commit the source files only.
+Run any changed examples, then `python3 browser/build.py` and `python3 -m unittest discover -s browser`. Inspect `browser/dist/index.html`. The same build generates the [API catalog](browser/README.md). Commit the source files only.

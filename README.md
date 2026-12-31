@@ -14,11 +14,15 @@ A library of techniques for researching trading strategies, building simulators,
 
 ## Use with agents
 
-Clone the repository and search the Markdown files directly. For example, to find notes on partial fills, run
+Search the Markdown files in a clone or query the [public API](browser/README.md).
 
 ```sh
-git grep -il 'partial fill' -- techniques cases guides
+curl -G 'https://trading-techniques.lxe.co/api/techniques' \
+  --data-urlencode 'q=partial fills' \
+  --data-urlencode 'category=execution'
 ```
+
+Use the returned ID to read a [full technique](https://trading-techniques.lxe.co/api/techniques/partial-fills).
 
 ## Run locally
 
@@ -28,6 +32,6 @@ Build the offline browser with Python 3.11 or later.
 python3 browser/build.py
 ```
 
-Open `browser/dist/index.html`. No server or additional packages are required.
+Open `browser/dist/index.html` to browse offline. To run the API as well, start `python3 browser/api.py` and open `http://localhost:4175`.
 
 [Contribution guide](AGENTS.md) · [CC0 1.0 Universal](LICENSE) · [Third-party notices](NOTICE.md)

@@ -208,6 +208,8 @@ class Library(unittest.TestCase):
             if {".git", ".ruff_cache", "__pycache__", ".venv"} & set(name.parts):
                 continue
             self.assertFalse(path.is_symlink(), "Unexpected symlink in release")
+            if name.as_posix() == "browser/.generated/catalog.sqlite":
+                continue  # The API tests compare decoded rows with the public files.
             if not path.is_file():
                 continue
             text = unicodedata.normalize(

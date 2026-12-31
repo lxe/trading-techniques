@@ -37,10 +37,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Build static release
+      - name: Build browser and API
         run: |
           python3 browser/build.py --commit "$GITHUB_SHA"
-          tar -czf "$RUNNER_TEMP/trading-release.tar.gz" -C browser/dist index.html release.json LICENSE.txt NOTICE.txt
+          tar -czf "$RUNNER_TEMP/trading-release.tar.gz" \
+            -C "$GITHUB_WORKSPACE/browser/dist" index.html release.json LICENSE.txt NOTICE.txt \
+            -C "$GITHUB_WORKSPACE/browser" api.py \
+            -C "$GITHUB_WORKSPACE/browser/.generated" catalog.sqlite
       - name: Attest release provenance
         id: attest
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
@@ -68,10 +71,16 @@ jobs:
             -o UserKnownHostsFile="$RUNNER_TEMP/trading-known-hosts" -o ConnectTimeout=15 \
             -i "$RUNNER_TEMP/trading-deploy-key" "$DEPLOY_USER@$DEPLOY_HOST" \
             "deploy $GITHUB_SHA" < "$RUNNER_TEMP/trading-envelope.tar"
-      - name: Verify deployed commit and page
+      - name: Verify deployed browser and API
         run: |
           curl --fail --silent --show-error --retry 4 --retry-delay 2 --max-time 20 \
             "https://trading-techniques.lxe.co/release.json?rev=$GITHUB_SHA" | \
             python3 -c 'import json, os, sys; sys.exit(json.load(sys.stdin)["commit"] != os.environ["GITHUB_SHA"])'
           curl --fail --silent --show-error --retry 4 --max-time 30 \
             "https://trading-techniques.lxe.co/?rev=$GITHUB_SHA" | cmp - browser/dist/index.html
+          curl --fail --silent --show-error --retry 4 --max-time 20 \
+            "https://trading-techniques.lxe.co/api/meta?include_sources=false&rev=$GITHUB_SHA" | \
+            python3 -c 'import json, os, sys; m=json.load(sys.stdin); r=json.load(open("browser/dist/release.json")); sys.exit(m["commit"] != os.environ["GITHUB_SHA"] or any(r[k]!=v for k,v in m["collections"].items()))'
+          curl --fail --silent --show-error --retry 4 --max-time 20 \
+            "https://trading-techniques.lxe.co/api/techniques/partial-fills?rev=$GITHUB_SHA" | \
+            python3 -c 'import json, sys; sys.stdout.write(json.load(sys.stdin)["body"])' | cmp - techniques/execution/partial-fills.md

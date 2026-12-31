@@ -7,6 +7,8 @@ import re
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
+import catalog
+
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "browser/dist"
 
@@ -473,6 +475,7 @@ def build(commit=None):
     if commit is not None:
         require(re.fullmatch("[a-f0-9]{40}", commit), "Invalid release commit")
     data = library()
+    catalog.generate(data, commit)
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace(
         "<", r"\u003c"
     )
