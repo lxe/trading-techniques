@@ -34,7 +34,7 @@ All five collection endpoints accept `q`, `match`, `sort`, `limit` and `offset`.
 
 Search uses SQLite full-text ranking. The default `match=auto` first requires every search term, then tries any term if there are no results after filtering. Choose `all` or `any` to fix that behavior. Use `literal` for a case-insensitive substring such as a code identifier. Without a query, `match` is `none`.
 
-Results sort by relevance for searches, by linked technique count for sources, and otherwise by name. Use `sort=name` for alphabetical order. Techniques and leads also support `score`, `reproducibility` and `source` (number of linked references). Techniques support `category`. Sources support `count`. Scores measure [research value](../guides/scoring.md).
+Search results put exact IDs and titles first, then sort by relevance. Without a query, sources sort by linked technique count and other collections sort by name. Use `sort=name` for alphabetical order. Techniques and leads also support `score`, `reproducibility` and `source` (number of linked references). Techniques support `category`. Sources support `count`. Scores measure [research value](../guides/scoring.md).
 
 ## Follow a source
 
@@ -45,6 +45,8 @@ curl "$base/techniques?source=src-22a2d4287fad"
 ```
 
 The `source` filter accepts a source ID, a retired alias or a cataloged URL. For techniques it includes direct references and suggested applications. The `sources` array lists direct references. The `applied_sources` array identifies editorial connections, which the detail response explains in `applications`. To require an exact URL cited in the Markdown, use `citation`.
+
+The source ledger contains only public references (`kind=external`). Use `source_kind` for the type, such as `paper` or `reddit`.
 
 A source’s `stage` describes how it entered the collection. Search results can be useful starting points even when the researchers never opened the individual page. Some papers were identified only by title and have a null URL.
 

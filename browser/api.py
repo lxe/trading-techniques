@@ -76,8 +76,9 @@ def number(s, default):
 def search(db, collection, params):
     where = ["e.collection=?"]
     values = [collection]
-    if collection == "sources" and params.get("kind", "external") != "external":
-        params = {"source_kind": params["kind"], **params}
+    if collection == "sources" and params.get("kind") not in (None, "external"):
+        # Only external references are part of the public source ledger.
+        where.append("0")
     for field in sorted(FILTERS[collection]):
         value = params.get(field)
         if not value:
@@ -106,7 +107,7 @@ def search(db, collection, params):
         values.extend([field, value])
     if "min_score" in params and collection in ("techniques", "leads"):
         where.append("e.score>=?")
-        values.append(number(params["min_score"], 0))
+        values.append(max(0, min(11, number(params["min_score"], 0))))
 
     q = params.get("q", "")
     words = terms(q)
@@ -144,9 +145,14 @@ def search(db, collection, params):
         "reproducibility": "e.checks DESC, e.score DESC, ",
         "relevance": "bm25(search,8,5,2,1), " if ranked else "",
     }
-    order = (
-        sorts.get(params.get("sort"), sorts[default]) + "e.name COLLATE NOCASE, e.id"
-    )
+    sort = params.get("sort", default)
+    order = sorts.get(sort, sorts[default]) + "e.name COLLATE NOCASE, e.id"
+    if sort == "relevance" and q:
+        # A copied ID or title should resolve before passing references to it.
+        order = (
+            "(e.id = ? COLLATE NOCASE) DESC, (e.name = ? COLLATE NOCASE) DESC, " + order
+        )
+        args.extend(("-".join(q.split()), q))
     limit = min(100, max(1, number(params.get("limit"), 24) or 24))
     offset = max(0, number(params.get("offset"), 0))
     if offset > 2**53 - 1:

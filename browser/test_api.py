@@ -114,6 +114,22 @@ class Api(unittest.TestCase):
         self.assertTrue(request("cases", technique="pending-exposure")["total"])
         self.assertTrue(request("techniques", outcome="rejected")["total"])
 
+    def test_exact_lookup(self):
+        for query in ("partial fills", "partial-fills", "PARTIAL-FILLS"):
+            self.assertEqual(
+                request("techniques", q=query, limit=1)["items"][0]["id"],
+                "partial-fills",
+            )
+        self.assertEqual(request("leads", q="w094", limit=1)["items"][0]["id"], "W094")
+        self.assertFalse(
+            request("sources", kind="project", source_kind="reddit")["items"]
+        )
+        self.assertEqual(
+            request("sources", kind="external")["total"], len(self.tables["sources"])
+        )
+        self.assertFalse(request("leads", min_score="9" * 50)["items"])
+        self.assertEqual(request("guides", offset="9" * 50), request("guides"))
+
     def test_links_and_source_aliases(self):
         url = "https://www.reddit.com/r/algotrading/comments/1ltvy22/"
         row = request("sources/src-22a2d4287fad")
