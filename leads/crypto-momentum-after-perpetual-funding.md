@@ -33,7 +33,11 @@ Weekly ranking of ten perpetual contracts with observed funding and 10 basis poi
 - [Cross-sectional momentum with perpetual funding](../techniques/signals/funded-momentum.md)
 - [Removing assets and shifting rebalance days](../techniques/validation/universe-ablations.md)
 
+## Related leads
+
+- [Crypto crowding from perpetual funding rates](crypto-crowding-from-perpetual-funding-rates.md)
+
 ## Sources
 
 - [Common Risk Factors in Cryptocurrency](https://ideas.repec.org/a/bla/jfinan/v77y2022i2p1133-1177.html)
-- [Common Risk Factors in Cryptocurrency](https://ideas.repec.org/p/nbr/nberwo/25882.html)
+- [Common Risk Factors in Cryptocurrency](https://www.nber.org/papers/w25882)

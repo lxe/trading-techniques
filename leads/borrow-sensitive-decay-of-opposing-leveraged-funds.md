@@ -30,6 +30,6 @@ The unconditional paired short earned 0.29 Sharpe over 2015–2024, dropping to 
 
 ## Sources
 
-- Path-Dependence of Leveraged ETF Returns · `src-1f7c0ed36819`
+- [Path-Dependence of Leveraged ETF Returns](https://doi.org/10.1137/090760805)
 - [The pricing and performance of leveraged exchange-traded funds](https://ideas.repec.org/a/eee/jbfina/v35y2011i4p966-977.html)
-- The Dynamics of Leveraged and Inverse Exchange-Traded Funds · `src-8743ecdaf749`
+- [The Dynamics of Leveraged and Inverse Exchange-Traded Funds](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1539120)

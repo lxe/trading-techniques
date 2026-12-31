@@ -22,4 +22,5 @@ The dual moving-average filter earned 1.26 Sharpe with a 10.9% drawdown over 201
 
 ## Related leads
 
+- [Two moving averages for defensive gold](two-moving-averages-for-defensive-gold.md)
 - [Defensive allocation among gold, dollars and intermediate Treasuries](defensive-allocation-among-gold-dollars-and-intermediate-treasuries.md)

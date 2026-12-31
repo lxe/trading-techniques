@@ -38,5 +38,5 @@ Monthly stock selection with five sessions skipped and twelve holdings produced 
 
 ## Sources
 
-- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)
-- [Momentum has its moments](https://ideas.repec.org/a/eee/jfinec/v116y2015i1p111-120.html)
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)
+- [Momentum Has Its Moments](https://ciencia.ucp.pt/en/publications/momentum-has-its-moments/)

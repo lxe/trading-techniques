@@ -30,6 +30,5 @@ Over 2015–2024 the three-state defensive rotation compounded at 3.13% annually
 
 ## Sources
 
-- [Is Gold a Hedge or a Safe Haven? An Analysis of Stocks, Bonds and Gold](https://ideas.repec.org/a/bla/finrev/v45y2010i2p217-229.html)
+- [Is Gold a Hedge or a Safe Haven? An Analysis of Stocks, Bonds and Gold](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6288.2010.00244.x)
 - [The Golden Dilemma](https://www.nber.org/papers/w18706)
-- [The Golden Dilemma](https://ideas.repec.org/p/nbr/nberwo/18706.html)

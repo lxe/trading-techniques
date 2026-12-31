@@ -22,4 +22,4 @@ The 24-fund residual ranking produced −0.296 Sharpe at baseline costs and −0
 
 ## Sources
 
-- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)

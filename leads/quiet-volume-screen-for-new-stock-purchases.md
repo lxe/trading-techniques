@@ -22,4 +22,4 @@ The standalone stock screen raised Sharpe from 1.12 to 1.18 when new purchases r
 
 ## Sources
 
-- [Price Momentum and Trading Volume](https://ideas.repec.org/a/bla/jfinan/v55y2000i5p2017-2069.html)
+- [Price Momentum and Trading Volume](https://doi.org/10.1111/0022-1082.00280)

@@ -30,4 +30,4 @@ Shorting the ten weakest residual trends gave standalone Sharpe of −0.747 in 2
 
 ## Sources
 
-- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)

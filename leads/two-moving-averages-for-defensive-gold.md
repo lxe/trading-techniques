@@ -22,4 +22,5 @@ Development Sharpe fell by 0.027–0.042. The crisis comparison deteriorated by 
 
 ## Related leads
 
+- [Two moving averages for each defensive fund](two-moving-averages-for-each-defensive-fund.md)
 - [Simplifying defensive allocation rules](simplifying-defensive-allocation-rules.md)

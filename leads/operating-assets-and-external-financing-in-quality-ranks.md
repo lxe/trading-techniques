@@ -20,6 +20,11 @@ Annual growth reached 2.54% over 2015–2026 versus 3.00% for the four-factor co
 
 1 + 1 + 1 + 1 — Adding issuance and operating assets weakened both growth and drawdown relative to the four-factor score.
 
+## Related leads
+
+- [Earnings acceleration within quality portfolios](earnings-acceleration-within-quality-portfolios.md)
+- [Cash-flow valuation combined with quality](cash-flow-valuation-combined-with-quality.md)
+
 ## Sources
 
 - Do Investors Overvalue Firms with Bloated Balance Sheets? · `src-7907093bd92f`

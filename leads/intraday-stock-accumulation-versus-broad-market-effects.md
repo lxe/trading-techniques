@@ -28,5 +28,5 @@ Across 2015–2024 the alternative stock rankings scored 0.927 to 1.109 Sharpe, 
 
 ## Sources
 
-- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)
 - [A tug of war: Overnight versus intraday expected returns](https://ideas.repec.org/a/eee/jfinec/v134y2019i1p192-213.html)

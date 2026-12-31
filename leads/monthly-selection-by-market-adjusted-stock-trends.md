@@ -22,4 +22,5 @@ The monthly market-adjusted ranking scored 1.115 Sharpe in 2015–2024 and 1.492
 
 ## Related leads
 
+- [Stock trends after removing equity and rate exposure](stock-trends-after-removing-equity-and-rate-exposure.md)
 - [Market-adjusted stock trends and a weekly risk limit](market-adjusted-stock-trends-and-a-weekly-risk-limit.md)

@@ -29,6 +29,7 @@ Repeat the same settings with empty caches, reversed execution order and a force
 
 ## Related techniques
 
+- [Stabilizing a cache key when an optional allocation is empty](../performance/empty-cache-key.md)
 - [Precomputing a feature panel for pre-close decisions](../simulation/causal-feature-panel.md)
 - [Benchmarking parallel sweeps with deterministic reductions](../optimization/worker-scaling.md)
 - [Separating prepared replay speed from end-to-end latency](../optimization/prepared-replay.md)

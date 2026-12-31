@@ -12,7 +12,7 @@ For a blind repair exercise, use the [benchmark instructions](../examples/execut
 
 ## Fix index by failure mechanism
 
-The audit history identifies three destruction audits and fifteen distinct execution reviews. The destruction audits changed assumptions such as delays, prices and costs. The execution reviews changed what the strategy could observe between broker events. All fifteen execution reviews found failures in the drafts examined. The index groups related failures so that a developer can reuse one fixture across versions.
+The initial audit series covered three destruction audits and fifteen distinct execution reviews. The subsequent [release audit guide](release-audit.md) covers later fixes. The destruction audits changed assumptions such as delays, prices and costs. The execution reviews changed what the strategy could observe between broker events. All fifteen execution reviews found failures in the drafts examined. The index groups related failures so that a developer can reuse one fixture across versions.
 
 **Recorded** means the cited history describes a change or replay. **Fixture** means a regression case exists for the stated boundary. **Open** identifies a stronger condition still requiring verification. **Proposed** denotes a test or implementation choice for the reader’s simulator. A single passing fixture cannot certify the other event sequences in a row.
 

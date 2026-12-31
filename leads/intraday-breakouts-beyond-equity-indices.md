@@ -27,5 +27,5 @@ The 2020–2024 one-minute screen reported losses of 2.3% to 4.6% across alterna
 
 ## Sources
 
-- Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY) · `src-865bdb7e7a49`
-- [Market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v129y2018i2p394-414.html)
+- [Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY)](https://concretumgroup.com/wp-content/uploads/2026/02/Beat-the-Market.pdf)
+- [Market intraday momentum](https://www.sciencedirect.com/science/article/pii/S0304405X18301351)

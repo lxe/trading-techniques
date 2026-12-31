@@ -33,4 +33,3 @@ The steepener activated in 13 episodes, covering 7.6% of the sample. Its futures
 - [US Treasury yield curve methodology](https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology)
 - [Predicting U.S. Recessions: Financial Variables as Leading Indicators](https://www.nber.org/papers/w5379)
 - [QuantConnect LEAN reader for the US Treasury yield curve](https://raw.githubusercontent.com/QuantConnect/Lean.DataSource.USTreasury/master/USTreasuryYieldCurveRate.cs)
-- [Predicting U.S. Recessions: Financial Variables as Leading Indicators](https://doi.org/10.3386/w5379)

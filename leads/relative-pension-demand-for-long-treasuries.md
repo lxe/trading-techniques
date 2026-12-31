@@ -30,6 +30,8 @@ Reproducibility 1/2 — The project’s 2015–2024 development runs report thes
 
 ## Related leads
 
+- [Extending pension sizing to a second bond basket](extending-pension-sizing-to-a-second-bond-basket.md)
+- [Blending monthly and quarterly pension rebalancing signals](blending-monthly-and-quarterly-pension-rebalancing-signals.md)
 - [Continuous month-end Treasury sizing](continuous-month-end-treasury-sizing.md)
 - [Two-level month-end Treasury sizing](two-level-month-end-treasury-sizing.md)
 

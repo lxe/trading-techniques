@@ -30,6 +30,10 @@ The basis-sign strategy beat its one-year stale control by 0.661 Sharpe, but the
 - [Separating spread, slippage and borrow](../techniques/execution/cost-ladder.md)
 - [Testing a futures curve signal through a proxy](../techniques/signals/curve-carry.md)
 
+## Related leads
+
+- [Commodity funds in backwardation and uptrends](commodity-funds-in-backwardation-and-uptrends.md)
+
 ## Sources
 
 - [The Fundamentals of Commodity Futures Returns](https://ideas.repec.org/a/oup/revfin/v17y2013i1p35-105.html)

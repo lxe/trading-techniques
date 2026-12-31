@@ -20,6 +20,11 @@ The 2015–2026 test on liquid contracts with delivery safeguards returned 3.39%
 
 1 + 2 + 1 + 1 — The delivery-aware screen left near-zero Sharpe, making roll-date liquidity worth checking before refining the signal.
 
+## Related leads
+
+- [Combining commodity basis momentum with curve shape](combining-commodity-basis-momentum-with-curve-shape.md)
+- [Commodity basis momentum after enforcing tradable maturities](commodity-basis-momentum-after-enforcing-tradable-maturities.md)
+
 ## Sources
 
 - Basis-Momentum · `src-b58d5b65d0e1`

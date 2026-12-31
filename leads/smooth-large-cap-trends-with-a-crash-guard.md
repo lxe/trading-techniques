@@ -22,5 +22,5 @@ The ten-stock trend basket with a reduced crash allocation returned 1.076 Sharpe
 
 ## Sources
 
-- [Frog in the Pan: Continuous Information and Momentum](https://ideas.repec.org/a/oup/rfinst/v27y2014i7p2171-2218..html)
+- [Frog in the Pan: Continuous Information and Momentum](https://ideas.repec.org/a/oup/rfinst/v27y2014i7p2171-2218.html)
 - [Momentum crashes](https://ideas.repec.org/a/eee/jfinec/v122y2016i2p221-247.html)

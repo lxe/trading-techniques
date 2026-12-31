@@ -22,6 +22,7 @@ The three-session futures fade scored 0.416 Sharpe, close to the fourth-Friday p
 
 ## Related leads
 
+- [Switching to inverse equity exposure after expiration week](switching-to-inverse-equity-exposure-after-expiration-week.md)
 - [Monthly options expiration and subsequent reversal](monthly-options-expiration-and-subsequent-reversal.md)
 - [Technology rebound after options expiration](technology-rebound-after-options-expiration.md)
 

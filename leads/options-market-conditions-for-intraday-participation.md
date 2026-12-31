@@ -31,6 +31,8 @@ Reproducibility 1/2 — The 2018–2024 screen reports intraday Sharpe at ordina
 
 ## Related leads
 
+- [Short-dated volatility and participation filters](short-dated-volatility-and-participation-filters.md)
+- [Index option gamma and intraday breakout profitability](index-option-gamma-and-intraday-breakout-profitability.md)
 - [Short-term volatility inversion and downside skew](short-term-volatility-inversion-and-downside-skew.md)
 - [Option-surface filters for Nasdaq entries](option-surface-filters-for-nasdaq-entries.md)
 

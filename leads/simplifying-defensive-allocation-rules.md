@@ -22,6 +22,7 @@ None of the three changes survived. The correlation rule weakened crisis perform
 
 ## Related leads
 
+- [Shared gold trend rules across allocations](shared-gold-trend-rules-across-allocations.md)
 - [Combining a weak close with rising correlation](combining-a-weak-close-with-rising-correlation.md)
 - [Gold and Treasury fallback priority](gold-and-treasury-fallback-priority.md)
 - [Two moving averages for defensive gold](two-moving-averages-for-defensive-gold.md)

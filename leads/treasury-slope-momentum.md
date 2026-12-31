@@ -30,5 +30,5 @@ In the twelve-year total-return check, the short-end versus thirty-year curve tr
 
 ## Sources
 
-- [Carry](https://ideas.repec.org/a/eee/jfinec/v127y2018i2p197-225.html)
+- [Carry](https://doi.org/10.1016/j.jfineco.2017.11.002)
 - Yield Curve Premia · `src-c1be03ff0c79`

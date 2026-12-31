@@ -22,5 +22,5 @@ Over 2015–2024 the existing Bitcoin and ether allocation scored 1.579 Sharpe. 
 
 ## Sources
 
-- [Volatility Managed Portfolios](https://ideas.repec.org/p/nbr/nberwo/22208.html)
-- [Common Risk Factors in Cryptocurrency](https://ideas.repec.org/p/nbr/nberwo/25882.html)
+- [Volatility-Managed Portfolios](https://www.nber.org/papers/w22208)
+- [Common Risk Factors in Cryptocurrency](https://www.nber.org/papers/w25882)

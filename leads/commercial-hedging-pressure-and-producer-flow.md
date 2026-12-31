@@ -20,10 +20,13 @@ The positioning study was held back because the exact hour assigned to weekly re
 
 1 + 2 + 1 + 0 — Distinguishing the position date from the publication date matters here, but delayed report timestamps remain unverified.
 
+## Related leads
+
+- [Commercial hedging pressure and speculative flows](commercial-hedging-pressure-and-speculative-flows.md)
+
 ## Sources
 
 - [A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets](https://doi.org/10.1111/jofi.12845)
 - [CFTC Commitments of Traders release schedule](https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm)
 - [QuantConnect CFTC Commitments of Traders dataset](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/commodity-futures-trading-commission/commitments-of-traders)
-- [A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets](https://ideas.repec.org/a/bla/jfinan/v75y2020i1p377-417.html)
 - [CFTC explanatory notes for disaggregated Commitments of Traders reports](https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm)

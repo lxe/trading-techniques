@@ -14,12 +14,17 @@ A single broken input can dominate the minimum, and changing the matrix after se
 
 Verify the minimum against the saved row-level scores. Repeat with the control in both arms and assert zero in every cell. Report how many candidates pass all separate risk inequalities regardless of the ranking statistic.
 
+## When a stress period also changes the price of trading
+
+Keep calendar period and assumed cost in separate columns. If the oldest period is also the only one with double costs, its minimum describes that joint scenario. Compare periods at a common cost before drawing conclusions about how the market regime affected the strategy.
+
 ## Research value
 
 1 + 2 + 0 + 1 — Ranking on the weakest scenario exposes dependence on one favorable account model.
 
 ## Project evidence
 
+- [The worst historical regime also used higher costs](../../cases/study-regime-comparison.md)
 - [Minimax search with four matched accounts](../../cases/optimizer-native.md)
 
 ## Related techniques

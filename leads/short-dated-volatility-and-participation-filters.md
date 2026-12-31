@@ -30,6 +30,12 @@ The one-day volatility ratio failed the screen. The relative-volume filter at 1.
 - [Measuring breakout participation against the same clock interval](../techniques/signals/clock-relative-volume.md)
 - [Testing a one-day volatility filter before a breakout](../techniques/signals/short-volatility-horizon.md)
 
+## Related leads
+
+- [Options-market conditions for intraday participation](options-market-conditions-for-intraday-participation.md)
+- [Index option gamma and intraday breakout profitability](index-option-gamma-and-intraday-breakout-profitability.md)
+
 ## Sources
 
-- [0DTEs: Trading, Gamma Risk and Volatility Propagation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4881008)
+- [The Market for 0DTE: The Role of Liquidity Providers in Volatility Attenuation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4881008)
+- [0DTEs: Trading, Gamma Risk and Volatility Propagation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4692190)

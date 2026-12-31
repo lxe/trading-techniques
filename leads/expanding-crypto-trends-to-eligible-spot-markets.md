@@ -22,4 +22,4 @@ In the 2018–2024 spot screen, expanding to eight eligible coins raised Sharpe 
 
 ## Sources
 
-- [Common Risk Factors in Cryptocurrency](https://ideas.repec.org/p/nbr/nberwo/25882.html)
+- [Common Risk Factors in Cryptocurrency](https://www.nber.org/papers/w25882)

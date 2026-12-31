@@ -26,6 +26,7 @@ The stress filter avoided the 2018 volatility shock. Standalone Sharpe reached 0
 
 ## Related leads
 
+- [Short volatility behind three simultaneous safety filters](short-volatility-behind-three-simultaneous-safety-filters.md)
 - [Selling volatility in an upward-sloping futures curve](selling-volatility-in-an-upward-sloping-futures-curve.md)
 
 ## Sources

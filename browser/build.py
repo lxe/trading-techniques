@@ -1,5 +1,6 @@
 """Compile Markdown and reviewed research data into one self-contained browser."""
 
+import argparse
 import csv
 import json
 import re
@@ -64,7 +65,9 @@ def key(url):
         and not host.endswith((".internal", ".local", ".lan", ".localhost"))
         and not host.replace(".", "").isdigit()
         and not parts.fragment
-        and not re.search(r"[\\\s@]", unquote(url)),
+        and not re.search(r"[\\\s@]", unquote(url.replace("%20", "")))
+        and "%20" not in parts.netloc + parts.query
+        and not re.search(r"[\x00-\x1f\x7f]", unquote(url)),
         "Expected public HTTPS link",
     )
     if parts.query:
@@ -133,7 +136,8 @@ def source_records():
     for n, line in enumerate(ledger.read_text().splitlines(), 1):
         r = json.loads(line, object_pairs_hook=unique_fields)
         require(
-            r.keys() == fields and r["id"] not in result,
+            fields <= r.keys() <= fields | {"alternate_urls", "editions", "aliases"}
+            and r["id"] not in result,
             f"Invalid or duplicate source on line {n}",
         )
         require(
@@ -156,6 +160,14 @@ def source_records():
             ),
             n,
         )
+        for field in ("alternate_urls", "editions", "aliases"):
+            links = r.setdefault(field, [])
+            require(
+                isinstance(links, list)
+                and all(isinstance(v, str) and v for v in links),
+                n,
+            )
+            require(len(links) == len(set(links)), n)
         result[r["id"]] = r
     return result
 
@@ -328,6 +340,7 @@ def library():
     guides = {p.stem: article(p) for p in sorted(ROOT.glob("guides/*.md"))}
     refs = source_records()
     lookup = {}
+    aliases = set()
     for k, r in refs.items():
         require(
             re.fullmatch("src-[a-f0-9]{12}", k)
@@ -335,10 +348,25 @@ def library():
             and r["kind"] in KINDS,
             k,
         )
-        if r["url"]:
-            url = key(r["url"])
-            require(url not in lookup, k)
+        require(r["url"] or not r["alternate_urls"], k)
+        for address in [r["url"], *r["alternate_urls"]]:
+            if not address:
+                continue
+            url = key(address)
+            require(url not in lookup, f"Duplicate URL for {k}")
             lookup[url] = r
+        for alias in r["aliases"]:
+            require(
+                re.fullmatch(r"src-[a-f0-9]{12}", alias)
+                and alias not in refs
+                and alias not in aliases,
+                k,
+            )
+            aliases.add(alias)
+        for edition in r["editions"]:
+            require(
+                edition in refs and edition != k and k in refs[edition]["editions"], k
+            )
         r.update(techniques=[], leads=[])
     pages = {}
     for path in sorted(ROOT.glob("techniques/*/*.md")):
@@ -377,6 +405,7 @@ def library():
     )
     ids = [
         *pages,
+        *aliases,
         *guides,
         *leads,
         *refs,
@@ -440,7 +469,9 @@ def library():
     }
 
 
-def build():
+def build(commit=None):
+    if commit is not None:
+        require(re.fullmatch("[a-f0-9]{40}", commit), "Invalid release commit")
     data = library()
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace(
         "<", r"\u003c"
@@ -450,10 +481,22 @@ def build():
     html = template.replace("__LIBRARY__", payload)
     DIST.mkdir(exist_ok=True)
     (DIST / "index.html").write_text(html)
+    if commit:
+        manifest = {
+            key: len(data[key]) for key in ("cases", "leads", "sources", "guides")
+        }
+        manifest.update(commit=commit, techniques=len(data["pages"]))
+        (DIST / "release.json").write_text(json.dumps(manifest) + "\n")
+        for name in ("LICENSE", "NOTICE.md"):
+            (DIST / (Path(name).stem + ".txt")).write_bytes((ROOT / name).read_bytes())
+    else:
+        (DIST / "release.json").unlink(missing_ok=True)
     print(
         f"{len(data['pages'])} techniques, {len(data['leads'])} leads, {len(data['sources'])} sources, {len(data['cases'])} cases, {len(data['guides'])} guides"
     )
 
 
 if __name__ == "__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--commit", help="Include a release manifest and notices")
+    build(parser.parse_args().commit)

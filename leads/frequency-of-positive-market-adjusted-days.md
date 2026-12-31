@@ -28,4 +28,4 @@ Favoring frequent positive residuals improved the 2015–2024 stock selection sc
 
 ## Sources
 
-- [Frog in the Pan: Continuous Information and Momentum](https://ideas.repec.org/a/oup/rfinst/v27y2014i7p2171-2218..html)
+- [Frog in the Pan: Continuous Information and Momentum](https://ideas.repec.org/a/oup/rfinst/v27y2014i7p2171-2218.html)

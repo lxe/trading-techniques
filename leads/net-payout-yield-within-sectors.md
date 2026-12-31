@@ -19,7 +19,6 @@ Compare dividend yield alone, check filing versions and repeat at four versus tw
 ## Sources
 
 - [On the Importance of Measuring Payout Yield: Implications for Empirical Asset Pricing](https://www.nber.org/papers/w10651)
-- [On the Importance of Measuring Payout Yield: Implications for Empirical Asset Pricing](https://ideas.repec.org/p/nbr/nberwo/10651.html)
 - [QuantConnect US ETF constituent history](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/quantconnect/us-etf-constituents)
 - [QuantConnect Morningstar US fundamental data](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/morningstar/us-fundamental-data)
 - [On the Importance of Measuring Payout Yield: Implications for Empirical Asset Pricing](https://ideas.repec.org/a/bla/jfinan/v62y2007i2p877-915.html)

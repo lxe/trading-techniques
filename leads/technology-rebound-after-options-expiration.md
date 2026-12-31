@@ -20,6 +20,12 @@ The 2015–2024 technology rebound scored 0.98 excess Sharpe in isolation. In th
 
 2 + 2 + 1 + 1 — Two alternate weeks beat the portfolio addition despite a strong standalone post-expiration event study.
 
+## Related leads
+
+- [Monthly options expiration and subsequent reversal](monthly-options-expiration-and-subsequent-reversal.md)
+- [Equity expiration-week unwind](equity-expiration-week-unwind.md)
+- [Switching to inverse equity exposure after expiration week](switching-to-inverse-equity-exposure-after-expiration-week.md)
+
 ## Sources
 
 - [Stock price clustering on option expiration dates](https://ideas.repec.org/a/eee/jfinec/v78y2005i1p49-87.html)

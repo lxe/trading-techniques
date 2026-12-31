@@ -1,0 +1,77 @@
+name: Publish trading research techniques
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 browser/build.py --commit "$GITHUB_SHA"
+      - run: python3 -m unittest discover -s browser
+      - run: python3 -m unittest discover -s examples/execution
+
+  deploy:
+    if: github.repository == 'lxe/trading-techniques' && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: check
+    permissions:
+      contents: read
+      id-token: write
+      attestations: write
+    concurrency:
+      group: trading-techniques-production
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build static release
+        run: |
+          python3 browser/build.py --commit "$GITHUB_SHA"
+          tar -czf "$RUNNER_TEMP/trading-release.tar.gz" -C browser/dist index.html release.json LICENSE.txt NOTICE.txt
+      - name: Attest release provenance
+        id: attest
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: ${{ runner.temp }}/trading-release.tar.gz
+      - name: Create signed release envelope
+        env:
+          ATTESTATION_BUNDLE: ${{ steps.attest.outputs.bundle-path }}
+        run: |
+          cp "$ATTESTATION_BUNDLE" "$RUNNER_TEMP/trading-attestation.jsonl"
+          tar -cf "$RUNNER_TEMP/trading-envelope.tar" -C "$RUNNER_TEMP" trading-release.tar.gz trading-attestation.jsonl
+      - name: Deploy through restricted SSH key
+        env:
+          DEPLOY_KEY: ${{ secrets.TRADING_DEPLOY_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.TRADING_DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ secrets.TRADING_DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.TRADING_DEPLOY_USER }}
+        run: |
+          set -euo pipefail
+          umask 077
+          printf '%s\n' "$DEPLOY_KEY" > "$RUNNER_TEMP/trading-deploy-key"
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > "$RUNNER_TEMP/trading-known-hosts"
+          trap 'unlink "$RUNNER_TEMP/trading-deploy-key"; unlink "$RUNNER_TEMP/trading-known-hosts"' EXIT
+          ssh -T -o BatchMode=yes -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes \
+            -o UserKnownHostsFile="$RUNNER_TEMP/trading-known-hosts" -o ConnectTimeout=15 \
+            -i "$RUNNER_TEMP/trading-deploy-key" "$DEPLOY_USER@$DEPLOY_HOST" \
+            "deploy $GITHUB_SHA" < "$RUNNER_TEMP/trading-envelope.tar"
+      - name: Verify deployed commit and page
+        run: |
+          curl --fail --silent --show-error --retry 4 --retry-delay 2 --max-time 20 \
+            "https://trading-techniques.lxe.co/release.json?rev=$GITHUB_SHA" | \
+            python3 -c 'import json, os, sys; sys.exit(json.load(sys.stdin)["commit"] != os.environ["GITHUB_SHA"])'
+          curl --fail --silent --show-error --retry 4 --max-time 30 \
+            "https://trading-techniques.lxe.co/?rev=$GITHUB_SHA" | cmp - browser/dist/index.html

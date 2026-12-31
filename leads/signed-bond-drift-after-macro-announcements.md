@@ -31,4 +31,3 @@ The ten-session post-meeting bond trade produced 0.07 Sharpe in 2015–2024 vers
 ## Sources
 
 - [Post-FOMC Announcement Drift in U.S. Bond Markets](https://www.nber.org/papers/w25127)
-- [Post-FOMC Announcement Drift in U.S. Bond Markets](https://ideas.repec.org/p/nbr/nberwo/25127.html)

@@ -28,6 +28,10 @@ Over 19 years the fixed allocation beat seven of eight adaptive alternatives, wi
 
 - [Sizing trends when fast and slow returns disagree](../techniques/signals/fast-slow-states.md)
 
+## Related leads
+
+- [Asymmetric sizing across four trend states](asymmetric-sizing-across-four-trend-states.md)
+
 ## Sources
 
 - Momentum Turning Points · `src-930890ff5c61`

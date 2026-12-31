@@ -15,6 +15,7 @@ header{display:flex;align-items:center;gap:12px;padding:16px max(var(--inset),ca
 header a,header a:hover{color:white;text-decoration:none}
 header a{font:normal 25px/1.25 Georgia,serif;letter-spacing:-.015em}
 header small{margin-left:auto;color:#c0ddd1;font-variant-numeric:tabular-nums}
+header a.repo{font:500 14px system-ui,sans-serif;letter-spacing:0;color:#c0ddd1;text-decoration:underline}
 header svg{width:28px;flex-shrink:0}
 main{display:grid;grid-template-columns:clamp(356px,31%,440px) minmax(0,1fr);width:min(100%,1560px);margin:auto;height:100%;min-height:0}
 aside{display:flex;flex-direction:column;min-width:0;min-height:0;background:var(--rail);overflow:auto}
@@ -83,7 +84,7 @@ th{background:#e6eee8}
 @media(max-width:760px){
  :root{--control:44px}
  body,main{display:block;height:auto}
- header{padding:14px var(--inset);gap:8px}header a{font-size:clamp(18px,5.5vw,22px)}header small{display:none}header svg{width:24px}
+ header{padding:14px var(--inset);gap:8px}header a.repo{margin-left:auto;font-size:13px}header a{font-size:clamp(18px,5.5vw,22px)}header small{display:none}header svg{width:24px}
  aside{overflow:visible;min-height:calc(100dvh - 56px)}
  .tabs{margin-block:4px 12px}
  input,select{font-size:16px}
@@ -93,6 +94,7 @@ th{background:#e6eee8}
  body:not(.reading) article,.reading aside{display:none}
  h1{font-size:30px}
 }
+@media(max-width:380px){header svg{display:none}header a{font-size:17px}}
 @media(max-width:365px){:root{--inset:14px}.tabs a,select{font-size:13px}}
 @media(forced-colors:active){select{appearance:auto}nav a[aria-current]{outline:2px solid Highlight;outline-offset:-2px}}
 form.stack select{grid-column:1/-1}
@@ -109,7 +111,7 @@ form.stack select{grid-column:1/-1}
 .suggestions a{display:block;margin-top:12px}
 @media(max-height:620px) and (min-width:761px){:root{--control:36px}.tabs{margin-block:4px}header{padding-block:8px}nav{min-height:190px}}
 </style>
-<header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5v22h24M9 21l5-6 5 2 8-12M9 12l6-4 8 11 5 1" fill="none" stroke="#a3d7b5" stroke-width="2"/></svg><a href="#home">Trading research techniques</a><small id="total"></small></header>
+<header><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5v22h24M9 21l5-6 5 2 8-12M9 12l6-4 8 11 5 1" fill="none" stroke="#a3d7b5" stroke-width="2"/></svg><a href="#home">Trading research techniques</a><small id="total"></small><a class="repo" href="https://github.com/lxe/trading-techniques" rel="noreferrer">GitHub</a></header>
 <main><aside>
 <div class="tabs" role="navigation" aria-label="Collection"><a href="#techniques">Techniques</a><a href="#sources">Sources</a><a href="#leads">Leads</a><a href="#guides">Guides</a></div><form><input id="q" type="search" aria-label="Search techniques and cases" placeholder="Search techniques and cases">
 <select id="category" aria-label="Research task"><option value="">All tasks</option></select>
@@ -123,6 +125,7 @@ const $=s=>document.querySelector(s),q=$('#q'),task=$('#category'),statusBox=$('
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const groups={techniques:pages,sources,leads,guides};
 const all={...pages,...sources,...leads,...guides};
+const sourceAliases=new Map(Object.values(sources).flatMap(r=>(r.aliases||[]).map(alias=>[alias,r.id])));
 const link=id=>all[id]?'<a href="#'+esc(id)+'">'+esc(all[id].title||id)+'</a>':'';
 const paras=t=>t.split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('');
 const sourceHost=url=>new URL(url).hostname.replace(/^www\./,'');
@@ -137,7 +140,7 @@ const caseText=k=>cases[k].title+' '+cases[k].observation;
 const termPattern=word=>new RegExp('(?:^|[^\\p{L}\\p{N}])'+word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'u');
 const searchable=Object.fromEntries(Object.values(all).map(p=>[p.id,[
  p.id+' '+p.title,
- [category(p),p.body,p.reference,p.reason,p.check,p.proposal,p.rule,p.test,p.outcome,p.description,p.url,p.topics?.join(' '),...Object.values(p.applications||{})].filter(Boolean).join(' '),
+ [category(p),p.body,p.reference,p.reason,p.check,p.proposal,p.rule,p.test,p.outcome,p.description,p.url,p.alternate_urls?.join(' '),p.aliases?.join(' '),p.topics?.join(' '),...Object.values(p.applications||{})].filter(Boolean).join(' '),
  p.cases?.map(caseText).join(' ')||''
 ].map(s=>s.toLowerCase())]));
 $('#total').textContent=Object.keys(pages).length+' techniques  ·  '+Object.keys(cases).length+' cases  ·  '+Object.keys(leads).length+' leads  ·  '+Object.keys(sources).length.toLocaleString()+' sources';
@@ -169,7 +172,7 @@ function inline(text){
   if(m){
    if(m[2].startsWith('https://'))return external(m[2],m[1]);
    const rel=m[2].replace(/^(?:\.\.\/)+/,'');
-   const dest=paths[rel]||paths['guides/'+rel];
+   const dest=paths[rel]||paths['guides/'+rel]||(rel.startsWith('index.html#')&&all[rel.slice(11)]?rel.slice(11):null);
    if(dest)return '<a href="#'+dest+'">'+esc(m[1])+'</a>';
    return esc(m[1]);
   }
@@ -253,6 +256,8 @@ function showHome(){
  <p>Genetic search won eight out of eight comparisons. A positive-score cutoff would have discarded 93.86% of the proposals that improved growth across four account configurations.</p>
  <h2><a href="#pitfalls">Diagnosing a suspicious backtest</a></h2>
  <p>Find the first decision you can’t explain. Check what the strategy knew, which orders the broker could fill and when proceeds became available.</p>
+ <h2><a href="#strategy-families">Strategy families and research decisions</a></h2>
+ <p>Follow six ideas through later revisions. See why a team kept a hedge correction and reversed the bond allocation released with it.</p>
  <p class="muted"><a href="#reproducibility">What readers can verify</a> · <a href="#guides">All guides</a></p>`;
 }
 function show(p){
@@ -274,13 +279,21 @@ function show(p){
   (p.url?external(p.url,'Open on '+sourceHost(p.url)):'<p>Title only. No verified URL was recovered.</p>')+
   (p.topics.length?'<p class="muted">'+esc(p.topics.join(' · '))+'</p>':'')+list('Techniques citing this reference',p.techniques)+list('Associated leads',p.leads)+
   (Object.keys(p.applications).length?'<h2>Suggested applications</h2>'+Object.entries(p.applications).map(([id,reason])=>'<p>'+link(id)+' — '+esc(reason)+'</p>').join(''):'');
-  if(!p.techniques.length&&!Object.keys(p.applications).length)html+='<p class="muted">No technique has been linked to this reference.</p>';
+  if(p.editions?.length)html+='<h2>Other editions</h2><div class="links">'+p.editions.map(id=>{
+   const other=sources[id];
+   return '<a href="#'+esc(id)+'">'+esc(other.title)+(other.url?' · '+esc(sourceHost(other.url)):'')+'</a>';
+  }).join('')+'</div>';
+  if(p.alternate_urls?.length)html+='<h2>Other links to this source</h2><div class="links">'+p.alternate_urls.map(url=>{
+   const path=new URL(url).pathname, file=path.split('/').filter(Boolean).pop();
+   const label=sourceHost(url)+(file&&file.length<52?' · '+decodeURIComponent(file):'');
+   return external(url,label);
+  }).join('')+'</div>';
  }else if(mode==='leads'){
   html+=scoreLine(p,'lead-scoring');
   html+=guide(p.proposal)+'<h2>Proposed rule</h2>'+guide(p.rule)+'<h2>Comparison</h2>'+guide(p.test);
   if(p.outcome)html+='<h2>'+(p.evidence?'Recorded result':'Evidence limitation')+'</h2>'+guide(p.outcome);
   else html+='<p class="muted">No separate result was recovered for this proposal.</p>';
-  html+=verification(p)+evidence(p.cases)+list('Related techniques',p.techniques)+list('Associated sources',p.sources)+list('Related proposals',p.related);
+  html+=verification(p)+evidence(p.cases)+list('Related techniques',p.techniques)+list('Associated sources',p.sources)+list('Related proposals',[...new Set([...p.related,...Object.values(leads).filter(r=>r.related.includes(p.id)).map(r=>r.id)])]);
  }else html+=guide(p.body);
  section.innerHTML=html;
  if(p.id==='optimizer'){
@@ -334,7 +347,7 @@ function noResults(items,patterns){
  section.innerHTML='<div class="suggestions"><h1>'+esc(options[0]?.[0]===q&&subject?'Explore '+subject:'Other '+mode+' to explore')+'</h1><p class="muted">These entries are outside your current search.</p>'+sample.map(p=>link(p.id)).join('')+'</div>';
 }
 function render(follow=false){
- const hash=location.hash.slice(1),current=groupOf(hash),pick=follow&&current?all[hash]:null;
+ const raw=location.hash.slice(1),hash=sourceAliases.get(raw)||raw,current=groupOf(hash),pick=follow&&current?all[hash]:null;
  const home=!hash||hash==='home';
  const target=home?'techniques':current||(Object.hasOwn(groups,hash)?hash:mode||'techniques');
  if(mode!==target||home&&(task.value||statusBox.value||q.value))setup(target);

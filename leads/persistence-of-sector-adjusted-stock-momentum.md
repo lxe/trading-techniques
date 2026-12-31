@@ -18,6 +18,5 @@ Compare a 65/35 composite rank, wider retention bands and quarterly selection.
 
 ## Sources
 
-- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)
-- [Frog in the Pan: Continuous Information and Momentum](https://ideas.repec.org/a/oup/rfinst/v27y2014i7p2171-2218..html)
-- Frog in the Pan: Continuous Information and Momentum · `src-b1860b8a7c99`
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)
+- [Frog in the Pan: Continuous Information and Momentum](https://ideas.repec.org/a/oup/rfinst/v27y2014i7p2171-2218.html)

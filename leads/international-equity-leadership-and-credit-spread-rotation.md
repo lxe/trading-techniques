@@ -27,5 +27,5 @@ Both timing rules lagged their static controls in 2015–2026. The international
 
 ## Sources
 
-- [Macromomentum: Returns Predictability in International Equity Indices](https://ideas.repec.org/a/ucp/jnlbus/v79y2006i1p429-428.html)
+- [Macromomentum: Returns Predictability in International Equity Indices](https://doi.org/10.1086/497416)
 - [Value and Momentum Everywhere](https://ideas.repec.org/a/bla/jfinan/v68y2013i3p929-985.html)

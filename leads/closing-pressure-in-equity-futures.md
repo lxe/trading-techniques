@@ -22,6 +22,7 @@ At half a basis point of cost, the final-half-hour equity futures tests scored b
 
 ## Related leads
 
+- [Overnight reversal of closing pressure](overnight-reversal-of-closing-pressure.md)
 - [Last-hour continuation after a large move](last-hour-continuation-after-a-large-move.md)
 - [Late equity moves before leveraged fund rebalancing](late-equity-moves-before-leveraged-fund-rebalancing.md)
 

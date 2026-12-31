@@ -22,10 +22,12 @@ The 2021–2026 funding screen reported a 0.062 Sharpe gain on Bitcoin, but the 
 
 ## Related leads
 
+- [Tactical spot exposure after funding resets](tactical-spot-exposure-after-funding-resets.md)
+- [Crypto crowding from perpetual funding rates](crypto-crowding-from-perpetual-funding-rates.md)
 - [Bitcoin trend exposure adjusted for perpetual funding](bitcoin-trend-exposure-adjusted-for-perpetual-funding.md)
 - [Spot Bitcoin and ether with separate funding signals](spot-bitcoin-and-ether-with-separate-funding-signals.md)
 
 ## Sources
 
 - [Perpetual Futures Pricing](https://arxiv.org/abs/2310.11771)
-- [Fundamentals of Perpetual Futures](https://ideas.repec.org/p/arx/papers/2212.06888.html)
+- [Fundamentals of Perpetual Futures](https://arxiv.org/abs/2212.06888)

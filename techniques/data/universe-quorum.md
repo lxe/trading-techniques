@@ -34,6 +34,7 @@ Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and i
 
 ## Related techniques
 
+- [Detecting index membership collisions between annual snapshots](../data/index-migrations.md)
 - [Auditing the first observable filing](../data/filing-time.md)
 - [Rebuilding rolling indicators and pending risk state](../simulation/restart-state.md)
 - [Advancing historical universe records with monotone cursors](../simulation/universe-date-cursor.md)

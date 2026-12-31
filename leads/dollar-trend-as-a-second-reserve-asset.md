@@ -27,4 +27,4 @@ In the 2018–2024 crypto allocation, adding a dollar fallback raised Sharpe fro
 
 ## Sources
 
-- [Common Risk Factors in Currency Markets](https://ideas.repec.org/p/nbr/nberwo/14082.html)
+- [Common Risk Factors in Currency Markets](https://www.nber.org/papers/w14082)

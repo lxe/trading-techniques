@@ -23,3 +23,7 @@ Breadth scaling lowered portfolio Sharpe by 0.008–0.030. The inverted preferen
 ## Related techniques
 
 - [Testing direction with inverted and delayed signals](../techniques/design/inverted-controls.md)
+
+## Related leads
+
+- [Equal-weight equity breadth and defensive switching](equal-weight-equity-breadth-and-defensive-switching.md)

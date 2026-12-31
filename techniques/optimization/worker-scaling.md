@@ -22,6 +22,7 @@ Check the exact ID set and per-setting outputs, including failures and ties. Run
 
 ## Related techniques
 
+- [Sharing a future-price perturbation across validation workers](../optimization/paired-store-workers.md)
 - [Separating prepared replay speed from end-to-end latency](../optimization/prepared-replay.md)
 - [Isolating sibling imports between strategy variants](../simulation/strategy-import-isolation.md)
 - [Executing a complete candidate and cost matrix](../optimization/sweep-matrix.md)

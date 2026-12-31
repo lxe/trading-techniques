@@ -23,4 +23,4 @@ The diversification adjustment raised 2015–2026 Sharpe from 0.704 to 0.729. It
 ## Sources
 
 - Demystifying Time-Series Momentum Strategies: Volatility Estimators, Trading Rules and Pairwise Correlations · `src-6ba78a3a897c`
-- [Leverage Aversion and Risk Parity](https://ideas.repec.org/a/taf/ufajxx/v68y2012i1p47-59.html)
+- [Leverage Aversion and Risk Parity](https://doi.org/10.2469/faj.v68.n1.1)

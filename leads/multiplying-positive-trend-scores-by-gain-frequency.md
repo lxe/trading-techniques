@@ -30,4 +30,5 @@ Reproducibility 1/2 — The project’s 2015–2024 development runs report thes
 
 ## Related leads
 
+- [Combining trend rank and frequency of positive residuals](combining-trend-rank-and-frequency-of-positive-residuals.md)
 - [Frequency of positive market-adjusted days](frequency-of-positive-market-adjusted-days.md)

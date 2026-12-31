@@ -22,5 +22,6 @@ Timing small-cap and defensive-sector spreads with cross-sectional dispersion pr
 
 ## Related leads
 
+- [Cross-sectional dispersion after controlling for market volatility](cross-sectional-dispersion-after-controlling-for-market-volatility.md)
 - [Sector dispersion and style-pair reversal](sector-dispersion-and-style-pair-reversal.md)
 - [Volatility premium and sector defensiveness](volatility-premium-and-sector-defensiveness.md)

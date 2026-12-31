@@ -26,6 +26,7 @@ The six Treasury auction schedules delivered standalone Sharpe of −0.39 to −
 
 ## Related leads
 
+- [Intraday Treasury auction concession and rebound](intraday-treasury-auction-concession-and-rebound.md)
 - [Post-auction Treasury inventory relief](post-auction-treasury-inventory-relief.md)
 
 ## Sources

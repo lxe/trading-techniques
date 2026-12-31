@@ -31,4 +31,4 @@ Over 2015–2026 ranking deferred contracts by negative 252-day skewness scored 
 
 ## Sources
 
-- The Skewness of Commodity Futures Returns · `src-107ffe55b650`
+- [The Skewness of Commodity Futures Returns](https://openaccess.city.ac.uk/id/eprint/18653/)

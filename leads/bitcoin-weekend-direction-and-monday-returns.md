@@ -33,6 +33,11 @@ Reproducibility 1/2 — The 470-week screen separated unconditional Monday expos
 
 - [Separating a signal from passive exposure](../techniques/design/matched-controls.md)
 
+## Related leads
+
+- [Weekend Bitcoin returns as a Monday equity signal](weekend-bitcoin-returns-as-a-monday-equity-signal.md)
+- [Bitcoin returns inside and outside US fund trading hours](bitcoin-returns-inside-and-outside-us-fund-trading-hours.md)
+
 ## Sources
 
 - [A crypto-stock weekend effect: Predicting Monday stock returns using weekend cryptocurrency returns](https://doi.org/10.1016/j.frl.2025.108661)

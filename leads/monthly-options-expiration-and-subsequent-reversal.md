@@ -33,6 +33,12 @@ Buying expiration week produced a 2015–2024 Sharpe ratio of −0.020 against 0
 - [Measuring dependence on a single crisis](../techniques/validation/event-concentration.md)
 - [Paired block intervals for incremental performance](../techniques/validation/paired-bootstrap.md)
 
+## Related leads
+
+- [Technology rebound after options expiration](technology-rebound-after-options-expiration.md)
+- [Equity expiration-week unwind](equity-expiration-week-unwind.md)
+- [Switching to inverse equity exposure after expiration week](switching-to-inverse-equity-exposure-after-expiration-week.md)
+
 ## Sources
 
 - [Stock price clustering on option expiration dates](https://ideas.repec.org/a/eee/jfinec/v78y2005i1p49-87.html)

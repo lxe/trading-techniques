@@ -28,6 +28,6 @@ The three macro trades combined earned −0.142 Sharpe over 2015–2026 against 
 
 ## Sources
 
-- [Carry](https://ideas.repec.org/a/eee/jfinec/v127y2018i2p197-225.html)
+- [Carry](https://doi.org/10.1016/j.jfineco.2017.11.002)
 - The Best Strategies for Inflationary Times · `src-d3e7696364e3`
 - [Facts and Fantasies about Commodity Futures](https://ideas.repec.org/p/nbr/nberwo/10595.html)

@@ -20,10 +20,12 @@ Run A, B and A again in the same worker. Compare the three decision traces and m
 
 ## Project evidence
 
+- [A single helper edit in a multi-module strategy](../../cases/study-incremental-module-cache.md)
 - [Isolating sibling imports between strategy variants](../../cases/study-strategy-import-isolation.md)
 
 ## Related techniques
 
+- [Reusing unchanged compiled modules across strategy variants](../performance/incremental-module-cache.md)
 - [Matching the effective strategy configuration](../design/resolved-baselines.md)
 - [Checking accelerated simulation against a reference](../simulation/differential-replay.md)
 - [Generating reversible source variants for backtest sweeps](../simulation/variant-isolation.md)

@@ -29,4 +29,4 @@ In the 2015–2024 screen, dividing the rank score by downside risk produced 2.2
 ## Sources
 
 - [Maxing out: Stocks as lotteries and the cross-section of expected returns](https://ideas.repec.org/a/eee/jfinec/v99y2011i2p427-446.html)
-- [Downside Risk](https://ideas.repec.org/p/nbr/nberwo/11824.html)
+- [Downside Risk](https://www.nber.org/papers/w11824)

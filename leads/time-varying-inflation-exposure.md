@@ -30,5 +30,4 @@ The estimated inflation regime changed too slowly around transitions. Over twelv
 
 ## Sources
 
-- [Time-varying inflation risk and stock returns](https://ideas.repec.org/a/eee/jfinec/v136y2020i2p444-470.html)
 - [Time-varying inflation risk and stock returns](https://doi.org/10.1016/j.jfineco.2019.09.012)

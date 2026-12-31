@@ -22,4 +22,5 @@ Performance varied by instrument. SPY scored −0.49 Sharpe in 2025–2026 while
 
 ## Sources
 
-- [0DTEs: Trading, Gamma Risk and Volatility Propagation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4881008)
+- [The Market for 0DTE: The Role of Liquidity Providers in Volatility Attenuation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4881008)
+- [0DTEs: Trading, Gamma Risk and Volatility Propagation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4692190)

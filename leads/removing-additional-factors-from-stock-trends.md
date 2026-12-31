@@ -26,5 +26,10 @@ Removing technology exposure reduced cross-strategy correlation from 0.428 to 0.
 
 ## Related leads
 
+- [Removing size and value exposure before ranking stock trends](removing-size-and-value-exposure-before-ranking-stock-trends.md)
 - [Stock trends after removing equity and rate exposure](stock-trends-after-removing-equity-and-rate-exposure.md)
 - [Separating sector effects from stock momentum](separating-sector-effects-from-stock-momentum.md)
+
+## Sources
+
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)

@@ -26,5 +26,6 @@ Using stock–bond correlation to rotate defensive assets produced long–short 
 
 ## Related leads
 
+- [Stock and bond correlation as a filter on rebalancing trades](stock-and-bond-correlation-as-a-filter-on-rebalancing-trades.md)
 - [Defensive assets under changing rate correlations](defensive-assets-under-changing-rate-correlations.md)
 - [Requiring negative correlation for defensive bonds](requiring-negative-correlation-for-defensive-bonds.md)

@@ -30,4 +30,4 @@ All four versions weakened 2015–2024 portfolio Sharpe relative to the original
 ## Sources
 
 - [Hedging demand and market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v142y2021i1p377-403.html)
-- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://ideas.repec.org/a/oup/revfin/v20y2016i6p2379-2409..html)
+- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://doi.org/10.1093/rof/rfv061)

@@ -27,5 +27,5 @@ The 2015–2024 portfolio scored 2.19 Sharpe before adding a leadership rule. Ad
 
 ## Sources
 
-- [Volatility Managed Portfolios](https://ideas.repec.org/p/nbr/nberwo/22208.html)
-- [Do Industries Explain Momentum?](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html)
+- [Volatility-Managed Portfolios](https://www.nber.org/papers/w22208)
+- [Do Industries Explain Momentum?](https://doi.org/10.1111/0022-1082.00146)

@@ -20,10 +20,15 @@ The available short-sale feed began in August 2018 and missed 2015–2017. Its d
 
 2 + 2 + 1 + 1 — A 2018 start date and changing publication schedule invalidate a uniform short-volume history extending back to 2015.
 
+## Related leads
+
+- [Off-exchange short volume restricted to rising stock days](off-exchange-short-volume-restricted-to-rising-stock-days.md)
+- [Short-exempt trading activity across reporting eras](short-exempt-trading-activity-across-reporting-eras.md)
+- [Off-exchange volume share with split-consistent denominators](off-exchange-volume-share-with-split-consistent-denominators.md)
+
 ## Sources
 
 - [QuantConnect FINRA Regulation SHO dataset](https://www.quantconnect.com/docs/v2/writing-algorithms/datasets/financial-industry-regulatory-authority/regulation-sho)
 - [FINRA information notice on short sale volume data, May 10, 2019](https://www.finra.org/rules-guidance/notices/information-notice-051019)
-- [Shorting Flows, Public Disclosure, and Market Efficiency](https://ideas.repec.org/a/eee/jfinec/v135y2020i1p191-212.html)
 - [Shorting Flows, Public Disclosure, and Market Efficiency](https://doi.org/10.1016/j.jfineco.2019.05.018)
 - [FINRA short sale volume data catalog](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data)

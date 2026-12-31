@@ -29,6 +29,10 @@ Over 79 policy meetings, the 14:01 to 13:55 window averaged 22.4 bp per event. I
 - [Testing a new strategy in a shared account](../techniques/portfolio/marginal-contribution.md)
 - [Defining event windows in exchange sessions](../techniques/signals/session-calendar.md)
 
+## Related leads
+
+- [Equity returns immediately before scheduled policy decisions](equity-returns-immediately-before-scheduled-policy-decisions.md)
+
 ## Sources
 
 - [The Pre-FOMC Announcement Drift](https://www.newyorkfed.org/research/staff_reports/sr512.html)

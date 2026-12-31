@@ -23,4 +23,4 @@ The 0.70 hedge ratio produced −0.545 Sharpe and a 15% drawdown over 2015–202
 ## Sources
 
 - [Explaining the negative returns to volatility claims: An equilibrium approach](https://ideas.repec.org/a/eee/jfinec/v125y2017i1p72-98.html)
-- The VIX Futures Basis: Evidence and Trading Strategies · `src-ded606f2e56d`
+- [The VIX Futures Basis: Evidence and Trading Strategies](https://doi.org/10.3905/jod.2014.21.3.054)

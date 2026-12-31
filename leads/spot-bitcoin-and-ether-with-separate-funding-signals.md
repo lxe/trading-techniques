@@ -18,4 +18,7 @@ Compare the same pair without funding adjustments and with one extra day of dela
 
 ## Related leads
 
+- [Bitcoin trend exposure adjusted for perpetual funding](bitcoin-trend-exposure-adjusted-for-perpetual-funding.md)
+- [Tactical spot exposure after funding resets](tactical-spot-exposure-after-funding-resets.md)
+- [Crypto crowding from perpetual funding rates](crypto-crowding-from-perpetual-funding-rates.md)
 - [Perpetual funding as a spot crowding indicator](perpetual-funding-as-a-spot-crowding-indicator.md)

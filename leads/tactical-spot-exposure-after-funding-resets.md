@@ -20,7 +20,13 @@ The five-day Bitcoin and ether trade was active 4.7% of the time in 2021–2024 
 
 2 + 2 + 1 + 1 — Matched occupancy, doubled costs and removing the best days reveal how concentrated the funding-reset gains were.
 
+## Related leads
+
+- [Perpetual funding as a spot crowding indicator](perpetual-funding-as-a-spot-crowding-indicator.md)
+- [Bitcoin trend exposure adjusted for perpetual funding](bitcoin-trend-exposure-adjusted-for-perpetual-funding.md)
+- [Spot Bitcoin and ether with separate funding signals](spot-bitcoin-and-ether-with-separate-funding-signals.md)
+
 ## Sources
 
 - [Perpetual Futures Pricing](https://arxiv.org/abs/2310.11771)
-- [Fundamentals of Perpetual Futures](https://ideas.repec.org/p/arx/papers/2212.06888.html)
+- [Fundamentals of Perpetual Futures](https://arxiv.org/abs/2212.06888)

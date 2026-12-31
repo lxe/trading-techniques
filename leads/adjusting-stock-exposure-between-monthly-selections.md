@@ -22,5 +22,6 @@ Two-way midmonth changes raised turnover from 7.7 to 10.2–11.0 times capital a
 
 ## Related leads
 
+- [Weekly volatility limits on monthly stock positions](weekly-volatility-limits-on-monthly-stock-positions.md)
 - [Midmonth risk adjustments for monthly stock holdings](midmonth-risk-adjustments-for-monthly-stock-holdings.md)
 - [Cutting stock exposure between scheduled rebalances](cutting-stock-exposure-between-scheduled-rebalances.md)

@@ -30,5 +30,4 @@ Shorting medium-term volatility after shocks scored 0.35 Sharpe over 2015–2024
 
 ## Sources
 
-- [Volatility Expectations and Returns](https://ideas.repec.org/p/nbr/nberwo/28102.html)
 - [Volatility Expectations and Returns](https://www.nber.org/papers/w28102)

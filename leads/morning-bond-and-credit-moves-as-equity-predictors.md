@@ -30,6 +30,5 @@ Across 205 trades in seven years the fund implementation produced 0.112 excess-r
 
 ## Sources
 
-- [Common shocks in stocks and bonds](https://ideas.repec.org/p/nbr/nberwo/28184.html)
-- [Common shocks in stocks and bonds](https://ideas.repec.org/a/eee/jfinec/v142y2021i2p880-904.html)
 - [Common shocks in stocks and bonds](https://www.nber.org/papers/w28184)
+- [Common shocks in stocks and bonds](https://ideas.repec.org/a/eee/jfinec/v142y2021i2p880-904.html)

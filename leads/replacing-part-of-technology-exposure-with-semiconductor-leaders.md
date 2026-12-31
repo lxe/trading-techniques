@@ -22,4 +22,5 @@ The semiconductor filter left 2015–2024 annualized growth at 23.68%, unchanged
 
 ## Related leads
 
+- [Replacing technology exposure with monthly sector leaders](replacing-technology-exposure-with-monthly-sector-leaders.md)
 - [Technology leadership in persistent uptrends](technology-leadership-in-persistent-uptrends.md)

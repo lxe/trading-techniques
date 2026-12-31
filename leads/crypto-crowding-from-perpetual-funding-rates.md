@@ -26,6 +26,9 @@ All seven funding-based filters lowered crypto Sharpe from 0.837 to 0.754–0.79
 
 ## Related leads
 
+- [Crypto momentum after perpetual funding](crypto-momentum-after-perpetual-funding.md)
+- [Perpetual funding as a spot crowding indicator](perpetual-funding-as-a-spot-crowding-indicator.md)
+- [Bitcoin trend exposure adjusted for perpetual funding](bitcoin-trend-exposure-adjusted-for-perpetual-funding.md)
 - [Spot Bitcoin and ether with separate funding signals](spot-bitcoin-and-ether-with-separate-funding-signals.md)
 
 ## Sources

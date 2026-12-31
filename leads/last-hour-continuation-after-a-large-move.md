@@ -22,5 +22,5 @@ Over 1,679 sessions from May 2018 through December 2024 the combined semiconduct
 
 ## Sources
 
-- The Dynamics of Leveraged and Inverse Exchange-Traded Funds · `src-8743ecdaf749`
-- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://ideas.repec.org/a/oup/revfin/v20y2016i6p2379-2409..html)
+- [The Dynamics of Leveraged and Inverse Exchange-Traded Funds](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1539120)
+- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://doi.org/10.1093/rof/rfv061)

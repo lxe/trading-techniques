@@ -22,4 +22,6 @@ The 0.15 stop buffer recovered part of the unbuffered loss, raising 2015–2024 
 
 ## Related leads
 
+- [Unbuffered volume-weighted price exits for breakouts](unbuffered-volume-weighted-price-exits-for-breakouts.md)
+- [Wider tolerance for reversals around volume-weighted price](wider-tolerance-for-reversals-around-volume-weighted-price.md)
 - [Removing the opening-range veto and simplifying exits](removing-the-opening-range-veto-and-simplifying-exits.md)

@@ -20,6 +20,10 @@ The three-contract reversal returned −0.380 Sharpe over 2020–2024 and −0.2
 
 1 + 2 + 1 + 1 — The reversal changed sign across periods, yet a two-minute delay and zero slippage both left the full sample negative.
 
+## Related leads
+
+- [Closing pressure in equity futures](closing-pressure-in-equity-futures.md)
+
 ## Sources
 
 - [Hedging demand and market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v142y2021i1p377-403.html)

@@ -20,6 +20,10 @@ The eleven-year directional calendar spread produced −0.225 Sharpe at baseline
 
 2 + 2 + 2 + 1 — Charging both spread legs revealed annual roll drag near one percentage point against 3.6% volatility, even with limited directional exposure.
 
+## Related leads
+
+- [Trading commodity curve momentum as calendar spreads](trading-commodity-curve-momentum-as-calendar-spreads.md)
+
 ## Sources
 
 - [An Anatomy of Commodity Futures Risk Premia](https://ideas.repec.org/a/bla/jfinan/v69y2014i1p453-482.html)

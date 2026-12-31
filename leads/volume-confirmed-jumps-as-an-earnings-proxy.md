@@ -23,5 +23,5 @@ The 42-session jump trade earned 0.782 Sharpe in 2015–2024 versus 0.916 for eq
 ## Sources
 
 - [Momentum Strategies](https://ideas.repec.org/a/bla/jfinan/v51y1996i5p1681-1713.html)
-- Post-Earnings-Announcement Drift: Delayed Price Response or Risk Premium? · `src-69d5795ae1d2`
+- [Post-Earnings-Announcement Drift: Delayed Price Response or Risk Premium?](https://doi.org/10.2307/2491062)
 - [Momentum Strategies](https://ideas.repec.org/p/nbr/nberwo/5375.html)

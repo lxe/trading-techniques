@@ -33,4 +33,5 @@ Reproducibility 1/2 — The project’s 2015–2024 development runs report thes
 
 ## Related leads
 
+- [Multiplying positive trend scores by gain frequency](multiplying-positive-trend-scores-by-gain-frequency.md)
 - [Frequency of positive market-adjusted days](frequency-of-positive-market-adjusted-days.md)

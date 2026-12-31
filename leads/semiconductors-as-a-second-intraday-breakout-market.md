@@ -20,6 +20,10 @@ The 2020–2024 one-minute study reported 0.37 Sharpe for semiconductor breakout
 
 1 + 2 + 1 + 1 — The split adjustment and delayed entry make a useful second-market screen, but the later fallback used different entries.
 
+## Related leads
+
+- [Two gap-aligned breakout markets sharing capital](two-gap-aligned-breakout-markets-sharing-capital.md)
+
 ## Sources
 
-- [Market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v129y2018i2p394-414.html)
+- [Market intraday momentum](https://www.sciencedirect.com/science/article/pii/S0304405X18301351)

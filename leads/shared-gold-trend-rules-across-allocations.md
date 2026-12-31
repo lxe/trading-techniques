@@ -22,6 +22,7 @@ Requiring gold above both averages increased defensive drawdown from 14.3% to 20
 
 ## Related leads
 
+- [Simplifying defensive allocation rules](simplifying-defensive-allocation-rules.md)
 - [Requiring two gold trend signals](requiring-two-gold-trend-signals.md)
 - [Two moving averages for defensive gold](two-moving-averages-for-defensive-gold.md)
 - [Applying a common gold cap to a separate fixed allocation](applying-a-common-gold-cap-to-a-separate-fixed-allocation.md)

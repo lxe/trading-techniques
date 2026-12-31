@@ -22,4 +22,6 @@ At ordinary costs the 0.30 and 0.15 stop buffers both returned 2.649 portfolio S
 
 ## Related leads
 
+- [Unbuffered volume-weighted price exits for breakouts](unbuffered-volume-weighted-price-exits-for-breakouts.md)
+- [Small buffers around volume-weighted breakout exits](small-buffers-around-volume-weighted-breakout-exits.md)
 - [Removing the opening-range veto and simplifying exits](removing-the-opening-range-veto-and-simplifying-exits.md)

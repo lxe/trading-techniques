@@ -22,6 +22,7 @@ Predicting the event from a 52-week offset produced Sharpe ratios from −0.015 
 
 ## Related leads
 
+- [Momentum across four earnings announcement windows](momentum-across-four-earnings-announcement-windows.md)
 - [Hedged price drift before earnings](hedged-price-drift-before-earnings.md)
 - [Earnings price reaction versus reported surprise](earnings-price-reaction-versus-reported-surprise.md)
 

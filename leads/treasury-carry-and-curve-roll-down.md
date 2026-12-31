@@ -23,5 +23,5 @@ Over 2005–2026 at two basis points per side, the futures versions scored −0.
 ## Sources
 
 - [Carry](https://www.nber.org/papers/w19325)
-- [Carry](https://ideas.repec.org/a/eee/jfinec/v127y2018i2p197-225.html)
+- [Carry](https://doi.org/10.1016/j.jfineco.2017.11.002)
 - Yield Curve Premia · `src-c1be03ff0c79`

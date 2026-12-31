@@ -26,4 +26,4 @@ Using powers of 2 and 1.5 reduced 2015–24 macro Sharpe from 1.337 to 1.309 and
 
 ## Sources
 
-- [Volatility Managed Portfolios](https://ideas.repec.org/p/nbr/nberwo/22208.html)
+- [Volatility-Managed Portfolios](https://www.nber.org/papers/w22208)

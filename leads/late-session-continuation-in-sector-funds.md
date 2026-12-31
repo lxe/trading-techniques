@@ -23,4 +23,4 @@ All 24 QQQ and SMH combinations had negative Sharpe over 2020–2026. Changing t
 ## Sources
 
 - [Hedging demand and market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v142y2021i1p377-403.html)
-- [Market intraday momentum](https://ideas.repec.org/a/eee/jfinec/v129y2018i2p394-414.html)
+- [Market intraday momentum](https://www.sciencedirect.com/science/article/pii/S0304405X18301351)

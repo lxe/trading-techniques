@@ -18,5 +18,5 @@ Run carry and momentum separately, then test only one pair and check remaining d
 
 ## Sources
 
-- [Common Risk Factors in Currency Markets](https://ideas.repec.org/p/nbr/nberwo/14082.html)
+- [Common Risk Factors in Currency Markets](https://www.nber.org/papers/w14082)
 - Currency Momentum Strategies · `src-9fadf9c1fd58`

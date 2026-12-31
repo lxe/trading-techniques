@@ -22,5 +22,5 @@ Exiting Nasdaq breakouts at 15:55 Eastern instead of 15:50 raised standalone Sha
 
 ## Sources
 
-- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://ideas.repec.org/a/oup/revfin/v20y2016i6p2379-2409..html)
+- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://doi.org/10.1093/rof/rfv061)
 - [Who trades at the close? Implications for price discovery and liquidity](https://ideas.repec.org/a/eee/finmar/v66y2023ics1386418123000502.html)

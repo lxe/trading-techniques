@@ -25,3 +25,7 @@ When two workers discover the same paper through different channels, join the [r
 Inventory [parent and child rollouts](../techniques/swarm/rollout-coverage.md), then [collapse repeated board reads](../techniques/swarm/board-deduplication.md). Join each proposal to its implementation, result and latest review. If a brief says the test passed but the result contains no eligible trades, preserve the brief as an assertion and mark the test inconclusive.
 
 Use the [failure classification](../techniques/swarm/failure-routing.md) to route follow-ups. Reopen a failed study only when a named input, implementation, control or evaluation population has changed. Preserve prior trials in the [selection count](../techniques/validation/trial-counts.md).
+
+## Finding delays
+
+[Measure elapsed time across overlapping jobs](../techniques/swarm/elapsed-work.md) before adding workers. If repeated validation dominates, [share a perturbed market history](../techniques/optimization/paired-store-workers.md) and check that each worker has independent account state.

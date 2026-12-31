@@ -30,5 +30,5 @@ In 2015–2024 the two-sided Treasury fund signal scored −0.637 Sharpe at base
 
 ## Sources
 
-- [Expected Returns in Treasury Bonds](https://ideas.repec.org/a/oup/rfinst/v28y2015i10p2859-2901..html)
+- [Expected Returns in Treasury Bonds](https://ideas.repec.org/a/oup/rfinst/v28y2015i10p2859-2901.html)
 - [Bond Risk Premia](https://ideas.repec.org/a/aea/aecrev/v95y2005i1p138-160.html)

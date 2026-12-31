@@ -19,6 +19,7 @@ Make the exit fill only halfway in a replay. A component that started at 50% sti
 
 ## Related techniques
 
+- [Checking whether an idle strategy changes another strategy’s buying power](../portfolio/idle-headroom.md)
 - [Inverse volatility weights with a position ceiling](../portfolio/capped-weights.md)
 - [Testing a new strategy in a shared account](../portfolio/marginal-contribution.md)
 - [Applying a trend filter to hierarchical risk allocations](../portfolio/cluster-risk-allocation.md)

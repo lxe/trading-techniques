@@ -18,6 +18,7 @@ Compare normalized values, preserving priority order in symbol lists. Reject any
 
 ## Project evidence
 
+- [A bond allocation was reversed while a hedge correction survived](../../cases/study-component-rollback.md)
 - [Mismatched daily strategy defaults](../../cases/control.md)
 - [Discrete contract capacity](../../cases/scale.md)
 

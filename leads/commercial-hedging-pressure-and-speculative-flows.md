@@ -28,10 +28,13 @@ The biweekly futures-positioning signal produced −0.21 excess Sharpe across fi
 
 - [Hedging pressure and changes in speculative positioning](../techniques/signals/trader-positioning-pressure.md)
 
+## Related leads
+
+- [Commercial hedging pressure and producer flow](commercial-hedging-pressure-and-producer-flow.md)
+
 ## Sources
 
 - [A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets](https://doi.org/10.1111/jofi.12845)
 - [CFTC disaggregated commodity positioning reports](https://publicreporting.cftc.gov/resource/72hh-3qpy.json)
 - [CFTC Traders in Financial Futures positioning reports](https://publicreporting.cftc.gov/resource/gpe5-46if.json)
-- [A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets](https://ideas.repec.org/a/bla/jfinan/v75y2020i1p377-417.html)
 - [CFTC historical Commitments of Traders data files](https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalCompressed/index.htm)

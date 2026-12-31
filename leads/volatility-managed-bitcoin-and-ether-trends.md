@@ -22,4 +22,4 @@ The 2018–2026 business-day replay reported a Sharpe ratio of 1.113 at ten basi
 
 ## Sources
 
-- [Risks and Returns of Cryptocurrency](https://ideas.repec.org/p/nbr/nberwo/24877.html)
+- [Risks and Returns of Cryptocurrency](https://www.nber.org/papers/w24877)

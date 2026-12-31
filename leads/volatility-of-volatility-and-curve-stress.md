@@ -22,5 +22,5 @@ The long-only defensive proxy was active 18.7% of the time and scored 0.326 Shar
 
 ## Sources
 
-- [Risk Premia and the VIX Term Structure](https://ideas.repec.org/a/cup/jfinqa/v52y2017i06p2461-2490_00.html)
-- [Volatility-of-Volatility Risk](https://ideas.repec.org/a/cup/jfinqa/v54y2019i6p2423-2452_5.html)
+- [Risk Premia and the VIX Term Structure](https://doi.org/10.1017/S0022109017000825)
+- [Volatility-of-Volatility Risk](https://doi.org/10.1017/S0022109018001436)

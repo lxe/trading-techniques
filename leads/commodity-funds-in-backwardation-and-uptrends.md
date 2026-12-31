@@ -18,4 +18,5 @@ Compare carry alone and trend alone, using fund returns for performance and futu
 
 ## Related leads
 
+- [Commodity fund carry from observable futures curves](commodity-fund-carry-from-observable-futures-curves.md)
 - [Commodity carry combined with deferred-contract momentum](commodity-carry-combined-with-deferred-contract-momentum.md)

@@ -27,6 +27,7 @@ Reproducibility 2/2 — Run `python3 examples/execution/benchmark.py demo` and i
 
 ## Related techniques
 
+- [Preventing a monthly rebalance from trading quarterly positions](../execution/schedule-ownership.md)
 - [Reconciling quantities and total exposure](../execution/aggregate-reconciliation.md)
 - [Preventing duplicate orders during delayed callbacks](../execution/partial-fills.md)
 - [Reusing instrument objects in high-frequency lookups](../simulation/symbol-interning.md)

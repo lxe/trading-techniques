@@ -27,6 +27,7 @@ SPY regular-session returns averaged −4.3 bp on policy dates, +4.2 bp on infla
 
 ## Related leads
 
+- [Intraday breakouts after scheduled macroeconomic releases](intraday-breakouts-after-scheduled-macroeconomic-releases.md)
 - [Scheduled macro announcement risk premium](scheduled-macro-announcement-risk-premium.md)
 - [Equity drift before a Federal Reserve decision](equity-drift-before-a-federal-reserve-decision.md)
 

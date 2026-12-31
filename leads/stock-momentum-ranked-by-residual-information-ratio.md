@@ -40,4 +40,4 @@ Reproducibility 1/2 — The project’s 2015–2024 development runs report thes
 
 ## Sources
 
-- [Residual momentum](https://ideas.repec.org/a/eee/empfin/v18y2011i3p506-521.html)
+- [Residual Momentum](https://pure.eur.nl/en/publications/residual-momentum/)

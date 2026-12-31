@@ -22,4 +22,6 @@ Removing the veto and using an unbuffered volume-weighted stop produced 2.597 po
 
 ## Related leads
 
+- [Small buffers around volume-weighted breakout exits](small-buffers-around-volume-weighted-breakout-exits.md)
+- [Wider tolerance for reversals around volume-weighted price](wider-tolerance-for-reversals-around-volume-weighted-price.md)
 - [Removing the opening-range veto and simplifying exits](removing-the-opening-range-veto-and-simplifying-exits.md)

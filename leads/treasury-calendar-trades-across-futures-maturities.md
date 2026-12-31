@@ -27,6 +27,7 @@ The three-maturity futures screen reported a 2005–2026 Sharpe ratio of 1.032 a
 
 ## Related leads
 
+- [Adding corporate credit to Treasury calendar trades](adding-corporate-credit-to-treasury-calendar-trades.md)
 - [Two-sided Treasury calendar flow](two-sided-treasury-calendar-flow.md)
 - [Spreading a Treasury timing rule across maturities](spreading-a-treasury-timing-rule-across-maturities.md)
 

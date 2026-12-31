@@ -28,4 +28,4 @@ Both three-asset filters scored 1.26 Sharpe in the 2010–2024 allocation study.
 
 ## Sources
 
-- [Flights to Safety](https://ideas.repec.org/a/oup/rfinst/v33y2020i2p689-746..html)
+- [Flights to Safety](https://doi.org/10.1093/rfs/hhz055)

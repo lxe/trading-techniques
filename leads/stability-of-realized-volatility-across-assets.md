@@ -30,5 +30,4 @@ The 12-year low-versus-high volatility-instability trade returned negative Sharp
 
 ## Sources
 
-- [Unknown Unknowns: Uncertainty About Risk and Stock Returns](https://ideas.repec.org/a/cup/jfinqa/v53y2018i04p1615-1651_00.html)
 - [Unknown Unknowns: Uncertainty About Risk and Stock Returns](https://doi.org/10.1017/S0022109018000480)

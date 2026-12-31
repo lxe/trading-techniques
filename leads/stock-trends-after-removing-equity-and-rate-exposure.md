@@ -22,4 +22,7 @@ Removing both market and Treasury exposure before ranking stocks produced 1.109 
 
 ## Related leads
 
+- [Monthly selection by market-adjusted stock trends](monthly-selection-by-market-adjusted-stock-trends.md)
+- [Removing additional factors from stock trends](removing-additional-factors-from-stock-trends.md)
+- [Removing size and value exposure before ranking stock trends](removing-size-and-value-exposure-before-ranking-stock-trends.md)
 - [Intraday stock accumulation versus broad market effects](intraday-stock-accumulation-versus-broad-market-effects.md)

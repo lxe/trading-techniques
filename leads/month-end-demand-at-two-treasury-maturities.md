@@ -22,4 +22,6 @@ The two Treasury funds scored 0.99 Sharpe with a 7.32% drawdown in 2010–2024. 
 
 ## Related leads
 
+- [Month-end Treasury and long-only corporate bond demand](month-end-treasury-and-long-only-corporate-bond-demand.md)
+- [Intermediate Treasuries and corporate bonds around month-end](intermediate-treasuries-and-corporate-bonds-around-month-end.md)
 - [Month-end duration demand across bond funds](month-end-duration-demand-across-bond-funds.md)

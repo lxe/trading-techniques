@@ -22,4 +22,7 @@ The summary gives 0.882 Sharpe versus 0.820 for the unfiltered Bitcoin strategy 
 
 ## Related leads
 
+- [Spot Bitcoin and ether with separate funding signals](spot-bitcoin-and-ether-with-separate-funding-signals.md)
+- [Tactical spot exposure after funding resets](tactical-spot-exposure-after-funding-resets.md)
+- [Crypto crowding from perpetual funding rates](crypto-crowding-from-perpetual-funding-rates.md)
 - [Perpetual funding as a spot crowding indicator](perpetual-funding-as-a-spot-crowding-indicator.md)

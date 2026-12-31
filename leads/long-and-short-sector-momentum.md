@@ -27,4 +27,4 @@ The sector spread produced Sharpe of −0.21 to 0.24 over 2015–24. At a 25% al
 
 ## Sources
 
-- [Do Industries Explain Momentum?](https://ideas.repec.org/a/bla/jfinan/v54y1999i4p1249-1290.html)
+- [Do Industries Explain Momentum?](https://doi.org/10.1111/0022-1082.00146)

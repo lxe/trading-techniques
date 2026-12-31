@@ -30,6 +30,10 @@ Semiconductor breakouts scored 0.82 Sharpe from May 2018 through 2024. In a late
 - [Breakout bands by time of day](../techniques/signals/checkpoint-breakout.md)
 - [Removing assets and shifting rebalance days](../techniques/validation/universe-ablations.md)
 
+## Related leads
+
+- [Semiconductors as a second intraday breakout market](semiconductors-as-a-second-intraday-breakout-market.md)
+
 ## Sources
 
-- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://ideas.repec.org/a/oup/revfin/v20y2016i6p2379-2409..html)
+- [Intraday Share Price Volatility and Leveraged ETF Rebalancing](https://doi.org/10.1093/rof/rfv061)

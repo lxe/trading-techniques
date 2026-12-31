@@ -20,6 +20,11 @@ Over 2015–2026 annual growth fell from 3.00% for the quarterly control to 0.95
 
 1 + 1 + 1 + 1 — The combined quality revision doubled drawdown, leaving the separate effect of earnings acceleration unclear.
 
+## Related leads
+
+- [Operating assets and external financing in quality ranks](operating-assets-and-external-financing-in-quality-ranks.md)
+- [Cash-flow valuation combined with quality](cash-flow-valuation-combined-with-quality.md)
+
 ## Sources
 
 - [Fundamentally, Momentum is Fundamental Momentum](https://www.nber.org/papers/w20984)

@@ -22,4 +22,4 @@ In 2015–2024 volatility scaling lifted the long–short sector score from 0.02
 
 ## Sources
 
-- [Momentum has its moments](https://ideas.repec.org/a/eee/jfinec/v116y2015i1p111-120.html)
+- [Momentum Has Its Moments](https://ciencia.ucp.pt/en/publications/momentum-has-its-moments/)

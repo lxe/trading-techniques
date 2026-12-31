@@ -22,4 +22,4 @@ The event-driven Bitcoin and gold test reported 1.426 Sharpe and a 30.48% maximu
 
 ## Sources
 
-- [Risks and Returns of Cryptocurrency](https://ideas.repec.org/p/nbr/nberwo/24877.html)
+- [Risks and Returns of Cryptocurrency](https://www.nber.org/papers/w24877)

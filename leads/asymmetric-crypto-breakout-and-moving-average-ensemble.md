@@ -22,5 +22,5 @@ In a 2016–2024 Bitcoin screen the blended trend rule raised Sharpe from 1.73 t
 
 ## Sources
 
-- [Risks and Returns of Cryptocurrency](https://ideas.repec.org/p/nbr/nberwo/24877.html)
+- [Risks and Returns of Cryptocurrency](https://www.nber.org/papers/w24877)
 - [Time Series Momentum](https://ideas.repec.org/a/eee/jfinec/v104y2012i2p228-250.html)

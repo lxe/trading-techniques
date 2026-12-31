@@ -80,6 +80,27 @@ class Library(unittest.TestCase):
                     f"Add relevant context for {key}",
                 )
 
+    def test_source_index(self):
+        refs = self.data["sources"]
+        urls, redirects = set(), set()
+        for key, row in refs.items():
+            for url in [row["url"], *row["alternate_urls"]]:
+                if url:
+                    address = build.key(url)
+                    self.assertNotIn(address, urls)
+                    urls.add(address)
+            for alias in row["aliases"]:
+                self.assertNotIn(alias, redirects)
+                self.assertNotIn(alias, refs)
+                redirects.add(alias)
+            for other in row["editions"]:
+                self.assertNotEqual(other, key)
+                self.assertIn(key, refs[other]["editions"])
+            for tech in row["techniques"]:
+                self.assertIn(key, self.data["pages"][tech]["sources"])
+            for lead in row["leads"]:
+                self.assertIn(key, self.data["leads"][lead]["sources"])
+
     def test_reproducibility(self):
         for group in ("pages", "leads"):
             for k, page in self.data[group].items():
@@ -149,7 +170,15 @@ class Library(unittest.TestCase):
                 self.assertEqual(values, sorted(values))
 
     def test_links(self):
+        self.assertEqual(
+            build.key("https://example.org/a%20b.pdf"), "example.org/a%20b.pdf"
+        )
         for url in (
+            "https://example.org/a b.pdf",
+            "https://exam%20ple.org/a",
+            "https://example.org/a%00b",
+            "https://example.org/a%0ab",
+            "https://example.org/a%09b",
             "https://example.org/?token=private",
             "https://user:@example.org/",
             "https://localhost/",

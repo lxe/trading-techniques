@@ -22,4 +22,4 @@ The 1.6× Nasdaq implementation compounded at 12.84% annually with 0.649 Sharpe 
 
 ## Sources
 
-- [Volatility Managed Portfolios](https://ideas.repec.org/p/nbr/nberwo/22208.html)
+- [Volatility-Managed Portfolios](https://www.nber.org/papers/w22208)
