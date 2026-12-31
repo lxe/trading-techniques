@@ -2,6 +2,14 @@
 
 A practitioner discussion is useful when it exposes a way the simulator could be wrong. Extract each criticism as a test with an input, expected behavior and observation that would disprove the explanation. Keep reported outcomes separate from tests actually run on your implementation.
 
+## Record what the collector actually read
+
+Save one row per search result with the query, retrieval time and thread ID. Keep a separate record of each post or comment you retrieved. A listing can advertise hundreds of comments even when the collector saved only the first page.
+
+Join listings to the saved posts by thread ID. Include threads opened directly from another discussion. When a second search finds the same thread, keep both discovery paths and count the discussion once. Deduplicate replies by comment ID when available. If the export contains only text, compare normalized strings within each thread and label the result as a text count. Two people can write the same reply, and a clipped excerpt can look like a different comment.
+
+Reconcile the saved discussions against the published sources before filtering by keywords. A thread about two strategies trading against each other can be relevant to order routing even if its title contains none of the words in a backtesting keyword list.
+
 ## Follow the replies that change the claim
 
 Collect the initial post, corrections and author follow-ups together. Search inside long threads for concrete phrases such as “unmatched,” “after costs,” “one bar later,” “holiday” and “open positions.” Record which replies proposed a change and which reported a rerun. Preserve the denominator, clock, instrument and sizing convention when stated. Record missing details explicitly.
@@ -35,6 +43,7 @@ Fix one suspected cause at a time and rerun the affected fixtures plus ordinary 
 
 ## Related techniques
 
+- [Checking for conflicting orders while cancellation is pending](../execution/pending-exposure.md)
 - [Counting independent studies across papers, repositories and forum threads](../corroboration/citation-families.md)
 - [Separating signal sampling times from execution latency](../validation/decision-clock-shifts.md)
 - [Checking accelerated simulation against a reference](../simulation/differential-replay.md)
