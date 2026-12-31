@@ -28,3 +28,7 @@ In 21 specifications over 2008–2024 the investment-grade proxy reduced develop
 
 - [Buying newly downgraded bonds after a credit shock](buying-newly-downgraded-bonds-after-a-credit-shock.md)
 - [High-yield spread shocks and defensive flows](high-yield-spread-shocks-and-defensive-flows.md)
+
+## Sources
+
+- [FRED ICE BofA US High Yield Index option-adjusted spread](https://fred.stlouisfed.org/series/BAMLH0A0HYM2)

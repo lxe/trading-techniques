@@ -10,7 +10,9 @@ For S&P 500 additions require a 20-session excess gain of at least 5%. Short 3% 
 
 ## Comparison
 
-Freeze the entry clock, threshold and holding period. Compare with the reversed trade, then check the reserved years before considering other indices. Nasdaq and Russell additions were proposed separately.
+Freeze the entry clock, threshold and holding period. Compare with the reversed trade, then check the reserved years before considering other indices.
+
+A separate extension would short December Nasdaq-100 additions and May or November MSCI USA additions at the next open when the prior twenty-session excess return is nonnegative. Keep the SPY hedge and thirty-session holding period. Russell additions were also suggested without a detailed schedule. Results for the 5% S&P 500 rule do not settle the question for these other indices.
 
 ## Recorded result
 
@@ -41,3 +43,4 @@ Reproducibility 1/2 — The table pairs changes in portfolio Sharpe at the same 
 ## Sources
 
 - [Historical S&P 500 and Nasdaq-100 membership reconstruction scripts](https://github.com/thuningxu/sp500nq100)
+- The Disappearing Index Effect · `src-0eb40559f9c3`

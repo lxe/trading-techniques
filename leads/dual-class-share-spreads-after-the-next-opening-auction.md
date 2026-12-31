@@ -6,11 +6,11 @@ Two share classes of one issuer offer a relative-price trade, but infrequent tra
 
 ## Proposed rule
 
-Track paired classes such as GOOGL and GOOG or FOXA and FOX. Buy the relatively cheap share and sell its counterpart after a spread dislocation. Require both legs to meet a daily dollar-volume threshold and trade no earlier than the following open.
+Track classes that were simultaneously listed, such as GOOGL and GOOG or FOXA and FOX. Standardize the log of the price ratio using a 20–60 session rolling mean and standard deviation. Enter at the following open if the absolute deviation exceeds 1.75 standard deviations and the gap to the mean exceeds four times the estimated round-trip cost of both legs in comparable return units. Buy the cheaper class and short equal dollars of its counterpart. Exit when the standardized gap crosses zero or widens beyond four standard deviations.
 
 ## Comparison
 
-Compare closing marks with next-open fills and raise the liquidity floor from five to ten million dollars. Remove each pair in turn. Freeze the entry threshold because the reported summary omits it.
+Compare closing marks with next-open fills and remove each pair in turn. Require both legs to pass the same trailing average dollar-volume floor. The proposal suggested $25 million to $50 million per day, while the recorded liquidity checks used $5 million and $10 million. The results cannot establish performance under the stricter proposal.
 
 ## Recorded result
 

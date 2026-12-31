@@ -31,8 +31,10 @@ The mid-cap test with 50 names per side and 150 basis points of annual borrow re
 - [Short interest measured in days of trading volume](short-interest-measured-in-days-of-trading-volume.md)
 - [Net payout yield within sectors](net-payout-yield-within-sectors.md)
 - [Shelf registrations and potential share issuance after buybacks](shelf-registrations-and-potential-share-issuance-after-buybacks.md)
+- [Cash dividends in a stock ranking based on share retirement](cash-dividends-in-a-stock-ranking-based-on-share-retirement.md)
 
 ## Sources
 
 - [SEC XBRL company facts for Apple](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json)
 - [On the Importance of Measuring Payout Yield: Implications for Empirical Asset Pricing](https://ideas.repec.org/a/bla/jfinan/v62y2007i2p877-915.html)
+- Share issuance and subsequent equity returns in the 2008 Pontiff and Woodgate study · `src-5853353cc686`

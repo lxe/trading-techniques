@@ -32,3 +32,5 @@ The study mapped grants to 876 historical constituent symbols. Three patent stra
 ## Sources
 
 - [US patent citations matched to companies](https://huggingface.co/datasets/zalizedata/us-patents-citation-company-dataset)
+- Innovative efficiency and stock returns in the 2013 Hirshleifer, Hsu and Li study · `src-13525cc8f5ed`
+- Innovation and research productivity in the 2013 Cohen, Diether and Malloy study · `src-2b3260ee4e2b`

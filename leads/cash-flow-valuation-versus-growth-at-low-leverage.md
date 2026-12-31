@@ -32,3 +32,4 @@ Cash-flow variants scored −0.07 to 0.02 Sharpe in 2017–2024. The blended res
 ## Sources
 
 - [SEC XBRL company facts for Apple](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json)
+- [Testing the price-to-earnings growth ratio on the S&P 500](https://quanterlab.com/research/peter-lynch-s-peg-taken-apart-twenty-years-on-the-s-p-500-as-it-stood)

@@ -23,3 +23,4 @@ Quotes stopped near expiration. Requiring real exit quotes with at least eight d
 ## Sources
 
 - [Trends Everywhere](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3386035)
+- [The risk reversal premium](https://macrosynergy.com/research/the-risk-reversal-premium/)

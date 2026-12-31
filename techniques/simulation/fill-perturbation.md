@@ -14,6 +14,14 @@ With $2,540 available, the second path may legitimately reject or reduce the fil
 
 Repeat at an exit and at the last tradable event of a session. A different execution can change later holdings and decisions. Limit the invariance assertion to the prefix ending at submission.
 
+## Opening auctions and session deadlines
+
+For a volume filter, replay the first minute with and without the opening auction print. Compare the decision against a version that consistently excludes the opening minute from both the observation and its historical baseline. A feed that changes auction coverage halfway through the sample can make ordinary volume look exceptional.
+
+When an ETF supplies the signal and a future supplies the fill, use both session calendars. If the rule requires a five-minute exit buffer on both instruments, count back from the earlier close. Move just one venue’s close forward in a short-session fixture and check when the exit was submitted.
+
+For a stop triggered inside a minute, compare the first eligible one-second quote after the trigger with the minute approximation. Move the bid or ask through the stop while keeping the minute close fixed. This reveals which spread and delay the model actually charged.
+
 ## Research value
 
 3 + 3 + 2 + 1 — Perturb only the future fill and require the fill to change while the submitted quantity stays fixed. This catches lookahead even when the account balances.

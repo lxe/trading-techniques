@@ -24,3 +24,7 @@ All nine turbulence variants reduced portfolio Sharpe, by 0.0011–0.0299 across
 
 - [Concentration in common sector factors](concentration-in-common-sector-factors.md)
 - [Rising correlations among equity sectors](rising-correlations-among-equity-sectors.md)
+
+## Sources
+
+- [Financial turbulence as an S&P 500 exit signal](https://quanterlab.com/research/financial-turbulence-taken-apart-kritzman-and-li-s-formula-as-a-switch-for-the)

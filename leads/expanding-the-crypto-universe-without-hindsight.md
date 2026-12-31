@@ -27,3 +27,7 @@ Adding Litecoin lost ground in five of eight years. The Solana experiment lacked
 ## Related leads
 
 - [Expanding crypto trends to eligible spot markets](expanding-crypto-trends-to-eligible-spot-markets.md)
+
+## Sources
+
+- [Binance public archive of exchange market data](https://s3-ap-northeast-1.amazonaws.com/data.binance.vision)

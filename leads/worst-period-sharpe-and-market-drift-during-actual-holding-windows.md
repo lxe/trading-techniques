@@ -33,9 +33,11 @@ A subsequent portfolio review included 2025–2026 in the minimum and applied do
 
 - [Opening direction as a predictor of the final trading minutes](opening-direction-as-a-predictor-of-the-final-trading-minutes.md)
 - [Separate crisis exclusions before accepting an improvement](separate-crisis-exclusions-before-accepting-an-improvement.md)
+- [Stability of rolling one-year Sharpe ratios](stability-of-rolling-one-year-sharpe-ratios.md)
 
 ## Sources
 
 - [Measuring Strategy-Decay Risk: Minimum Regime Performance and the Durability of Systematic Investing](https://arxiv.org/abs/2604.08356)
 - [Measuring Strategy-Decay Risk: Minimum Regime Performance and the Durability of Systematic Investing · journal edition](https://doi.org/10.3905/jpm.2025.1.807)
 - [Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance, and What Two Dozen Campaigns Found](https://arxiv.org/abs/2611.06607)
+- [The Science and Practice of Trend-Following Systems](https://arxiv.org/abs/2607.19497)

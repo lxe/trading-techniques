@@ -6,11 +6,11 @@ Within a monthly return, recent losses may reverse while earlier gains persist. 
 
 ## Proposed rule
 
-Rank stocks on returns from six through 21 sessions ago while penalizing the last five sessions. Separately penalize the largest five daily gains. Combine the ranks and buy 30 leaders with an index futures hedge.
+At each monthly or biweekly decision, calculate three returns in the same units. Let R5 be the most recent five-session return, R6–21 the return over the preceding sixteen sessions and M5 the average of the five largest daily returns in those 21 sessions. Rank by −R5 + 0.5 × R6–21 − 0.5 × M5. Buy 30 leaders and hedge with index futures.
 
 ## Comparison
 
-Compare each component alone, a one-session delay and an inverse-fund hedge. Record annual turnover and the cost of changing the leaders.
+Compare each component alone, a one-session delay and an inverse-fund hedge. Record annual turnover and the cost of changing the leaders. A separate proposal uses ridge regression on all 21 daily lags. Fit it on an expanding sample of completed outcomes. The reported combined score does not establish a separate result for that model.
 
 ## Recorded result
 

@@ -14,7 +14,7 @@ Reverse the condition so the same reduction occurs during unusually low oil vola
 
 ## Recorded result
 
-The research summary reports that the low-volatility control matched the proposed reduction. It gives no numerical spread or separate attribution for the alternative reserve assets.
+Across 96 simulations, all six proposed reductions cut annualized growth by 5–19 basis points at double costs. Excluding 2020, the Sharpe change ranged from −0.016 to +0.001. In one configuration, halving exposure when oil volatility was low improved Sharpe by 0.021 versus 0.004 for the high-volatility rule. Another showed a tie at +0.006.
 
 ## Research value
 

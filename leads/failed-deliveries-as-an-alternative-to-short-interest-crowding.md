@@ -41,3 +41,5 @@ Reproducibility 1/2 — The matched stock spreads used 75 names per side, six ba
 
 - Informed Short Selling, Fails-to-Deliver, and Abnormal Returns · `src-4fce88ddfb0d`
 - [SEC failures-to-deliver data archive](https://www.sec.gov/data-research/sec-markets-data/fails-deliver-data)
+- Failures to deliver and market quality in the 2014 Fotak, Raman and Yadav study · `src-5d8defd6e76a`
+- Failures to deliver and equity returns in the 2015 Autore, Boulton and Braga-Alves study · `src-d53aad12dbea`

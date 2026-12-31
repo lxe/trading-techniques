@@ -28,3 +28,7 @@ The band changes cut development Sharpe by 0.038–0.248 and also hurt the earli
 ## Related leads
 
 - [Intraday exposure floors in quiet markets](intraday-exposure-floors-in-quiet-markets.md)
+
+## Sources
+
+- [Reducing entry costs for US stock breakouts](https://www.quantconnect.com/forum/discussion/21585/breakout-entries-on-us-stocks-eat-most-of-the-edge-how-do-you-cut-entry-cost)

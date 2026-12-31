@@ -24,3 +24,5 @@ All four beta-matched variants failed over 2010–2026. At two basis points plus
 
 - [Intangible Value](https://www.nber.org/papers/w28056)
 - [Betting against beta](https://ideas.repec.org/a/eee/jfinec/v111y2014i1p1-25.html)
+- Organization capital and stock returns in the 2013 Eisfeldt and Papanikolaou study · `src-2d042c41a6ca`
+- Research and development spending and share prices in the 2001 Chan, Lakonishok and Sougiannis study · `src-a6c7036f205b`

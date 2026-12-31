@@ -38,3 +38,7 @@ Reproducibility 1/2 — The upper endpoints of these reported development Sharpe
 
 - [Midday signed trading volume as a predictor of the close](midday-signed-trading-volume-as-a-predictor-of-the-close.md)
 - [Last-hour continuation after a large move](last-hour-continuation-after-a-large-move.md)
+
+## Sources
+
+- [Market intraday momentum](https://www.sciencedirect.com/science/article/pii/S0304405X18301351)

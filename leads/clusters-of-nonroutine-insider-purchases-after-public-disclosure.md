@@ -12,13 +12,13 @@ Use nonderivative Form 4 purchases coded P. Count each reporting owner once per 
 
 Require two distinct qualifying buyers and compare 21- to 63-session returns against routine clusters and recent losers with no cluster. Report the gap between transaction and disclosure dates.
 
-## Evidence limitation
+## Recorded result
 
-A later literature review flagged weakening results for recent large companies. The exact cluster rule has no recorded matched comparison here.
+A related test required two distinct nonroutine buyers and $100,000 of purchases over a 15-session lookback. Using the filing-day close gave a development Sharpe of 0.46, but that close could precede disclosure. In 2015–2024, next-open entry scored −0.01 and next-close entry −0.38. In 2008–2014 the same delayed entries scored 0.90 and 0.72. Those results concern a shorter cluster window than the proposed 30 or 60 days.
 
 ## Research value
 
-2 + 2 + 2 + 0 — The personal trading calendar defines a measurable control, while separately tracking new reporters avoids mistaking missing history for a change in behavior.
+2 + 2 + 2 + 1 — Using the filing-day close can put the purchase before disclosure. Delayed entries changed both the magnitude and the sign of the estimate in the shorter-window test.
 
 ## Related techniques
 

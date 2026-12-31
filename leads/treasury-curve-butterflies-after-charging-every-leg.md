@@ -36,3 +36,8 @@ Reproducibility 1/2 — The cost steps identify where Sharpe crosses zero. Contr
 
 - [Treasury curve profits concentrated on quarterly roll dates](treasury-curve-profits-concentrated-on-quarterly-roll-dates.md)
 - [Treasury curve carry, trend and curvature](treasury-curve-carry-trend-and-curvature.md)
+
+## Sources
+
+- [CME Group guide to Treasury intermarket spreads and the yield curve](https://www.cmegroup.com/education/courses/understanding-futures-spreads/trading-the-treasury-yield-curve)
+- [CME Group guide to calculating the dollar value of a basis point](https://www.cmegroup.com/trading/interest-rates/files/Calculating_the_Dollar_Value_of_a_Basis_Point.pdf)

@@ -37,3 +37,7 @@ Reproducibility 1/2 — These are reported increases in maximum portfolio drawdo
 
 - [Predicting dividend months from quarterly schedules](predicting-dividend-months-from-quarterly-schedules.md)
 - [Monetizing deep downside puts against an already defensive portfolio](monetizing-deep-downside-puts-against-an-already-defensive-portfolio.md)
+
+## Sources
+
+- Valuation of dividend claims in the 2012 van Binsbergen, Brandt and Koijen study · `src-ba26a2aa1fa1`

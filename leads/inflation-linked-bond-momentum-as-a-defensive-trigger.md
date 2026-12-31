@@ -32,3 +32,4 @@ The triggered strategy scored 0.62 Sharpe against 0.32 without the trigger and �
 ## Sources
 
 - Dual and Canary Momentum with Rising Yields/Inflation · `src-22983307b68d`
+- Hybrid Asset Allocation (HAA) · `src-0c36c183353f`

@@ -40,3 +40,4 @@ Reproducibility 1/2 — These are recorded raw TLT returns in basis points. A sh
 
 - [Treasury market research and publications](https://kristaschwarz.com/)
 - Buying Duration: Index Rebalancing and Price Pressure in Government Bond Markets · `src-ca00c703ced8`
+- The Month-End Effect in Treasury Bonds · `src-fbbbc23409ad`

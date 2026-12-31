@@ -6,7 +6,7 @@ Industry winners may persist longer after months of stable volatility.
 
 ## Proposed rule
 
-Use the prior month’s volatility state to filter twelve-month momentum excluding the latest month. Rank 19 sector and industry funds. Buy four leaders and sell four laggards or hedge the four leaders with an inverse index fund. Freeze the volatility boundaries before replication.
+Rank 19 sector and industry funds on twelve-month momentum excluding the latest month. Classify that omitted month by comparing both return and volatility to their respective averages. The four combinations distinguish strong returns during quiet trading from equally strong returns during unusually volatile trading. Freeze the averaging sample and tie convention before comparing the two groups. Buy four leaders and sell four laggards or hedge the four leaders with an inverse index fund.
 
 ## Comparison
 

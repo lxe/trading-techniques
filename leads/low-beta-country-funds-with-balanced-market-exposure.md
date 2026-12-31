@@ -36,3 +36,7 @@ Reproducibility 1/2 — The long-only Sharpe comparison isolates the ordering of
 
 - [Sector-relative low beta with explicit hedging](sector-relative-low-beta-with-explicit-hedging.md)
 - [Inverse funds for international equity signals](inverse-funds-for-international-equity-signals.md)
+
+## Sources
+
+- [Betting against beta](https://ideas.repec.org/a/eee/jfinec/v111y2014i1p1-25.html)

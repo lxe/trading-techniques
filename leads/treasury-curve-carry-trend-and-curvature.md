@@ -29,3 +29,7 @@ The initial 12-year estimate of 0.723 Sharpe fell to 0.480 for monthly rebalanci
 
 - [Treasury carry and curve roll-down](treasury-carry-and-curve-roll-down.md)
 - [Treasury slope momentum](treasury-slope-momentum.md)
+
+## Sources
+
+- [CME Group guide to Treasury intermarket spreads and the yield curve](https://www.cmegroup.com/education/courses/understanding-futures-spreads/trading-the-treasury-yield-curve)

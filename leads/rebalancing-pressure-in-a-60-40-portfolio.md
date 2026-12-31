@@ -31,3 +31,4 @@ The 2005–2026 sweep returned Sharpe ratios of 0.12–0.42. Performance turned 
 ## Sources
 
 - [The Unintended Consequences of Rebalancing](https://www.nber.org/papers/w33554)
+- [Portfolio rebalancing and unintended changes in exposure](https://www.quantitativo.com/p/the-unintended-consequences-of-rebalancing)

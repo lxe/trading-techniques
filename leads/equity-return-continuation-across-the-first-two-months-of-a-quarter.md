@@ -39,3 +39,4 @@ Reproducibility 1/2 — The reported first-to-second month SPY correlations show
 ## Sources
 
 - [Earnings-Calendar Seasonality in SPY: Which Month of the Quarter to Own](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7785521)
+- [Quantpedia analysis of SPY returns by month of the earnings quarter](https://quantpedia.com/earnings-calendar-seasonality-in-spy-which-month-of-the-quarter-to-own/)

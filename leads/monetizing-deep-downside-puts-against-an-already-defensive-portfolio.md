@@ -28,3 +28,8 @@ A 3% budget with a 50-fold sale trigger cut SPY drawdown from 51.9% to 43.7% in 
 
 - [Volatility-premium filter for hedged index options](volatility-premium-filter-for-hedged-index-options.md)
 - [Long volatility during synchronized market stress](long-volatility-during-synchronized-market-stress.md)
+
+## Sources
+
+- [Cboe CLLZ zero-cost collar index history](https://cdn.cboe.com/api/global/us_indices/daily_prices/CLLZ_History.csv)
+- [Cboe VXTH tail hedge index history](https://cdn.cboe.com/api/global/us_indices/daily_prices/VXTH_History.csv)

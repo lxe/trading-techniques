@@ -12,13 +12,13 @@ Using only reports available on each ranking date, compute changes over one, two
 
 Select companies in both highest groups. Compare with each signal alone at the same stock count and market beta. Keep the treatment of sparse intersections fixed and repeat as a filter on an existing large-stock trend portfolio.
 
-## Evidence limitation
+## Recorded result
 
-The proposal has no recorded matched result. A separate test of one-quarter changes cannot establish how the four horizons interact with price ranks.
+The tested score used three-, six- and twelve-month changes in seven ratios. It omitted the proposed eight-quarter horizon. All six standalone variants lost from mid-2018 through 2024. The joint top-quintile selection scored −0.597 Sharpe versus −0.238 for the inverse. Assigning 20% to that selection reduced the existing stock portfolio’s Sharpe from 0.974 to 0.110.
 
 ## Research value
 
-2 + 2 + 2 + 0 — The intersection asks whether improving fundamentals narrow a price-based selection usefully. Reporting the number of qualifying stocks would reveal an unintended concentration bet.
+2 + 2 + 2 + 1 — The joint ranking lost to its inverse even before the combined portfolio gave it a share of capital.
 
 ## Related techniques
 
@@ -34,3 +34,4 @@ The proposal has no recorded matched result. A separate test of one-quarter chan
 
 - [SEC XBRL company facts for Apple](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json)
 - [Fundamental information in momentum strategies](https://www.quantitativo.com/p/less-wrong)
+- Twin Momentum: Fundamental Trends Matter · `src-125dbabba102`

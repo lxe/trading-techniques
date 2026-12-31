@@ -34,3 +34,4 @@ Low-correlation choices scored 0.35 to 0.40 Sharpe against −0.21 for the rever
 - [Flights to Safety](https://doi.org/10.1093/rfs/hhz055)
 - The Best Defensive Strategies: Two Centuries of Evidence · `src-44eebcb90af7`
 - [Comparing defensive investment strategies](https://alphaarchitect.com/defensive-investment-strategies/)
+- [Understanding equity and bond return correlation](https://macrosynergy.com/research/understanding-equity-bond-return-correlation/)

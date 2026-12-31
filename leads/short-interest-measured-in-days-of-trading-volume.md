@@ -40,9 +40,15 @@ Reproducibility 1/2 — The two-year breakdown tests sign consistency within eac
 - [Failed deliveries as an alternative to short-interest crowding](failed-deliveries-as-an-alternative-to-short-interest-crowding.md)
 - [Off-exchange short volume restricted to rising stock days](off-exchange-short-volume-restricted-to-rising-stock-days.md)
 - [Quarterly timing risk in a hedged mid-cap stock portfolio](quarterly-timing-risk-in-a-hedged-mid-cap-stock-portfolio.md)
+- [Short-interest rankings at the first public release](short-interest-rankings-at-the-first-public-release.md)
 
 ## Sources
 
 - [FINRA short interest for 13 January 2017](https://cdn.finra.org/equity/otcmarket/biweekly/shrt20170113.csv)
 - [FINRA short interest for 13 December 2024](https://cdn.finra.org/equity/otcmarket/biweekly/shrt20241213.csv)
 - [FINRA equity short interest API](https://api.finra.org/data/group/otcMarket/name/equityShortInterest)
+- [Days to Cover and Stock Returns](https://ideas.repec.org/p/nbr/nberwo/21166.html)
+- [Short-Sale Strategies and Return Predictability](https://ideas.repec.org/a/oup/rfinst/v22y2009i2p575-607.html)
+- Short interest and aggregate returns in the 2016 Rapach, Ringgenberg and Zhou study · `src-7d13b4fedea9`
+- [FINRA short interest reporting and publication schedule](https://www.finra.org/filing-reporting/regulatory-filing-systems/short-interest)
+- [FINRA short interest dataset on Hugging Face](https://huggingface.co/datasets/FinzData/finra-short-interest)

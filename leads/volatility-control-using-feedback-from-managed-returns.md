@@ -12,6 +12,8 @@ Estimate exponentially weighted volatility for the managed strategy and its unde
 
 Test gains of 0.5, 1 and 1.5 separately for equity, crypto and duration. Invert feedback and inspect rebounds when the managed strategy was previously underinvested.
 
+A separate proposal lowers the leverage ceiling when the strategy itself has been falling. Divide the 126-session exponentially weighted average of strategy wealth by its 42-session counterpart. Take the logarithm, multiply by a negative gain and clip between a preset negative floor and zero. Multiply the original ceiling by the exponential of this number. Compare this change with a fixed ceiling at identical feedback settings. The reported target tests do not isolate that change.
+
 ## Recorded result
 
 Equity-only feedback helped all twelve development comparisons. Crypto Sharpe fell 0.016 to 0.060. The equity improvement fell below 0.010 in three models without 2020 and failed to beat inverted feedback in three earlier stress comparisons. The rule remained provisional.

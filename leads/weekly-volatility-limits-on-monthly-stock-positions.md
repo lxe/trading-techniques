@@ -24,3 +24,4 @@ The weekly volatility brake at 12% and 14% targets scored 0.707 and 0.742 Sharpe
 
 - [Adjusting stock exposure between monthly selections](adjusting-stock-exposure-between-monthly-selections.md)
 - [Market-adjusted stock trends and a weekly risk limit](market-adjusted-stock-trends-and-a-weekly-risk-limit.md)
+- [Sizing a stock momentum portfolio by its own recent volatility](sizing-a-stock-momentum-portfolio-by-its-own-recent-volatility.md)

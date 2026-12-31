@@ -10,7 +10,7 @@ Keep the original exposure targets while mapping QQQ to MNQ, SPY to MES, GLD to 
 
 ## Comparison
 
-Compare with the original fund implementation, isolating modeled accounting treatment from tracking differences, actual roll costs and contract rounding.
+Compare with the original fund implementation, isolating modeled accounting treatment from tracking differences, actual roll costs and contract rounding. For an intraday Nasdaq breakout, first keep QQQ prices, volume and decision times and execute the same orders in Micro E-mini Nasdaq-100 futures (MNQ), rounding to whole contracts and valid ticks. Then compute the signal from futures prices and volume as a separate comparison. Changing both at once confounds the choice of instrument with the definition of a breakout.
 
 ## Recorded result
 
@@ -24,7 +24,13 @@ In an illustrative tax model holding pretax growth fixed, the mixed fund and fut
 
 - [Testing whether a futures substitution is executable](../techniques/tax/contract-feasibility.md)
 - [Charging both sides of a futures roll and removing displaced borrow](../techniques/tax/futures-carry-bridge.md)
+- [Keeping futures signals on identifiable contracts](../techniques/data/contract-identity.md)
+- [Testing that later prices cannot change submitted orders](../techniques/simulation/fill-perturbation.md)
 
 ## Related leads
 
 - [Whole-contract feasibility during overlapping strategies](whole-contract-feasibility-during-overlapping-strategies.md)
+
+## Sources
+
+- [CME Group FAQ on Micro E-mini equity index futures](https://www.cmegroup.com/articles/faqs/frequently-asked-questions-micro-e-mini-equity-index-futures.html)

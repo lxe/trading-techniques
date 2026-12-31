@@ -38,3 +38,4 @@ A later test used the most liquid eligible contract in each of 16 commodity mark
 
 - [Commodity skewness strategies in Quantpedia](https://quantpedia.com/strategies/skewness-effect-in-commodities/)
 - [The Skewness of Commodity Futures Returns](https://openaccess.city.ac.uk/id/eprint/18653/)
+- [Skewness Premium in Managed Futures: A Practitioner’s Guide](https://investresolve.com/skewness-premium-in-managed-futures-a-practitioners-guide/)

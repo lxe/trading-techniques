@@ -32,3 +32,4 @@ The 21 and 126 combination scored −0.11 Sharpe at double costs. Longer windows
 ## Sources
 
 - [Regime-dependent allocation to trend following](https://alphaarchitect.com/rethinking-trend-following-optimal-regime-dependent-allocation/)
+- Dynamic Speed Momentum · `src-d8f63f38e427`

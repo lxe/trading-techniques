@@ -14,11 +14,11 @@ Compare the last event alone, ordinary twelve-month momentum excluding the lates
 
 ## Evidence limitation
 
-The proposal describes a separate four-event ranking. Results for a one-report drift signal cannot validate it.
+A related replay used roughly 61,800 earnings filings. It added market-adjusted three-session returns around filings and allowed a score with only two observations in the trailing year. Sharpe was −0.18 after skipping the last month and −0.19 without the skip. The earlier sample scored −0.79 and −0.86 respectively. Requiring all four completed announcement windows remains a separate question.
 
 ## Research value
 
-2 + 2 + 1 + 0 — Four completed windows supply a concrete way to separate earnings information from other momentum.
+2 + 2 + 1 + 0 — Permitting a rank after two observations changes which companies qualify and how much event history each contributes.
 
 ## Related techniques
 

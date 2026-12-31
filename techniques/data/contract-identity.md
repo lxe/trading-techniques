@@ -21,6 +21,12 @@ old signed quantity × old multiplier × (old exit − old initial mark)
 
 Subtract trading costs once. For partial rolls, mark each open lot separately. If March was held through morning and its mark is missing, flag the return as unavailable even with a complete June quote. In a regression test, hold both contracts’ prices flat at different levels across the switch. Gross trading profit should be zero.
 
+## Delivery deadlines and roll orders
+
+For a physically delivered contract, work backward from the applicable first notice date, last trading date and any earlier broker deadline. For example, model a roll five exchange sessions before first notice and move it earlier if the broker requires it. Include a holiday in the fixture so subtracting calendar days would give a different answer. A five-session buffer is a scenario assumption. Read the actual deadlines for each expiry from the contract and broker calendars.
+
+Compare a calendar spread order with two separate orders. For the latter, delay or reject the second fill and mark the remaining exposure until it is resolved. Booking both legs at one spread price would hide the exposure during that interval.
+
 ## Research value
 
 1 + 2 + 1 + 1 — A continuous price series hides which contract could actually be filled at a roll.

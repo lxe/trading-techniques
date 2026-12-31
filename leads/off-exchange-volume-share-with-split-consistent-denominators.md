@@ -14,7 +14,7 @@ Reconstruct raw consolidated volume on both sides of splits and check that the f
 
 ## Recorded result
 
-The feed audit identified approximately 511.6 million adjusted shares versus 12.8 million raw shares for NVDA on June 15, 2018. Using the adjusted denominator would shrink the fraction roughly fortyfold. This is evidence of a unit mismatch only. Portfolio performance remains unverified.
+After correcting the share-volume denominator for splits, the one-day rank correlation with returns was −0.0066 for large caps and −0.0031 for midcaps, with t-statistics of −2.22 and −1.51. The relationship weakened at five, twenty and 63 days. In the large-cap portfolio, excluding the highest 10% or 20% by off-exchange share cut Sharpe from 0.952 to 0.635 or 0.399 respectively.
 
 ## Research value
 
@@ -43,3 +43,5 @@ Reproducibility 1/2 — The reported volumes allow a direct check of the dilutio
 - [Hard to Fool: A Bounded LLM Research Loop for Quantitative Finance, and What Two Dozen Campaigns Found](https://arxiv.org/abs/2611.06607)
 - [FINRA consolidated short-sale volume on 30 December 2024](https://cdn.finra.org/equity/regsho/daily/CNMSshvol20241230.txt)
 - [FINRA information notice on short sale volume data, May 10, 2019](https://www.finra.org/rules-guidance/notices/information-notice-051019)
+- [FINRA historical weekly OTC trading summary](https://api.finra.org/data/group/otcMarket/name/weeklySummaryHistoric)
+- [FINRA weekly OTC trading summary](https://api.finra.org/data/group/otcMarket/name/weeklySummary)

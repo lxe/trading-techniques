@@ -14,7 +14,7 @@ Match realized volatility by scaling down the control. Invert the dollar trade. 
 
 ## Recorded result
 
-The fixed position correlated −0.17 with the original portfolio. In the constrained intraday model it competed for cash and lagged simple risk reduction by 0.02 percentage points annually. A later implementation used another dollar fund.
+The fixed position correlated −0.17 with the original portfolio. In the constrained intraday model it competed for cash and lagged simple risk reduction by 0.02 percentage points annually. A separate 2015–2024 study used USDU throughout, without splicing in UUP. With unlevered margin at ordinary costs, adding USDU raised Sharpe by 0.033 while the average daily portfolio return difference was −0.04 basis points across 2,516 sessions. On the 135 days when SPY and TLT both lost more than 0.5%, the average difference was +4.01 basis points. Those days were selected after observing their returns, so this comparison explains the hedge without supplying an entry signal.
 
 ## Research value
 

@@ -32,3 +32,5 @@ The fund and proxy correlated 0.940 across the recorded 1,614 sessions. All ten 
 ## Sources
 
 - [Return Stacked portfolio research archive](https://www.returnstacked.com/insights/)
+- [Three applications of return stacking](https://www.returnstacked.com/diversification-without-compromise-three-ways-to-use-return-stacking-in-a-portfolio/)
+- [Using collateral for additional exposures](https://www.returnstacked.com/return-stacking-turning-lazy-collateral-into-opportunity/)

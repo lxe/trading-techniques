@@ -52,3 +52,7 @@ Reproducibility 1/2 — These recorded event returns allow a count of profitable
 - [Closed-end fund discounts during the December rebound](closed-end-fund-discounts-during-the-december-rebound.md)
 - [Municipal closed-end funds around the July income cycle](municipal-closed-end-funds-around-the-july-income-cycle.md)
 - [Year-end selling and rebound](year-end-selling-and-rebound.md)
+
+## Sources
+
+- [Feedback effects in credit markets](https://verdadcap.com/archive/the-reflexivity-of-credit-markets)

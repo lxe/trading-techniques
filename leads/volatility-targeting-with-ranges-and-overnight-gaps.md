@@ -42,3 +42,4 @@ Reproducibility 1/2 — These are the reported bounds on changes in development 
 ## Sources
 
 - Yang–Zhang estimation of volatility from open, high, low and closing prices · `src-fd2bd478f512`
+- Garman–Klass estimation of volatility from open, high, low and closing prices · `src-f44ec286aeb3`

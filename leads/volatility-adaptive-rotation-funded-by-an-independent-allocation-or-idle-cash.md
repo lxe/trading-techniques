@@ -12,9 +12,11 @@ Rank non-equity funds by momentum using a slower lookback when VIX is low and a 
 
 Compare an independently funded allocation with deployment inside the existing Treasury bill reserve. Keep track of exposure displaced by cash limits. Also repeat with another commodity vehicle and with commodities omitted.
 
+An external comparison varied concentration as well as the lookback. Repeat the adaptive versus fixed ten-month ranking once with a single winner and once with two equal holdings. The difference within each pair isolates the value of changing the lookback. Comparing one adaptive holding with two fixed holdings would mix the two effects.
+
 ## Recorded result
 
-A reserve-funded test reduced portfolio Sharpe by 0.061 to 0.168 across four models despite standalone Sharpe of 0.73 and correlation of 0.02. A related independent 90/10 blend gained 0.050 Sharpe. The underlying configurations differed, so this is not a matched estimate of funding cost.
+A reserve-funded test reduced portfolio Sharpe by 0.061 to 0.168 across four models despite standalone Sharpe of 0.73 and correlation of 0.02. A related independent 90/10 blend gained 0.050 Sharpe. The underlying configurations differed, so this is not a matched estimate of funding cost. In a separate check, switching lookbacks inside existing allocations reduced Sharpe by 0.003 to 0.024. None of those comparisons isolates the external one-versus-two holding result.
 
 ## Research value
 

@@ -23,3 +23,7 @@ The 2018–2026 business-day replay reported a Sharpe ratio of 1.113 at ten basi
 ## Sources
 
 - [Risks and Returns of Cryptocurrency](https://www.nber.org/papers/w24877)
+
+## Related leads
+
+- [Capping the ether trend signal with Bitcoin’s trend](capping-the-ether-trend-signal-with-bitcoins-trend.md)

@@ -36,3 +36,7 @@ Reproducibility 1/2 — These counts show how many filings reached the nine-year
 ## Related leads
 
 - [Equity drift after an initial activist stake disclosure](equity-drift-after-an-initial-activist-stake-disclosure.md)
+
+## Sources
+
+- [SEC full-text filing search endpoint](https://efts.sec.gov/LATEST/search-index)

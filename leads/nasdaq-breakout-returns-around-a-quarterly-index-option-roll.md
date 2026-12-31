@@ -14,11 +14,11 @@ Compare equivalent boundaries in non-quarter months. Check 2014–2024 separatel
 
 ## Evidence limitation
 
-The proposal supplies calendar windows and an earlier comparison period. It includes neither a measured breakout difference nor evidence that observed price movements came from the option hedge.
+A related test used calendar cutoffs, reducing or skipping entries from the 25th of quarter-end months and increasing size by 30% through the seventh day of the next quarter. Across 105 simulations the double-cost Sharpe change ranged from −0.033 to +0.004 in development and −0.085 to +0.004 in the earlier crisis period. These are portfolio sizing results. The proposed event-by-event reversal attribution remains unmeasured.
 
 ## Research value
 
-2 + 2 + 1 + 0 — The ordinary month boundary and earlier period offer two controls for a pattern that could otherwise be attributed to an unobserved dealer position.
+2 + 2 + 1 + 0 — A change in portfolio exposure around a calendar date cannot establish whether individual breakout trades reversed at the close.
 
 ## Related techniques
 

@@ -28,3 +28,8 @@ The proposed marginal test has no recorded outcome. A broad comparison of smooth
 
 - [Smooth large-cap trends with a crash guard](smooth-large-cap-trends-with-a-crash-guard.md)
 - [Excluding stocks with the largest residual daily gains](excluding-stocks-with-the-largest-residual-daily-gains.md)
+
+## Sources
+
+- Slope, Strength, and Retail Extrapolation · `src-a97a9873f4d6`
+- [Price trend strength and retail extrapolation](https://www.quantitativo.com/p/slope-strength-and-retail-extrapolation)

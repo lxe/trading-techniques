@@ -31,3 +31,4 @@ None of eighteen variants qualified. Portfolio Sharpe fell 0.029 to 0.064 around
 ## Sources
 
 - [Cultural holidays and gold ETF returns](https://quantpedia.com/cultural-calendars-and-the-gold-drift-are-holidays-moving-gld-etf/)
+- [World Gold Council update on the Chinese gold market in early 2026](https://www.gold.org/goldhub/gold-focus/2026/02/china-gold-market-update-strong-start-2026)

@@ -32,3 +32,4 @@ Sharpe fell from 0.97 in 2012–2015 to 0.03 during 2017–2024 and −0.51 in 2
 ## Sources
 
 - [SEC XBRL company facts for Apple](https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json)
+- Quality Minus Junk · `src-38a011628e3d`

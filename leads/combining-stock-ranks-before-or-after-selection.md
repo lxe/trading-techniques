@@ -41,3 +41,4 @@ Reproducibility 1/2 — These reported Sharpe ratios cover mid-2018 through 2024
 - [Separate value and momentum portfolios versus composite ranking](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6255159)
 - [FINRA short sale volume data catalog](https://www.finra.org/finra-data/browse-catalog/short-sale-volume-data)
 - [FINRA equity short interest API](https://api.finra.org/data/group/otcMarket/name/equityShortInterest)
+- [Quantpedia comparison of combined and separate value and momentum signals](https://quantpedia.com/dont-mix-what-should-be-separated-why-combining-value-and-momentum-signals-destroys-alpha/)

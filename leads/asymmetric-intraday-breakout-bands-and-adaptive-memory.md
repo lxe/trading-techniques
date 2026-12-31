@@ -28,3 +28,8 @@ All asymmetric settings hurt across three intraday account models. A 14-session 
 
 - [Protecting large intraday breakout gains and filtering entries](protecting-large-intraday-breakout-gains-and-filtering-entries.md)
 - [Minimum widths for an intraday breakout band](minimum-widths-for-an-intraday-breakout-band.md)
+
+## Sources
+
+- [Beat the Market Revisited: An Independent Replication and Statistical Audit of an Intraday Momentum Strategy](https://www.researchgate.net/publication/413256643_Beat_the_Market_Revisited_An_Independent_Replication_and_Statistical_Audit_of_an_Intraday_Momentum_Strategy)
+- [Beat the Market: An Effective Intraday Momentum Strategy for S&P500 ETF (SPY)](https://concretumgroup.com/wp-content/uploads/2026/02/Beat-the-Market.pdf)

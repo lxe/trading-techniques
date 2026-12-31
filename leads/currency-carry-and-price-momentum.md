@@ -20,3 +20,4 @@ Run carry and momentum separately, then test only one pair and check remaining d
 
 - [Common Risk Factors in Currency Markets](https://www.nber.org/papers/w14082)
 - Currency Momentum Strategies · `src-9fadf9c1fd58`
+- [Deviations from Covered Interest Rate Parity](https://onlinelibrary.wiley.com/doi/pdf/10.1111/jofi.12620)

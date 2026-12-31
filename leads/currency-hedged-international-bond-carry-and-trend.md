@@ -35,3 +35,7 @@ Reproducibility 1/2 — These 2015–2024 standalone Sharpe ratios use the same 
 
 - [Combining Treasury futures carry with bond trend signals](combining-treasury-futures-carry-with-bond-trend-signals.md)
 - [Cash-relative bond fund rotation](cash-relative-bond-fund-rotation.md)
+
+## Sources
+
+- [Carry](https://doi.org/10.1016/j.jfineco.2017.11.002)

@@ -29,3 +29,4 @@ Annual growth reached 2.54% over 2015–2026 versus 3.00% for the four-factor co
 
 - Do Investors Overvalue Firms with Bloated Balance Sheets? · `src-7907093bd92f`
 - The Relation Between Corporate Financing Activities, Analysts' Forecasts and Stock Returns · `src-866a4d6f032c`
+- Asset growth and the cross section of returns in the 2008 Cooper, Gulen and Schill study · `src-a7c4ca96681e`

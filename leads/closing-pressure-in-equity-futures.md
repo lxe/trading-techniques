@@ -29,3 +29,4 @@ At half a basis point of cost, the final-half-hour equity futures tests scored b
 ## Sources
 
 - [Who trades at the close? Implications for price discovery and liquidity](https://ideas.repec.org/a/eee/finmar/v66y2023ics1386418123000502.html)
+- [NYSE study of immediate market impact, price drift and closing-auction trading costs, part 2](https://www.nyse.com/data-insights-blog/closing-auction-immediate-market-impact-price-drift-and-transaction-cost-of-trading-part-2-eqjcqvixj8)

@@ -19,6 +19,12 @@ If the original 35-share cover is rejected while the new 45 remains working, the
 
 Test a target of −30 on the original −80 position as well. With 35 working, only 15 more are needed. Run the same cases above the gross limit. A protective reduction should proceed or identify its actual blocking constraint, while the opening leg must independently qualify.
 
+## Releasing a hedge after confirmed sales
+
+An order to sell stock can remain pending after the strategy has decided to reduce its hedge. If the hedge protects the remaining stock position, base the cover on confirmed reductions. For example, a proportional rule might release 40 shares of a short hedge once 100 shares of stock have sold. A fill of 25 stock shares releases only 10 hedge shares. With six already covered and two still pending, at most two more can be ordered.
+
+Replay a rejected stock sale, a duplicate fill notification and a delayed holdings snapshot. Reconcile cumulative fills by order before releasing more of the hedge. A separate emergency limit on the short position can still require immediate action under its own rule.
+
 ## Research value
 
 1 + 2 + 0 + 1 — A sign or quantity error during a cover can open a position in the opposite direction.

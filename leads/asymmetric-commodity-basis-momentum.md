@@ -28,3 +28,4 @@ The 2015–2026 test on liquid contracts with delivery safeguards returned 3.39%
 ## Sources
 
 - Basis-Momentum · `src-b58d5b65d0e1`
+- [Positive and negative signals in commodity basis momentum](https://alphaarchitect.com/commodity-basis-momentum-positive-signals/)

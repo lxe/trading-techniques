@@ -35,3 +35,8 @@ Reproducibility 1/2 — The table reports returns and test statistics from the 2
 ## Related leads
 
 - [Long-horizon rebounds after discretionary index deletions](long-horizon-rebounds-after-discretionary-index-deletions.md)
+
+## Sources
+
+- Post-distribution performance of corporate spinoffs in the 1993 Cusatis, Miles and Woolridge study · `src-7a599830b2ca`
+- [SEC full-text filing search endpoint](https://efts.sec.gov/LATEST/search-index)

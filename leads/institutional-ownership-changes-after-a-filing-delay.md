@@ -28,3 +28,4 @@ The study covered 709 of 766 names over 46 reporting quarters. Both breadth rank
 
 - [Cash-flow valuation versus growth at low leverage](cash-flow-valuation-versus-growth-at-low-leverage.md)
 - [Changes in annual report language across successive filings](changes-in-annual-report-language-across-successive-filings.md)
+- [Shared institutional ownership between stock pairs](shared-institutional-ownership-between-stock-pairs.md)

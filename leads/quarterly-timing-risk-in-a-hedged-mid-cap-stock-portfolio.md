@@ -6,13 +6,17 @@ A stock ranking that transfers to another capitalization tier may still depend h
 
 ## Proposed rule
 
-Exclude concurrent large-index members from the historical mid-cap set. Require a price of at least ten dollars and twenty-session average dollar volume of ten million. Average the ranks of capital return and low days to cover. Hold 30 leaders at 90% total weight and offset with a short mid-cap index futures position of equal notional.
+Exclude concurrent large-index members from the historical mid-cap set on each date. Require a share price of at least ten dollars and twenty-session average dollar volume of at least ten million dollars. First transfer four unchanged rankings for capital return, low days to cover, filing speed and off-exchange short volume on rising days. Compare the 50 strongest stocks with 50 shorts at the opposite end.
+
+In a second test average only the ranks of capital return and low days to cover. Hold 30 leaders at 90% total weight and offset with a short mid-cap index futures position of equal notional.
 
 ## Comparison
 
 Compare March, June, September and December rebalancing with three staggered quarterly portfolios. Require both to clear their own thresholds. The two inputs were chosen after examining the development sample.
 
 ## Recorded result
+
+With 150 basis points of annual borrow and a twelve-basis-point half-spread, the four-input development portfolio recorded 0.35 Sharpe versus −1.15 with ranks reversed. The filing and short-volume inputs alone scored 0.01 and −0.51 respectively. Dropping those two inputs and changing the hedge made the next portfolio a new selection.
 
 In 2025–2026 the single schedule failed its 0.25 Sharpe floor despite near-zero market beta and a large advantage over reversed ranks. The staggered version passed its own threshold. The combined requirement failed.
 
@@ -53,3 +57,4 @@ Reproducibility 1/2 — The reported 2025–2026 replays have the same ranking a
 
 - [On the Importance of Measuring Payout Yield: Implications for Empirical Asset Pricing](https://ideas.repec.org/a/bla/jfinan/v62y2007i2p877-915.html)
 - [FINRA equity short interest API](https://api.finra.org/data/group/otcMarket/name/equityShortInterest)
+- [FINRA information notice on short sale volume data, May 10, 2019](https://www.finra.org/rules-guidance/notices/information-notice-051019)

@@ -28,3 +28,4 @@ All four variants reduced Sharpe across four funding models and three cost level
 
 - [Inverse-volatility allocation between Bitcoin and Ether](inverse-volatility-allocation-between-bitcoin-and-ether.md)
 - [Momentum and contrarian rebalancing in crypto](momentum-and-contrarian-rebalancing-in-crypto.md)
+- [Capping the ether trend signal with Bitcoin’s trend](capping-the-ether-trend-signal-with-bitcoins-trend.md)
